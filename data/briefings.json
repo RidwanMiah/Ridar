@@ -1,532 +1,541 @@
 {
-  "generated": "2026-11-30T08:09:22.176Z",
+  "generated": "2026-11-30T21:26:26.272Z",
   "provider": "gemini",
   "model": "gemini-flash-lite-latest",
   "digest": {
     "date": "30 November 2026",
-    "headline": "The Bank of Japan kept rate-hike plans on track as global stock indices climbed and US Treasury yields rose.",
+    "headline": "Japan's Nikkei index crossed 60,000 as semiconductor stocks rallied and German price growth slowed.",
     "lede": {
-      "b": "Global stock markets climbed and bond yields rose as investor confidence improved. Stocks represent shares of ownership in a company. Bond yields are the returns investors earn by lending money to governments through bonds, which are like formal IOUs. The Bank of Japan stated that recent stock market drops will not stop its plans to raise interest rates to manage consumer prices. Interest rates act like the rental price of money, determining the cost of borrowing.",
-      "i": "Global equity markets rallied as US Treasury <span class='term' data-t='inflation'>inflation</span> expectations pushed yields higher. Risk appetite improved across multiple regions, lifting technology shares and commodities alike. The Bank of Japan confirmed that recent market slumps will not deter its <span class='term' data-t='inflation'>inflation</span>-targeting monetary policy adjustments. Meanwhile, central banks in India and Nigeria used targeted liquidity auctions and benchmark holds to steer domestic borrowing costs.",
-      "a": "Global equity indices rebounded while US Treasury yields climbed on improving risk sentiment. The Bank of Japan signalled that recent market volatility will not derail its <span class='term' data-t='inflation'>inflation</span>-targeting rate path, driving currency valuations higher. Concurrently, transmission mechanisms operated via variable rate repo auctions in India and steady <span class='term' data-t='inflation'>inflation</span> metrics in Nigeria, anchoring local <span class='term' data-t='gilt'>gilts</span> and fixed-income assets."
+      "b": "Japan's main stock market index, called the Nikkei, which is a list of big company shares, passed 60,000 for the first time in half a month. This happened because investors bought up shares in computer chip companies like Advantest and Tokyo Electron. At the same time, in Germany, the official speed at which prices for goods go up, known as inflation, slowed down to 2.6% in November. When inflation slows, it means everyday items stop getting expensive as quickly as before. These two events happened on the same day in different parts of the world.",
+      "i": "Japan's Nikkei Stock Average reclaimed the 60,000 level for the first time in half a month, driven by heavy buying in semiconductor and artificial intelligence equities. Advantest shares jumped 6.00% and Tokyo Electron climbed 6.12% on surging equipment demand. Meanwhile, German <span class='term' data-t='inflation'>inflation</span> slowed more than expected to 2.6% in November due to softer energy prices. These moves occurred alongside broader global equity index shifts and currency tests.",
+      "a": "The Nikkei Stock Average breached 60,000 on intense semiconductor positioning, led by Advantest gaining 6.00% and Tokyo Electron advancing 6.12%. Concurrently, German <span class='term' data-t='inflation'>inflation</span> printed at 2.6% for November on energy price deceleration. This macroeconomic print alters European rate path pricing while Asian tech beta absorbs offshore capital."
     },
     "items": [
       {
         "c": "United States of America",
-        "b": "The Nasdaq jumped over 2% while US Treasury yields rose alongside improving risk sentiment.",
-        "i": "The Nasdaq jumped over 2% and Treasury yields rose as risk sentiment improved across US markets.",
-        "a": "The Nasdaq surged more than 2% while Treasury yields climbed amid expanding risk appetite."
+        "b": "The Nasdaq rose 1.5% as tech shares recovered.",
+        "i": "The Nasdaq climbed 1.5% as tech shares and Anthropic recovered ground.",
+        "a": "The Nasdaq added 1.5% alongside a 7% gain for Anthropic."
       },
       {
         "c": "United Kingdom",
-        "b": "Mining stocks on the FTSE 100 climbed as the prices of copper, gold, and silver recovered.",
-        "i": "Major mining corporations advanced on the FTSE 100 following a broad recovery in precious and industrial metals.",
-        "a": "FTSE 100 mining constituents advanced as a recovery in copper, gold, and silver elevated operating margins."
+        "b": "The FTSE 100 dropped over November despite mining gains.",
+        "i": "The FTSE 100 finished November lower despite support from mining sector equities.",
+        "a": "The FTSE 100 posted a monthly loss while mining equities climbed."
       },
       {
         "c": "Germany",
-        "b": "The German DAX 40 index gained 0.5% to trade above 25,600 as technology equities remained in high demand.",
-        "i": "The DAX 40 index gained 0.5% above 25,600 as technology equities extended their rally.",
-        "a": "The DAX 40 gained 0.5% to breach 25,600 driven by sustained demand for technology equities."
+        "b": "German price growth slowed down to 2.6% in November.",
+        "i": "German inflation slowed to 2.6% in November on softer energy costs.",
+        "a": "German inflation printed at 2.6% in November on energy softening."
       },
       {
         "c": "Japan",
-        "b": "The Bank of Japan maintained its stance on rate hikes as the Nikkei Stock Average climbed to exceed 60,000.",
-        "i": "Governor Ueda confirmed that equity slumps will not halt rate hikes as the Nikkei exceeded 60,000.",
-        "a": "Governor Ueda reaffirmed rate-hike commitments as the Nikkei surpassed 60,000 points on semiconductor strength."
+        "b": "Japan's Nikkei index hit 60,000 due to chip stock gains.",
+        "i": "Japan's Nikkei crossed 60,000 as chip stocks and SoftBank rallied.",
+        "a": "The Nikkei crossed 60,000 as Advantest and Tokyo Electron surged."
+      },
+      {
+        "c": "China",
+        "b": "Top Chinese enterprises recorded total revenue topping 110 trillion yuan.",
+        "i": "China's top 500 enterprises reported revenues crossing 110 trillion yuan.",
+        "a": "China's top 500 enterprises registered total revenues exceeding 110 trillion yuan."
+      },
+      {
+        "c": "India",
+        "b": "The Nifty 50 gained 13.43% to finish November strongly.",
+        "i": "The Nifty 50 closed November with a 13.43% gain and Sensex topped 85,000.",
+        "a": "The Nifty 50 advanced 3,097 points to secure a 13.43% monthly gain."
+      },
+      {
+        "c": "Brazil",
+        "b": "J.P. Morgan cut Petrobras to Neutral and set an $18 target.",
+        "i": "J.P. Morgan downgraded Petrobras to Neutral with an $18 target.",
+        "a": "J.P. Morgan downgraded Petrobras to Neutral and reduced its target to $18."
+      },
+      {
+        "c": "Saudi Arabia",
+        "b": "OPEC+ delayed its 2027 output policy decisions until June 6.",
+        "i": "OPEC+ pushed 2027 production quota decisions to June 6 amid capacity rows.",
+        "a": "OPEC+ deferred its 2027 output policy decisions to June 6."
+      },
+      {
+        "c": "Nigeria",
+        "b": "The naira fell to N1,381 in parallel trading sessions.",
+        "i": "The naira slid to N1,381 in parallel trading as demand outpaced supply.",
+        "a": "The naira declined to N1,381 in parallel trading amid festive demand."
+      },
+      {
+        "c": "Australia",
+        "b": "Australian shares opened higher following the US tech rally.",
+        "i": "Australian shares tracked US tech gains toward a positive open.",
+        "a": "The ASX positioned for modest gains following the US technology rally."
       }
     ],
     "thread": {
-      "b": "Equity markets across the United States, Europe, and Asia posted gains while commodity prices recovered. Central banks managed local monetary conditions through interest rate stances and liquidity auctions.",
-      "i": "Equities advanced globally alongside a recovery in base and precious metals prices. Monetary authorities balanced domestic inflation targets against shifting cross-border capital flows and currency valuations.",
-      "a": "Cross-border equity rallies and commodity recoveries dominated the session, while monetary authorities managed domestic liquidity via repo operations and policy rate affirmations."
+      "b": "Global markets reacted to shifting technology share prices and central bank plans. Different regions experienced varying currency pressures and economic data releases throughout the day.",
+      "i": "Equity benchmarks across multiple regions tracked technology sector momentum and commodity adjustments. Central bank schedules and currency rates also moved in response to regional data releases.",
+      "a": "Cross-border equity flows responded to technology sector betas and regional inflation prints. Central bank auction schedules and output policy delays added distinct cross-currents to sovereign assets."
     }
   },
   "countries": {
     "United States of America": {
       "iso3": "USA",
       "label": "United States",
-      "sub": "Wall Street rebounds as Nasdaq jumps and Treasury yields rise",
+      "sub": "Wall Street bounces as artificial intelligence shares recover",
       "ind": [],
       "stories": [
         {
-          "t": "Nasdaq Jumps and Futures Edge Up",
-          "src": "FlipItMoney · Benzinga · investingLive",
-          "b": "The Nasdaq index is a big group of shares mostly from technology companies. It recently jumped over 2% and recorded a weekly gain. Investor sentiment, which measures how hopeful people feel about the market, improved. Nasdaq futures, which are contracts to buy shares at a set price later, edged up as Wall Street aimed to extend its rebound.",
-          "i": "The Nasdaq jumped over 2% and recorded a weekly gain. Investor sentiment improved while the greed index remained in extreme territory. Nasdaq futures edged up as Wall Street aimed to extend last week's rebound.",
-          "a": "The Nasdaq rallied over 2% to lock in a weekly gain. Equity index futures edged higher during early trading. Market sentiment indicators remain elevated as participants price in an extension of the prior week's rebound.",
+          "t": "Nasdaq and S&P 500 rebound",
+          "src": "Seeking Alpha · Coinpaper",
+          "b": "The Nasdaq index gained 1.5% at the end of the session. The S&P 500 also rose as technology stocks recovered. Anthropic shares jumped by 7% during the trading day. Wall Street finished higher overall after earlier declines.",
+          "i": "The Nasdaq rose 1.5% as equity benchmarks recovered ground. Technology shares led the advance alongside a 7% gain for Anthropic. The broader market rebound offset earlier monthly losses across Wall Street.",
+          "a": "The Nasdaq advanced 1.5% on the back of an artificial intelligence sector recovery. Anthropic surged 7% to contribute to the broader index gains. Equities attempted a technical bounce following a period of persistent selling pressure.",
           "links": [
-            "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0ZoTWtzMTVJeEtvWG9LTnVQRzVwa2FNTmpGQnBmLWtTYUtBUjhmX0NTZk5SQVZqdDFmV0xvdUVTUC10bHhUU1M1eVFJUDM5OXZZU1BBUjUweXg0c1ROOHRVZHl4UWtDbDA2aHlPSTgtWUJZVWl3aDQ2anh1OVpBemlJY242LUJJV0NPbzQxM0RYWDRFM3NiRWZoZ1ZsaW8?oc=5",
-            "https://news.google.com/rss/articles/CBMihwJBVV95cUxQb3VXX2pUdEYwTkdZd0R3Mk5UTFBUckRIaTdzYWMzWFlmcGZnZU5YMEJTV2NUZGVaZWV2TFVLUFJhcVRmc29hVVBJeE1aT19hQUNGZVBIOUFvNGRUQ21PNG05SHhVQW9TRlI5R1djbEl4MXdMN3NRUW1MSmJpMlpUODZ1MzdpSmV0V1JleTZKRFpCSDlZZmVHak1iSDZsQ2pJdzVOQkJaQnotZnNZNFE1U2NUbGhfc2g4VnFYQTdpTUFWdXhHSThEMzhTdzNvMEtyTHRobGQ2NEN2RVp4ZjdwOFd6U3FCeEo1alhNR1REdXpYMFVJdG9xME5mZTlkQlF1eXJ1cTEzdw?oc=5",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWZfdWh5NkF6R0ZvLUV2anlvUEI0OVNSVkxMNkRleV9xcHRYWlNpbkY4UTY2Q183aTdiZzhJQnJnZDlQdDBZdlBHODl1bVBGaS1lTE9jb1drTy1pUjRPUnJmZXJxQ2hKU1RZc3YtZXI3T2xTUjhCOFRfeS1ZQW9FeDF0ZTNWckVfQjNrRTZQSHhFUlk5YWExampoQU50cmxUbHNiTTBtTlliRENPVVVN?oc=5"
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxObm9WLXYyUDZlWmgzOHR4d1VFX3VITWY3ZUREWU9tb0stVVdxWnJCSDR0ZWFhR0g5ZTRpUmoxN2hIVXYzSFU0MTZBRkNQbnpVRWsxZVlKT0hfRkZWY013aDAwM1FHaWxGUF9pUlBWSE9wbHAwaC01YnVPOGNuWk1aWm5QMlV3V2RTUmtyQ2V4WXhJMlV2aW9rTXBOUlc2bkJSdzhNVHdILUJhTFJ2?oc=5",
+            "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzlySV9GdFpZdXhDNFUxZGVrMTlZcXhXUlpjZHZoSUNkQnlDZ3Nta1pjS0dRZ1ZzS3AxOEJZTE5GQ2lSZ1JJYlhrWW51UmJrR2VQTk1iWXJVUjFFaVZmQ2RNWmNHdDBPWDA3VWE0dy1XTlM1dUh6aVlKdHdQeHUwb2lRT0lsS3ZFcklHRzFBS2JxWDBac1ZLQ25FdldCVzBwMkl2a3BUbG1rNi1OWXBvNXk3TVQ?oc=5"
           ]
         },
         {
-          "t": "Treasury Yields Rise Alongside Risk Sentiment",
-          "src": "WSJ",
-          "b": "United States Treasury yields rose today. A yield is the return an investor gets on a government loan, like the interest paid on a bank account. This increase happened as risk sentiment improved and oil prices gained.",
-          "i": "United States Treasury yields rose as risk sentiment improved across global markets. Oil prices also gained during the session. These moves reflect shifting appetite among investors for government debt.",
-          "a": "United States Treasury yields climbed alongside strengthening risk sentiment and rising crude oil prices. Fixed-income securities faced downward price pressure as capital rotated toward riskier assets. The move coincides with broader equity market recoveries.",
+          "t": "Monthly losses and sector movements",
+          "src": "The New York Times · Benzinga",
+          "b": "Wall Street lost ground for the third straight month. The artificial intelligence trade unravelled during this period. Health care and industrial stocks also moved during after-market sessions. Elon Musk noted that SpaceX average GPU rental prices are rising.",
+          "i": "Wall Street recorded its third consecutive monthly decline as the artificial intelligence trade unravelled. Sector sessions showed active trading across health care and industrials equities. SpaceX experienced rising average GPU rental prices according to Elon Musk.",
+          "a": "Wall Street extended its losing streak to a third consecutive month amid the unraveling of the artificial intelligence trade. Equity sessions captured distinct after-market movements across health care and industrial verticals. SpaceX reported rising average GPU rental prices despite distinct market cuts.",
           "links": [
-            "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5"
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMml6U0RhN2pxY3lnQnVUQk54T0JWTk83Q3pVWWtOU083N0hEenlaRHFjSzZFZDAza0NaZEQ3YUk5cUg1eTZwSTk5YkdwbDJBX3VpS2xKcXduMUtDektGV0xCVTBoWV9naVZnc2trSGpRSTd1bzFkdFNITFA5LUE?oc=5",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmlDaXJzZHhqdzg3VGdzcEZJNjZONnQ2dEZxZW40VlZpYXdyQi03dGx4ZTl4aFVYWjhDQXo0QXZwMGRqWXhGNnRQTWE1eDJueGRYZF8wQjBqUkw2R2daNGJJU3pEYWdZMUxrbjJHelF1Yk5tbDlYaXB0NUV5c1FqMWlQd2RGeE9yQW05WVpHcnI4bVhhSUQ0Z3pZbl8?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "No government policy updates or political statements were reported in the financial markets today.",
-        "i": "No political announcements or regulatory policy changes crossed the wires during the session.",
-        "a": "No fiscal or monetary policy interventions were reported in the current session data.",
-        "timeline": {
-          "0": {
-            "date": "30 Nov 2026",
-            "text": "Nasdaq futures edge up as Wall Street aims to extend its rebound."
-          }
-        }
+        "b": "No political updates were reported in the sources.",
+        "i": "No political updates were reported in the sources.",
+        "a": "No political updates were reported in the sources."
       },
-      "timeline": []
+      "timeline": [
+        [
+          "30 Nov",
+          "Nasdaq gains 1.5% and S&P 500 rises following an artificial intelligence stock recovery"
+        ],
+        [
+          "30 Nov",
+          "Wall Street completes its third consecutive monthly decline as tech trends shift"
+        ]
+      ]
     },
     "United Kingdom": {
       "iso3": "GBR",
       "label": "United Kingdom",
-      "sub": "Mining stocks rise on metals recovery",
+      "sub": "FTSE 100 ends November lower as miners rise",
       "ind": [],
       "stories": [
         {
-          "t": "Mining Stocks Climb on Precious Metals Rebound",
-          "src": "kalkine.co.uk",
-          "b": "Mining companies like Fresnillo, Glencore, Antofagasta, Rio Tinto, and Anglo American saw their share prices rise on the FTSE 100 on 27 Nov 2026. Share prices represent tiny slices of ownership in a business, which can be bought and sold on a stock market like the London Stock Exchange. These gains happened because the market prices for gold, silver, and copper went up. When the commodities that mining firms dig out of the ground become more expensive, the companies typically make more money. Gold and silver prices moved higher on 27 Nov 2026.",
-          "i": "Major mining corporations including Fresnillo, Glencore, Antofagasta, Rio Tinto, and Anglo American advanced on the FTSE 100 on 27 Nov 2026. This upward price action followed a broad recovery in copper, gold, and silver values. Stronger underlying commodity prices directly improve the operating margins of these resource extraction firms. A metals-price rebound lifted mining stocks across the London market on 27 Nov 2026.",
-          "a": "Equities within the FTSE 100 mining complex experienced a coordinated bid on 27 Nov 2026, driven by spot recoveries in gold, silver, and copper. Constituents such as Fresnillo, Glencore, Antofagasta, Rio Tinto, and Anglo American leveraged beta to underlying commodity valuations. The rebound in base and precious metals repaired near-term free cash flow assumptions across the sector. Commodity price appreciation dictated sector-wide outperformance on 27 Nov 2026.",
+          "t": "FTSE 100 finishes November down despite miner gains",
+          "src": "Investing.com",
+          "b": "The FTSE 100 is a major stock index, which is a list tracking the share prices of the biggest companies traded in London. The index finished November slightly lower. Mining company stocks climbed on the day to keep overall share prices mostly flat. Stock markets measure the value of corporate ownership shares.",
+          "i": "The FTSE 100 index edged lower over the course of November. Individual stock prices remained largely flat in the latest session. Mining sector equities climbed to support the broader index.",
+          "a": "The FTSE 100 drifted lower across November despite a modest bid in basic resources. Equities settled flat as mining constituents outperformed the broader index. Price action reflected month-end positioning within UK large-caps.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamJwbFI5Z0M2V2xkeFBPV2tLZjE2YXhTTVFrNzRyd1dkb21WeGRrT2Nld2VyYWhDOWNSdV9aS3JkS0ppWkc5NW1MeWV4ZnBXcU9KN0M2UXdobU1iTXVxVkt1bzU1STMyVHU4ZmtrTmYtT204Q1gyMzNYWGlGbHA2cEx2UVFHTHlfb3N1UkhyQ1EwSVRWTjBrNnV3VUxpSV9UTkVKOWEtMVF0cVk1QTduX0pBQ2RUdWpXbE1tVU4zRG1Bdw?oc=5",
-            "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldpSF91MDVwSmlJcS1aeGZZZkpiRU03S3JzVWpfY1Rnb190WTduSU5Ga2xjNGhqSzhtMnVYbnNZQWVmRFNzdUppTV9BZG9MTnllR1hJQ2sySzVIRG9IV1RoaElnYjFXd3o3VWNDT3d6MGVfS1pfUEROVkNuRXB4TlotUnlhSTIwMzVrR1BXWlBtQWtlYkNtZ1Fic0ZGdzJNc19BNTFSaFQzM3JPcEVBTmhBWnNZcUJHOXIzX19XUFdhS3hSZHZtNGFfRQ?oc=5",
-            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkhQMkx5Wkdmd0dvQW1wTDd1WkI1c2hiNWJDSU1BWndVQjhkTDJtamF5V2lmbEVtd096bndvQkowbkI3aThjYjJhbFhmQ2F3Q1l2VjREbDBzZXItSVBnUWZBUFRIdEVkVUZwcmtYRUdhVkdiZHhIQXR0TWlyS09Hb3gzRWZ2MjJDZlE0a0NrendhSnpWWkdVS25YbzRwbm5pNVRXWURSTm5LcDlMWlR0S1QyN1B5bTZRVDZWVnpaRExtYUtOSE5JdXVpTW1GZkc2QjhNMHRIRQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWxyZDBNQjdMNm5jVzlEV3NyVjRpRHVWNTl5SW5YcnRUdXlwSXJxNURwWnNlemRqVF9aMU5ZZFpuQUZRWndaNjdENG5talJpNlc1QjJCRGNSZ1UzdTBDQW8xUVMya0JFYkc3Xzd3aTQwNkRMQVBVb0c3THJSSmFDaFVKRjNwSzlfa1EyU3N0N05IZldRQnUxZlFZa2JwYW4yeWFnd25POG1zOWltcHoxaEhYci1oaEhyZm1FejZmX3g?oc=5",
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVWdxTzNKV1dBZzkwcXZEelpzV1FfQlB1dXRaR1ZvV1ViNEt5TnNyVy1UR2ltTndkaGp4N2k5Y19fWEpyMGtzWnA3NjQ1ejhiYlhubFpqNGtoU0hLOGlRQjNFbUpaRDlRYzJnakpLN19rY250bnlmM29oUUQ1V2t5UGQzcXc2U3AwZllqRmUtTDNVM3BzVjZrajBqNXR2Z0RYd0FEUWlNaEhEMjcyU2xpc2hJZzdza0d5blI0Q1F1SWxXSHNHMEFyNERQU28?oc=5"
+            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5"
           ]
         },
         {
-          "t": "FTSE 100 Awaits Wall Street Lead",
-          "src": "Share Talk",
-          "b": "The FTSE 100 index of major British companies was poised to climb on 30 Nov 2026. An index is a group of shares tracked together to measure how a stock market is performing. Positive momentum on Wall Street in the United States lifted investor sentiment globally. Wall Street is the main financial hub in New York where major American stocks are traded. Stock gains in the United States often encourage buyers in other international markets.",
-          "i": "The FTSE 100 faced a potential upward session on 30 Nov 2026 as market participants reacted to overseas cues. Positive equity returns across major Wall Street indices improved broader investor sentiment. Cross-border capital flows frequently respond to overnight momentum originating in New York trading sessions. US equity gains lifted sentiment ahead of the London open on 30 Nov 2026.",
-          "a": "Index futures pointed toward a positive open for the FTSE 100 on 30 Nov 2026, supported by overnight risk appetite from US exchanges. Sustained rallies on Wall Street transmitted positive sentiment across international trading desks via correlated risk channels. Global equity correlation models priced in the positive spillover from US benchmarks. Wall Street gains lifted sentiment into the European session on 30 Nov 2026.",
+          "t": "Sterling schedules investor conferences in New York",
+          "src": "PR Newswire · Stock Titan",
+          "b": "Sterling management scheduled one-on-one meetings with investors. These events take place in New York on December 9 and December 10. Company executives participate in upcoming investor conferences to discuss their business.",
+          "i": "Sterling scheduled investor conferences in New York for December 9 and December 10. Management will meet with investors for one-on-one sessions during the event. Executives plan to participate in upcoming corporate presentations.",
+          "a": "Sterling scheduled management participation in upcoming investor conferences. Executives host one-on-one investor meetings in New York on December 9 and December 10. Corporate outreach continues through these scheduled financial forums.",
           "links": [
-            "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlpTeDBNZzNYNkF3bGRleXlSaU5SbzIwdFFISS1MTVVtXy1jVDZSbE41N2hZSmk5VzZObnk0ajd6bDBhT3hvZnJUT05OOWdBekhZVENIUmNvam1zdFdIbUVacDVtSWRsOU1qanViUFk0VFJmbVlwWlc2X3dxUzM0UTBMQ0g0UXFOTzhEUVVMX0g5dw?oc=5"
+            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2pYYXNPdWlrUFZRNnc2cTlablQwcUZ1T0N3aDZkcGE2TUVvVW1uVXlheWNvMzlQbFVKaVRmX1AxTWpseDZQT3htTEgwemxmQS1jSU82cUpGYXMxUEZyeVd5ejA3aHB2MUUxakZKckFzY2J6Y3dWN1pzRzUzOGI3cFktTHNmOGRPRzhuMVFERHFOd1hzTVNkNW5Xa2FwU3dGRHJoRVFmSVNGZnhsZ29UQlpB?oc=5",
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzE0VTlTdDU4QzZmajhBYlV2aUUyWnlSWVRuSzRzVnFUNnRYRTNCZGpKUEdFcGdheFpJSnhOZmdySFVvaWI3QlVaMGlmWERqc2NzLThQaUdwWFNBeDZHU0xMV0dzOGI1T1VJWEdLQWFjZXVrV2lkem9WZklTQVY5N0g5LWNfZnUwdEl6QXJHanQyLVlmRGF3aUpnbGctaU1G?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Government leaders watched international market movements as local share prices shifted.",
-        "i": "State officials monitored financial market volatility as key London indices reacted to global commodity pricing.",
-        "a": "Policymakers observed macroeconomic transmission channels as domestic equities synchronized with international commodity fluctuations."
+        "b": "Work is underway to implement a new local sales tax. The new Streets sales tax takes effect in Sterling. Local officials manage the setup of this municipal tax policy.",
+        "i": "Work proceeded on the implementation of a new municipal sales tax in Sterling. Local administrators advanced the setup for the Streets sales tax. Officials continue structural preparations for the tax launch.",
+        "a": "Implementation work advanced for Sterling's new municipal sales tax. Local authorities progressed administrative frameworks for the Streets sales tax. Operational rollout procedures remain active.",
+        "c": null
       },
       "timeline": [
         [
-          "27 Nov 2026",
-          "Precious and industrial metal price rebounds lifted mining stocks like Fresnillo and Glencore on the FTSE 100."
+          "30 Nov",
+          "Sterling scheduled management meetings in New York for December."
         ],
         [
-          "30 Nov 2026",
-          "The FTSE 100 was positioned to climb following positive momentum from Wall Street trading sessions."
+          "30 Nov",
+          "Work progressed on the implementation of the new Streets sales tax."
+        ],
+        [
+          "30 Nov",
+          "The FTSE 100 finished November lower while miners gained."
         ]
       ]
     },
     "Germany": {
       "iso3": "DEU",
       "label": "Germany",
-      "sub": "DAX climbs above 25,600 as tech stocks rally",
+      "sub": "German inflation eases",
       "ind": [],
       "stories": [
         {
-          "t": "German Index Rises",
-          "src": "TokenPost · MarketScreener",
-          "b": "The DAX index tracks forty of the biggest public companies in Germany. This main stock market measure rose by 0.5% during the session. The index climbed above the level of 25,600. Investors look forward to a potential Christmas rally.",
-          "i": "The DAX 40 index gained 0.5% to trade above 25,600. Technology equities remain in high demand during this ongoing market recovery. Participants continue to monitor <span class='term' data-t='inflation'>inflation</span> alongside domestic political developments.",
-          "a": "The DAX 40 advanced 0.5% past the 25,600 threshold amid persistent tech sector inflows. Price action reflects sustained recovery momentum and seasonal return expectations. Macroeconomic attention remains centered on incoming <span class='term' data-t='inflation'>inflation</span> prints and political catalysts.",
+          "t": "German Price Growth Slows",
+          "src": "Macau Business · IndexBox",
+          "b": "German inflation is the rate at which prices for everyday goods go up. This rate slowed down more than expected to 2.6% in November. Falling energy costs drove the change. The reading provides the latest monthly update.",
+          "i": "German <span class='term' data-t='inflation'>inflation</span> slowed more than expected to 2.6% in November. The deceleration was driven by softer energy prices. The release provides the official monthly metric for the economy.",
+          "a": "German headline <span class='term' data-t='inflation'>inflation</span> printed at 2.6% for November, undershooting consensus expectations. The deceleration was primarily a function of easing energy components. The print marks the latest data point ahead of the European Central Bank policy meeting.",
           "gloss": "inflation",
           "links": [
-            "https://www.tokenpost.com",
-            "https://www.marketscreener.com"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRnZCTUs5MG9rMFVNR3pfYlF6WE1yVk51NnFKcGQ1SmgzaU9QRUdkVGx6UlYtYjF1YkdzRXBBUkRaeDRxd053VjZONUVsa3dELWZDMl9JMU1MWFExdWpmUVRpZEEyY0FzQUs5bllsMGlWR2VkZ1NzYm1nOERpaHBxVA?oc=5",
+            "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT21uRUZjZnp3dVBxZUFXMVotMVZ5NE5ZejZUd0tVY1JpZ2pOOVhYWkFZNnBSZlM5b0xyUmNmME56NjZQMFNCdkpZWW1WclV0YlVveFY5VG5SQmJBbU45bWJUQXBsRWl4Q21Pc2loWElVTW5tQ3JGeFNNWEFDejJsMDhoZ0pDMzB6RlBnbTZlVHphLW9RdFpz?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Political developments in Germany stay in focus for financial markets alongside economic data.",
-        "i": "Domestic politics run parallel to inflation metrics as key drivers for equity sentiment.",
-        "a": "Political risk factors interact continuously with inflation expectations across the trading session."
+        "b": "No political updates were reported in the sources today.",
+        "i": "The provided sources contain no political developments for Germany today.",
+        "a": "No political items appear in the reference material."
       },
       "timeline": [
         [
-          "29 Nov 2026",
-          "The DAX 40 index traded above 25,600 following a 0.5% gain."
-        ],
-        [
-          "30 Nov 2026",
-          "Tech stocks remained in demand as the market recovery continued."
+          "30 Nov",
+          "German inflation slows to 2.6% in November as energy prices ease."
         ]
       ]
     },
     "Japan": {
       "iso3": "JPN",
       "label": "Japan",
-      "sub": "Bank of Japan head pushes rate hikes amid stock gains",
+      "sub": "Nikkei hits 60,000 as chip stocks surge",
       "ind": [],
       "stories": [
         {
-          "t": "Bank of Japan Stays Firm on Rates as Equities Climb",
-          "src": "Japan Wire by Kyodo News · BigGo Finance",
-          "b": "Bank of Japan leader Ueda says stock market drops will not stop interest rate hikes. Interest rates are the cost of borrowing money. The Nikkei stock average rose by 1,359 points to top 60,000 for the first time in two weeks. Semiconductor shares led this increase in Japanese equities.",
-          "i": "Bank of Japan Governor Ueda states that recent equity market slumps will not deter further <span class='term' data-t='inflation'>inflation</span>-targeting interest rate increases. Japanese equities surged as the Nikkei Stock Average climbed 1,359 points to exceed 60,000 for the first time in two weeks. Semiconductor issues drove the broader market recovery alongside Asian regional gains.",
-          "a": "Governor Ueda signaled that domestic asset price volatility will not alter policy normalization paths. The Nikkei Stock Average reclaimed the 60,000 threshold after rising 1,359 points, catalyzed by semiconductor concentration. The policy stance implies the central bank discounts transient equity turbulence when adjusting borrowing costs.",
-          "gloss": "inflation",
+          "t": "Nikkei Crosses 60,000 on Semiconductor Rally",
+          "src": "TradingView · BigGo Finance",
+          "b": "Japan's main stock market index, the Nikkei, crossed the 60,000 mark. This is the first time it reached this level in half a month. The big rise came from artificial intelligence and computer chip buying. Advantest stocks jumped 6.00% as a major chip-test company. Tokyo Electron stocks climbed 6.12% as equipment makers gained.",
+          "i": "Japan's Nikkei Stock Average reclaimed the 60,000 level for the first time in half a month. Semiconductor and artificial intelligence buying drove the broader equity index upward. Advantest stocks jumped 6.00% to aid the chip-test leader status. Tokyo Electron stocks climbed 6.12% on equipment demand, while Kioxia stocks surged 12.38% on memory buying. SoftBank Group stocks rose 3.50% during the chip rally.",
+          "a": "The Nikkei Stock Average reclaimed the 60,000 threshold for the first time in half a month, propelled by sustained semiconductor and artificial intelligence demand. Advantest shares jumped 6.00%, Tokyo Electron advanced 6.12%, and Kioxia surged 12.38% on heavy memory buying. SoftBank Group added 3.50% as the broader chip rally concentrated market momentum into major hardware suppliers.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5",
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yMVpudnU2dFVhbjQ1UDFSQlZQUi1NYmQyZFBTVTQ3OTlWSkhoakdpYVlaVF9oczczS1kzZFg5SUcyV1hVWll5SFNqbHRkbGgwZzdBanBrX1F0bGgzd3ZZeThBazhtOHZGYWhzNDJfaWtRc1RUUUE?oc=5"
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBIWkVXdXI4YUdxbWRVdnlvVjFRZ2RUVnBtOGgyT2VvTThEeHZHU2pkNkg4OGlOTjVMUkVTM1pnNWNfYmpZc0lmcDNwd0s1aDVtSnNGYnpwYWNObHdNZ01PYXdPZnJ1WUFoYzdrbVlfS3NqdExSQ09HXzdLaEJKZWxUX1N1RVJycUx6d0JWanA2VGRZUUNzYVpjM1F2dDFGTnZBTVRleTNxTHNVejJaYzhrYUlaRWN2SzR3UmpiMnlIbDEwTWc?oc=5",
+            "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3ZLNFY5bHJaUFdEejJhV2ZYNU9TZndhTVpOWEV6X1IwVHd5N1FLek5ZRHduQmZXUk0zY1hMUTJIdFJqQkowZGZpMWtfWjhnUzl5VmRfM3B1M0hUMVp1TDE2SVpKQmhtWXBCZ2tIdjRMSXRBenIyVzNWN05lU0hiSnJudHNmS0QxWTFpeldsN1hoUS1zVVpGc3V1Rk5ZS0RGYXp2MTRtV1VmUm05eTQ5MU9PNFhwZ05Ha0VMa3R1UGs1bkhuX091MGluSQ?oc=5",
+            "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSklkdHdVYno3cVotRzJCNXBQQy1SSkhSel9zT0VEWTNXN3lQLU14LW5QWEpETTVzc01YNHZtQnJFQXdNd1ZZWTJZdHFWcEg3NFI4ckI4eEE3UDZZMkx2bDVPRjNXZFlsc2pyT29ZcUZXbHY5eW1JOXB1b3kxR0p4N3Z3WUVhQlZkUFU3VWhCZjR5R29xSG1hVUlWeEl6dUFqaUlvM2FhTk16cUI0OHhzc1RoUHJJTEU5YlZka1dpWVZ0MW9nNzRpLWZ5UFdZNUhGYkE?oc=5",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE90ZEx1cUEzcU9QWHE0VG9aREEzTFFYWjZsaXM4dmJNaGZTYm1zcGhmR1FjUFNLYlVtMUo5Y1FkUWRWNUotVm1ad1NiNUgzWUVCM2tiWFBTaVRJa0ZNS2RoOWpIV1lmME0yaUk5M0Y4ZE9GX3FTekE?oc=5",
+            "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeEF6WkUwM0ZaZjJ2NGN1S2toVjg2Q3A2VVk2aW5vSnJfdy1sUkZaWlVEQzVBX0xzTkFVT3c2WUN4NHN4Y1NRU2hvaVhhYUlxTy1JUTNHVm51SmtGVFd0cXJXTE5wSlNJU01xU1hXd04zUl91aUlUTnB2YUlNY1FrX044em9teHU1U2Yyc1V4SVdfaW04TEFZRlJxS29OYTctZHNld0RLRnREYkx4UW1hRWdvdWJqRFpGZVROeEVKdkRiYXBjQm9HRjhBTG1LRTh0eDRB?oc=5"
           ]
         },
         {
-          "t": "Yen Strengthens on Monetary Stance as Railway Concludes Buyback",
-          "src": "TradingPedia · www.marketscreener.com · news.sbs.co.kr",
-          "b": "The Japanese yen firmed against the US dollar following hawkish comments from central bank officials. Central Japan Railway finished a share buyback program worth 10 billion yen. The won-yen exchange rate reached a 19-year low during these currency movements.",
-          "i": "The Japanese yen firmed as hawkish commentary from Governor Ueda altered currency valuations against the US dollar. Central Japan Railway completed a share buyback totaling 10 billion yen. Meanwhile, the won-yen exchange rate touched a 19-year low amidst regional <span class='term' data-t='carry'>carry</span> dynamics.",
-          "a": "Yen appreciation materialized via hawkish policy signaling from the central bank, compressing USD/JPY trading ranges. Central Japan Railway executed a 10 billion yen share buyback conclusion. Concurrently, cross-rate dislocations pushed the won-yen exchange rate to a 19-year low.",
+          "t": "Dollar-Yen Tests 160 Level Amid Intervention Jitters",
+          "src": "BigGo Finance · FOREX.com",
+          "b": "The dollar and yen exchange rate hovered near 160. Currency traders watched for possible government intervention to stop the yen from falling further. Federal Reserve rate hike bets in America pulled the currency pair in the opposite direction. <span class='term' data-t='carry'>Carry trades</span> faced renewed pressure as the yen showed signs of strength.",
+          "i": "The dollar-yen exchange rate struggled near 160 as competing pressures gripped the currency market. Federal Reserve rate hike bets supported the US dollar while intervention jitters constrained further moves. Yen strength built up as <span class='term' data-t='carry'>carry trades</span> came under threat.",
+          "a": "USD/JPY hovered near 160 while Federal Reserve rate hike expectations and Japanese intervention jitters pulled valuations in opposite directions. Yen strength accumulated across the session as unwinding <span class='term' data-t='carry'>carry trades</span> challenged prevailing positioning.",
           "gloss": "carry",
           "links": [
-            "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHh1eTBIeTNfcC1pb21kTmh0T1pnV2ZJVFZPS3Z0N2tHNExFRGF0dWRwekZ1V0NxMFp3SmhCX1pLZG16RU83YlRWamVka2k2WVNpbURVODJCT0pwcXdnZzBtUGs2TG5IS3hUV09EZldoMGZnSzhEbkxEYm8wQXdkY0RxRTlYLUV4Yk5zeWYwSnREaHNUVVhPdw?oc=5",
-            "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMjdMMGlPT1VfcEhieFJEdVJXWWFlZHVMSG1Jb0U0SGl4RGQ0WkNoRmpwRFdKX2w2UG53aDdWUVJiQjhGTmhHaEZrZDRXTXdjOEsxSnJXWlhwVUxRMGtyQVpnTHJLSGVXNEczNXNKOVEwQ1NXclRQdF9OUlhqWlI4UjQwVlFJNUJ4WUd3Y1RSYjJieEpNRDlPRE51QS1jRGFVMXVXcVpCQXkwdUdTLTdscTZPWnpGNHVmUG12V29XMA?oc=5",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HUmI1X0M2OGRuNGNIVnVOQXotWXE1Y2JkUS1DbmljY1lqVFdYVG1DTEdQTzJNd0YydERqSzJQZXJ0aEJ4NkVETzUzSEVhdWxtb09vVEdZb1pSa09ubk9uLWhXUExlMkNNUG1tbWx3?oc=5"
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDckp4Q2FXc2ZnUzBQQnNodG1KdU9nV29GZ0ZNV01DbDFvU0ZNUzI0RjZaU2FWa2hla25OWjJwajRqMHFsVHRBSHNqUjVzbjNmWi1FZ2lvTEo1dkdialdXWURrNkxfZndNZFM3a0d4LWY1czJLRmc?oc=5",
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWVCZVRSdVFkVlJpV1dSMTZ4MUJNU3k3X0l3SkNfZFBzQ2VjdFBEVmVzRkQxMUpEenZfUUx5aXdsNHg5S2lTMDFvUHZuTUJYd2FBLXFOdjZHNzhac0c5LU1KMkZpdGRTYXZJaG9ld2R1TzVVU0d3YXByZjZlNG9ub1dpRGxNQVd6VXJrNFBSLXFnc3pSM3E4RzdsRUV2WlJiQUk2LXBnS0t0Y3czcGcxN1Rnaw?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "The Bank of Japan issued a schedule for buying government bonds through competitive auctions. The central bank also called for stronger safety rules around stablecoins. A premium yellowtail fish sold for 3 million yen at an auction in Ishikawa Prefecture.",
-        "i": "The Bank of Japan published its quarterly schedule for outright purchases of Japanese government bonds via competitive auctions. Bank of Japan officials simultaneously demanded stricter regulatory safeguards for stablecoins. Premium yellowtail fetched 3 million yen at a regional auction in Ishikawa Prefecture.",
-        "a": "The Bank of Japan released its quarterly outright purchase schedule for Japanese government bonds utilizing competitive auction methods. Regulatory posture hardened as the central bank urged enhanced safeguards for stablecoin issuance. Ishikawa Prefecture recorded a 3 million yen auction clearance for premium yellowtail.",
-        "sources": {
-          "0": {
-            "outlet": "Bank of Japan",
-            "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf"
-          },
-          "1": {
-            "outlet": "grafa.com",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkxhNUxLYW8zVkxIenJpMFpwUlhEa1RzNUpMMFdMOUZIZGVsRl9HaC1tRXNMOFVtZzRoaVhscHJJdmRKS1dSR0FGczVYalFDVVBRSHJ5SUFFZzhVZm9hRTZ4UmJlZmFvMm5EOEdfVDJqTmJNYUZBUUYwRGo5eFFqa0U4cjBhSWhqQ1d4X3VZRXZvUUdaS0dUWVRJOWhMU01EY01yNmkyOEFYNzJuUEJNbVYxcEI0TE1BQ3g5SjlzRzVudW9LSkpnSzdTdnpfaV9KT2Ezcw?oc=5"
-          },
-          "2": {
-            "outlet": "毎日新聞",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QbmRWTTV4dnF1UjZfbWJfQjhERldsNUlBUGV2bnZCWHVnY3ByU0JUZkJybVZ5SkZ0WC1RcDRjVlc5cC1oTXJ1OUt0RzkwSEloZldONTA5c0Y1d05PcFlVZG9YY0tzdG9mN0xGelAybGRiZnM?oc=5"
-          }
-        }
+        "b": "Japan plans to update vehicle safety rules. The government wants to apply autonomous vehicle recalls to artificial intelligence developers. A report from Nikkei detailed this upcoming regulatory change.",
+        "i": "Japan will extend autonomous vehicle recalls to artificial intelligence developers. Nikkei reported the upcoming regulatory expansion targeting software creators alongside traditional manufacturers.",
+        "a": "Japan plans to extend autonomous vehicle recall mandates to include artificial intelligence developers, according to Nikkei reports."
       },
       "timeline": [
         [
-          "30 Nov 2026",
-          "Central Japan Railway completed a 10 billion yen share buyback."
-        ],
-        [
-          "30 Nov 2026",
-          "The Nikkei Stock Average surpassed 60,000 points following semiconductor gains."
-        ],
-        [
-          "30 Nov 2026",
-          "The Bank of Japan published its quarterly schedule for outright government bond purchases."
+          "30 Nov",
+          "Nikkei stock average crosses 60,000"
         ]
       ]
     },
     "China": {
       "iso3": "CHN",
       "label": "China",
-      "sub": "Yuan movement, auto launch, and factory activity data",
+      "sub": "China enterprise revenues, land auctions, and new fundings",
       "ind": [],
       "stories": [
         {
-          "t": "Yuan Stays Near Multi-Week High",
-          "src": "TradingPedia · Investify",
-          "b": "The yuan is China's official money. Its value stays near a 4-week high against the U.S. dollar. This currency is on track for its fifth straight monthly rise. The central bank nudged the daily official rate for the yuan.",
-          "i": "The yuan hovers near a 4-week high and is set for its fifth consecutive monthly rise. The People's Bank of China nudged the daily yuan fix against the U.S. dollar.",
-          "a": "The yuan trades near a 4-week high, tracking toward its fifth straight monthly rise. The People's Bank of China set the daily yuan fix slightly against the U.S. dollar to manage the trading band.",
+          "t": "Chinese Top 500 Enterprises Revenue Crosses Threshold",
+          "src": "BigGo Finance",
+          "b": "The biggest companies in China reached a total revenue of 110 trillion yuan on a new list. The count of firms making 100 billion yuan grew to 275.",
+          "i": "The top 500 enterprises list recorded total revenue topping 110 trillion yuan. Companies with revenues crossing 100 billion yuan increased to 275.",
+          "a": "The enterprise aggregate reached 110 trillion yuan in revenue across the top 500 cohort. Firms in the 100-billion-yuan bracket expanded to 275 entities.",
           "links": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenhyU25UZm9ZU25EZTJHQ1lPcnVKdHdnQ210Y3JaeERWb0NEZDNpZ2V1cDAybk9feEtoRmV0eEtsampwVm50U0NLQ1N6ZFpIWlJ4b3ZsTTZJM1dUdE9qakVwRGlUOWhzeDJGeE1YWkI5Smd2S3NEcl82eTFJZEplSW54c3g2dENjblpkanV2LUhWdzItNmgzQkVoNA?oc=5",
-            "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmFuUFBXb2wySjRCNEM1TE5oTERGT0EzT3BNc1I4Y01OV2tVLWwzOG1HVk1kNTZGMnpzdUNCQU9ubV9JaUJvMjhnVmtBeDhvcktWczkwcGZyX1lGc21FTEkxcmM4U2dONmw4NzdxbnJGMC00VmRMRjNDak5zMWtIT0JCN3FFeWVuUF9VVDNQWG1jNjQ4TEJjTkdIM0tXMDJoOVNVVU52aW9WTm9heVI2dw?oc=5"
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYmRNZ1pqM0JuQ3FBNWhkbkNOOWpuZ2pvZ3E2cmc4ZlU0aENUUWt1aldKa1puUS1nOEFzSXp6ZTZoU3gxMW9sektFU1VkX0N2NnRQZVZlQVdyTGJxWU1jX3FPR3RvSk9FMkIwSTN5UXlmRTM5Wnc?oc=5"
           ]
         },
         {
-          "t": "Great Wall Motor Releases New SUV",
-          "src": "Paul Tan's Automotive News · CarSauce",
-          "b": "Great Wall Motor launched the second generation Wey Lanshan SUV in China. This vehicle features a plug-in hybrid system with 693 horsepower and a 350 km electric range. The SUV arrived cheaper than promised with 510kW of power and 1471km of total range.",
-          "i": "Great Wall Motor launched the second-generation Wey Lanshan in China. The boxy PHEV delivers 693 horsepower and a 350 km electric range. The vehicle debuted cheaper than promised with a 510kW output and 1471km of total range.",
-          "a": "Great Wall Motor introduced the second-generation Wey Lanshan PHEV in China. The vehicle offers 693 horsepower and a 350 km electric range. Commercial deployment arrived below prior pricing targets, featuring 510kW capacity and a 1471km aggregate range.",
+          "t": "Shanghai Land Auction and Venture Investments",
+          "src": "BigGo Finance · Dealroom",
+          "b": "Shanghai held its first land auction under new housing rules. The event raised 4.97 billion yuan. China Resources Land won a residential plot in Pudong for 3.315 billion yuan after 139 bids. Meanwhile, Rydberg-atom startup Atomni raised tens of millions of yuan in seed-stage funding.",
+          "i": "Shanghai completed its first land auction under revised housing rules, generating 4.97 billion yuan. China Resources Land secured a Pudong residential plot for 3.315 billion yuan following 139 bids. Separately, <span class='term' data-t='inflation'>inflation</span>-adjacent venture Atomni secured tens of millions of yuan in its seed round for Rydberg-atom tech.",
+          "a": "Shanghai cleared its inaugural land auction under the updated housing regulations, yielding 4.97 billion yuan in total proceeds. China Resources Land captured the Pudong residential parcel at 3.315 billion yuan across 139 bids. In early-stage financing, Rydberg-atom startup Atomni secured tens of millions of yuan.",
+          "gloss": "inflation",
           "links": [
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yYU9yTFA3QU1yR043cWZBVnMtbXZFS2ljTlVIQ3prdkJaMFh3c3pnU1RZZlk2YzA0NDNHNjFrZ0VsN09LVkJER3FCM1NDSkk2bk5QSTE5R1QtbzV3Zk1EbVlyUms1anVkakhic1NOOGd3LVRnUzJJWnlZZw?oc=5",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTE94aVpQNi1tSjBrWHJQakcyWDJUdzNJMWxrOWVqOEpvRm1Zb3JOZVoyNy1iRXNyaXFNVy1PYlk1ZG1OWW4za1NMOGo3QW4zOTNNdEJXSGtSVDRTNld5NkI5OHdNU0dLcnNwOTc3Y0tPMFlubGgyMVUxRw?oc=5"
-          ]
-        },
-        {
-          "t": "Factory Activity Declines as Nickel Prices Ease",
-          "src": "Wisevoter · The Standard (HK) · Shanghai Metals Market",
-          "b": "Factory activity in China contracted, causing nickel prices to ease. A Shandong aluminum smelter lowered its December prebaked anode tender price by 154 yuan per metric ton month-on-month. Chinese banks plan to cut rates on interbank demand deposits.",
-          "i": "Factory activity in China contracted, which caused nickel to ease. A Shandong aluminum smelter lowered its December prebaked anode tender price by 154 yuan per metric ton month-on-month. Chinese banks prepared to cut rates on interbank demand deposits.",
-          "a": "Factory activity contraction in China pulled down nickel prices. A Shandong aluminum smelter reduced its December prebaked anode tender price by 154 yuan per metric ton month-on-month. Chinese banks reportedly moved to lower rates on interbank demand deposits.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdDlBczVrX09tRGxVSkphLWNadWFMYUFjU05nVmVteGcxb0dIWkFuUjlMQ2l2anJLSjR1NGpKbTV5a2dIYnc5YjM5LWJfZ1JvMnd5RHNKVjBHalRjcThmT3BiWnJiTTBGVHEzVFdLd2xpbnNJRnRaTERzSHBWcHZ6d1pfRE5kMjcyWWhtSQ?oc=5",
-            "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkZSMFpqcjdIUjdkeDVEYmhrbUpoaU9sZnV4UkNtOTdrRy1FR0hFTHZMdnVBSGdodS1DVGNFMTIyQmNGTkdPVC13cThrMnk0bjRrUTk3WHA3TnFFY0VMaGZuUm9iREFfUU16OVBFZEJSbVZQYmRJYXE1VWhBSUIyYVl5SVhLY0hIUnE0NkNiam5Lb0d5bnI5Y2FuQzdReHRrMnFMeGQ3QVA0NWtEbVpNWERVNUhkOVBDTWhlYQ?oc=5",
-            "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcFQ0WThpNWJIMXhGZGx0cjJuaW53NzktTE01cXdqb1VxT0RMRnZ5RjEwR0pfcEFQWmlPWGF5eldYMzNXZUJuX0NWak9hdjJzSmVBamZ2bG9uQnlVWG8xSXZfenZzNnVsQVBUUUs5MUpQMTBhci1YTTFGTlBHOVpsc0RneDNTQWRHWEdTdjJSM1JoZW5iR0VNbVRESmNPY2g2ajJRMXRVTkdmRmRRRTBvM0hpeGJ6TEFBYzdya2FLZzloTjJMV1Z2aGk5ajVOLXJmLWlseTNMdFZxM1Q5b2pGMTBRb21HQlBzczdrSzUzdUlSS3J4?oc=5"
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwT3dJRUtfVUFlaGUzRmJwRHY3Zk9WNDlMQXZfamFpV0V4U1hiVlN0TWdFUTNWSGZIakZFTWJhUm04MnV5cDNjc1BGbXRCVU9mTWIxQVJ6SUZLZG9vSVNLbUxIS042djVrU0pLcl9zeVlFbnNKT1E?oc=5",
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT01fQkpoeWlRa09RWklmVHlVNVY3Qk1Ra2hyeWpxOVlva2ktR2JxMUFma3pVc3o2UV9fMGxiQ2hWV3VIZTNhcEJhcFhKSXB3RXF5MUh3NTNvYmhTN1NiTnJEV1lrZ3VkNHRDZGdoOUJlUERoNGNpeW1HYnVnRXFOdVc2UzFFZUtoUmpyRjFKVThtOU5lUXpSZFB2Q04ybHkzbEZXQWFVZw?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "The reports do not discuss government policies or political events.",
-        "i": "The provided sources contain no political updates or government policy announcements.",
-        "a": "Macro-political commentary is absent from the underlying source material."
+        "b": "Reports noted comparisons of financial systems and market performance metrics.",
+        "i": "Commentary contrasted institutional frameworks while equity benchmarks drew regional comparisons.",
+        "a": "Discourse centered on comparative monetary frameworks and relative equity performance indices."
       },
       "timeline": [
         [
-          "30 Nov",
-          "Shandong aluminum smelter lowers December prebaked anode tender price by 154 yuan per metric ton month-on-month"
+          "30 Nov 2026",
+          "Top 500 enterprises list released in China."
+        ],
+        [
+          "30 Nov 2026",
+          "Shanghai holds land auction under new housing rules."
         ]
       ]
     },
     "India": {
       "iso3": "IND",
       "label": "India",
-      "sub": "Stock markets rally and RBI auctions short-term cash",
+      "sub": "Indian stock indices record strong November gains",
       "ind": [],
       "stories": [
         {
-          "t": "Shares Surge and Central Bank Runs Cash Auctions",
-          "src": "Reserve Bank of India · BusinessLine · Moneycontrol.com",
-          "b": "The Sensex index jumped by over 1100 points as bank stocks drove a midday market rally. An index is a tool that tracks the grouped performance of certain shares. Indian shares headed toward their best monthly performance since April 2020. Meanwhile, the Reserve Bank of India ran two overnight variable rate repo auctions to manage liquidity. A repo auction is a short-term loan mechanism where banks borrow cash against securities.",
-          "i": "The Sensex climbed past 1100 points while banking shares propelled a midday market rally toward the best monthly return since April 2020. The Reserve Bank of India allotted 50,009 crore rupees in a one-day variable rate repo auction at a weighted average rate of 5.69%. A second variable rate repo auction later the same day allotted 75,001 crore rupees at a weighted average rate of 5.65%. These operations adjusted liquidity after overnight market segments recorded zero volume on November 29, 2026.",
-          "a": "Indian equities rallied aggressively, with the Sensex advancing over 1100 points and the Nifty surpassing 25,900 amid supportive global cues and banking sector strength. The Reserve Bank of India intervened twice via overnight variable rate repo auctions, allotting 50,009 crore rupees at a 5.69% weighted average rate in the first tranche and 75,001 crore rupees at 5.65% in the second. These liquidity injections followed zero recorded volume across overnight segments including call money and triparty repo on November 29, 2026, reflecting localized funding friction despite the broader equity exuberance.",
+          "t": "Nifty and Sensex Record Strong November Gains",
+          "src": "Multibagg AI · The Times of India · INDIA New England News",
+          "b": "The Nifty 50 index is a group of fifty major shares traded on Indian stock exchanges. Shares are units of ownership in a company. The Nifty 50 gained 3,097 points during November, translating to a 13.43% monthly rally. The Sensex index rose nearly 1,700 points to cross the 85,000 level. Both indices reached 11-month highs as Indian markets recorded their best November in 21 years.",
+          "i": "The Nifty 50 advanced 3,097 points to close the month with a 13.43% gain. The Sensex climbed nearly 1,700 points to top the 85,000 threshold. Both benchmarks touched 11-month highs following November's strong performance.",
+          "a": "The Nifty 50 closed the month up 3,097 points at 26,150.55, capping a 13.43% monthly rally. The Sensex surged nearly 1,700 points to cross 85,000, driven by the closing auction session volatility and a 106% rise in the 26,150 call option.",
           "links": [
-            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64064",
-            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64068",
-            "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRzMwb1JNQnktUl9nWVB2NUYybGkzYjFiT2dJM0VOT3pkakctOHhQd1dXYUZxQXEtQXluQ2pjSTNxMXU1cnlxSktfRk10MVZRQzBWSG0yX1lTeXpIX0pFczlkVFNWQUs2bmJsdGxvazBmTWFvNTZCN1ZPdXQ4YkF6ZnRHQ0FJdEc4dGY5OTU5NHdleGdYZzl5bXlMeFRZVXhYZHRQYWgwS0ZLV3c0STNCcHhBWVpxeEs4WGc3a1ZyONIBxgFBVV95cUxOM2ZMcWlLenU5UXNVZFdvUEp1Nkl6ZTJMN0FjNnpMT3ppbGtlSkdiejAzbXV3ZE9OZHFjN19nVzBLblM5dDBENk5BZzR4c2trdnFoU0VwUVhTSG1tSFlyV3Q5d3g3UXZVVWQ0RmpFVXJSVFZpSGx5NnNYNzIzcjhUUWRZWHdiQ0d5SnZ0R3JKcW0xSG9zUEhtQTk0bEpVWk8zN1ptR2E0M0xJeUJ4RDZsc0lCTl9WUnpsZllDY0V0NWpYVmJIZ2c?oc=5",
-            "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONnJFUzFnSDdvUVBCbHRieEFCcVhCR0VudWpKS0ZXa2ZNTHRNb2loZVUydG00b0NmOWhDWEV0UmNaQk1LQnNJVDFqMjJlU3Q2SERBd09qbGdkNEJCN0huSFlqbWs2VFFoSUZMUElzeWFGRk9GNTVmelpNakxiRmtxTU5abEFqbFZyel80RVNMdHhTallhWWVtNThQd3NPTDNZR09hckFjUF9NMlNiSHJNbFl2c2lQcU8tME44alhGRVV3X1R0b1NnR1kwRkgzb1UyUWpMNWJXNThyQkNvMjZScXNBUWFOMU1fcjE2c29UU2dPd2M?oc=5"
+            "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXg1c2JUZ0ZhbVd3WFNWVWQyWnFnS3RYakVVODVCMlBFZjhRM0FBSGZNUGc5TmRwNEw1REZiUWRIM09DUHRXYWtUX0xmTDJ6ejJhZnNlazNuWEEzYWdTQlFQX0JKZlRzcEJSbEFGVEs0QkI5djRLYlNqUmNxelE2U2pCazkwMWRlamllZkxNQlJyNjNUWUF4OUNXVFY0WXg1YTdrUnJzM1lPdzZPMndFXzl3?oc=5",
+            "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0NSdEpBWVRDWG1lbE1oWW5LaDhlREdBaDBoRE9jUkxDRDNRbVVDbFd6UWVhOG9TWmxPX2ZUMUtncW1jd1JGLW56R0NjZEttSks1MGFQcGMtMUtUX2ZmQXo3NHI5LVB3dE45c292WTlhazF0UW9zQzZ5blcySWVZaVZUZGhTMkI4dEprSjNuZjM3VXB4emwtaEI3N29kWEJiSjN6RG9n?oc=5",
+            "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVy1veHQtalBMM0RfbnNrQ29iaDNtNHlubTRsWllZNW5UcEtIT3BfN3ZTRTBZX3JPRGFuelhUZXFEQVM2cS10a1djVm5hekFRUFpwQW5VemFSTlFybGh3UXR1VFNxc2xxNkZzSGxlaFdPOVAxcXBmemp4NXZqaGJ6QmktNnVtTDE5aGppQXdoZGVlajNoR1pXaDhjWHk2YlliQlZKRGhpSk1TWFZ6bGNHRkIwSVVZQnpMRkgzMtIBwgFBVV95cUxPZUhRQkxIb3cwc0wxNUs0eXk3NC1fSENkVWhyQ2k1VlRiNzlkamZ1Z3dFLTRwNnpNdjR1UGliUjRNdXZza1FuWE9YTWVsWk9JRmhLaFYyVzA1YUEwM1ZxSXI4WWxuTkNhdjJSb0lwMzdzaXlSajl0YnZCcWd4VDlvaFZFOUUzblNNeTU5blhUTWJER0F5S3d6VVNtRkhIc1oxSzZYWUF2dUxpZnhLYW10ZC1UN0doZ3VOT3d2MHdwMTlDZw?oc=5",
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTEstOUhzaG1vQTJjU3ZUNzJwQjhlckNRNklQenBrZDZxLVNkZHMxMVhBOERQai1fRnNGc2VOck55MWdGeHcwWU5RcVIxcldvT1lWSlVueldEdUtvWlBTbWJabldPZXR1SUV4UEZlY2dPVENoUWJ2OGxMZGxWSjFPZ1VDaUlEamFoeVlYVFFNbzdzSnVieHZxeXdxREZ1SDkwS3dRYkNuWQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkNPSG1SRTl0QkRCUFVmX1NsTW1NdDlSTjRXTU9pZGZ3MENwdGtYTXZSYXhTbHBGT0VkTDVzNjVjM3N5VnV5aEJCOVlmd1o0Y19CSWtrTGhKdVJGbGF2QWR0RHhXQS1jTVlYd1JtVG5HSUd1SzlleWtfMFJwV0JkQUphdkkxb0JhU1o4bVN3bzF4QWQ3N0RaVks1ZHVXYkRia3RYMTdKTFllVUlPNXJ6Rjdkcw?oc=5"
           ]
         },
         {
-          "t": "Foreign Investors Buy Bonds as Rupee Gains",
-          "src": "Moneycontrol.com",
-          "b": "Foreign portfolio investors returned to government bonds as the rupee currency strengthened. Bond yields softened across the market. Yields represent the return an investor gets on a bond, moving inversely to the bond price.",
-          "i": "Foreign portfolio investors re-entered sovereign debt markets as the rupee firmed and <span class='term' data-t='gilt'>gilt</span> yields softened. Lower yields followed the currency appreciation, drawing overseas capital back into local fixed-income assets.",
-          "a": "Foreign portfolio investors renewed allocations to sovereign debt as the rupee appreciated and benchmark yields compressed. This capital return underscores improving sentiment in local fixed-income instruments despite shifting domestic liquidity conditions.",
-          "gloss": "gilt",
+          "t": "Reserve Bank of India Schedules Variable Rate Repo Auction",
+          "src": "Reserve Bank of India",
+          "b": "The Reserve Bank of India is the country's central bank, which manages the money supply and banking system. The Reserve Bank of India announced an Overnight Variable Rate Repo auction for December 1, 2026. A repo auction lets commercial banks borrow money from the central bank for a short period. The Reserve Bank of India set the notified amount at 1,00,000 crore rupees with a one-day tenor.",
+          "i": "The Reserve Bank of India scheduled an overnight variable rate repo auction for December 1, 2026. The central bank set the notified amount at 1,00,000 crore rupees with a one-day tenor under the liquidity adjustment facility. Banks will bid for funds during the morning window ending at 10:00 AM.",
+          "a": "The Reserve Bank of India announced a variable rate repo auction for December 1, 2026, targeting 1,00,000 crore rupees over a one-day tenor. The liquidity adjustment facility operation runs from 09:30 AM to 10:00 AM with a reversal date of December 2, 2026. This liquidity management action follows a review of near-term funding conditions.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMFhQWXlBZ1VzY1gwdG5pR2JsVG55TGtTT3N2dDlQZl9WYlVnMWU5QnRVRks1Sk9ldzV6dVAxSnRERUp1MWc0V2RfdG45QjlRcVN6TFFlOXZrdmJfdGRFeFN1SkZPS1FOOXFKWFNEdlpMX1FYdmpqVVNDeEllWGpFMGZpWDhzeENjR2E2VGJpVktydmRwSnlFYkY0V0R6NENIRkZkRUd3TUhqVFVZdVhJQ1M2M1NBbUJRVjU3Ty1RVGo?oc=5"
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086"
           ]
         }
       ],
       "politics": {
-        "b": "The Reserve Bank of India published its half-yearly payment system report for June 2026. This report details trends in payment transactions over the past five calendar years.",
-        "i": "The Reserve Bank of India released the half-yearly Payment System Report for June 2026, analyzing payment transaction trends across the preceding five calendar years up to the first half of 2026.",
-        "a": "The Reserve Bank of India issued the half-yearly Payment System Report for June 2026, compiling structural transaction trends and payment ecosystem developments spanning the prior five calendar years up to H1:2026."
+        "b": "The Chief Economic Adviser stated that the Indian economy will clock 7% gross domestic product growth in financial year 2027.",
+        "i": "The Chief Economic Adviser projected gross domestic product growth of 7% for financial year 2027.",
+        "a": "The Chief Economic Adviser confirmed expectations for 7% gross domestic product growth in financial year 2027."
       },
       "timeline": [
         [
-          "27 Nov 2026",
-          "Money market overnight volume reached 747,993.99 crore rupees at a weighted average rate of 5.73%."
+          "16 Oct 2026",
+          "Reserve Bank of India sanctioned the amalgamation of Emirates NBD Bank Indian branches with RBL Bank."
         ],
         [
           "30 Nov 2026",
-          "The Reserve Bank of India conducted two variable rate repo auctions totaling 125,000 notified crores."
+          "Chief Economic Adviser stated the economy will achieve 7% growth in financial year 2027."
+        ],
+        [
+          "30 Nov 2026",
+          "Reserve Bank of India announced a 1,00,000 crore rupee variable rate repo auction for December 1."
         ]
       ]
     },
     "Brazil": {
       "iso3": "BRA",
       "label": "Brazil",
-      "sub": "Petrobras asset changes and digital currency flows",
+      "sub": "Petrobras target cuts and currency performance",
       "ind": [],
       "stories": [
         {
-          "t": "Petrobras Pursues Asset Control and Adjusts Output",
-          "src": "ad-hoc-news.de · CPG Click Oil and Gas",
-          "b": "Petrobras is a big energy company owned partly by the state. It wants to buy full ownership of an oil field block in the Campos Basin. At the same time, the company paused production at its P-77 facility. This pause waits for approval from the government regulator. The firm also plans a payout worth R$15.6 billion.",
-          "i": "Petrobras moved to secure full ownership of a Campos Basin block while halting P-77 output pending regulatory clearance. The energy producer balanced these operational adjustments against a R$15.6 billion payout following a capital downgrade. Meanwhile, Seatrium maintained a workforce of 7,000 at its Aracruz yard with potential for 3,000 more jobs tied to future platform awards from the state-backed oil major.",
-          "a": "Petrobras consolidated 100% ownership of a Campos Basin block alongside freezing P-77 production pending regulatory consent. The operator weighed these adjustments against a R$15.6 billion capital distribution following a recent ratings downgrade. Concurrently, yard operator Seatrium sustained 7,000 positions at Aracruz with upside potential contingent on prospective platform contracts from the producer.",
+          "t": "Petrobras Faces Target Cuts and Caution",
+          "src": "GuruFocus · TokenPost · TradingView",
+          "b": "J.P. Morgan lowered its target for Petrobras shares to $18. Brokerages cut their outlook because they expect weaker cash returns from the company. Options trading shows traders are feeling cautious, with the put-to-call ratio rising to 1.09.",
+          "i": "J.P. Morgan cut Petrobras to Neutral and reduced its target to $18. The downgrade stems from a weaker cash return outlook for the firm. Meanwhile, the options market shows a cautious tilt as the put-to-call ratio climbed to 1.09.",
+          "a": "J.P. Morgan downgraded Petrobras to Neutral with an $18 price target, citing a deteriorating cash return profile. The derivatives market reflects this sentiment as the put-to-call ratio advanced to 1.09, capturing heightened downside hedging demand among options participants.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcEU4WVgyN19BT2dyQWl5aFg5aWlWcDhSMlRQV2l5OWxHbDJsVHJVOE5YN3FENFNBZVR4cmk5QUlUc3JJdWhvQy1GSGNDd1RoblJ2M19BU0xCby1yTnp5ZGhacnRyaEpNX0U2WnZINTUxdkFsRVhFM0E0SmhsTTBxcHJoX2VfOE5Rbko3Z3RnMFZBbVpYVW8wa05WaHJGZC0tZ19qcjJwMUctRDFhS3NlYk1DbUhCTVYyUmxqclNDTThkbS03UlNhekRVWEFjV0ZEMlZNRFdJb1IyNmZ5WmR5NkZIZm5BOTlkMFNwX3NfQUpFcW8yZHdRWUt1bDFDX04xbVE?oc=5",
-            "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUWE5bjgydDVKMHl1bThWSlZKWndIbzlveDFKRWhZMk5jQ1c4UnRSWUdhSHVKZFlaUEIwdWNwYUNFc1FnMi1STDZURnF2SFpfZXlRRXFGLWFvdDlNdEU2RWs5Sm1ScnlLSGZZUkp2RkFIQ0RlWDhfeXp3RTJZNWdHTm53UUN4RlM5d1VUWWstc1dQRHNlQm0xWjVZeHRsalNrR1dhSjZ2VTBPRFFGdVZJdzR4S1dhV0hvOXo5VjN6OXZYRVNjVEgzeFVGMklIeEY0RXd4WndlYnpRVnlUaGxYUHFhNUpoVnVRTnhfb2FR?oc=5",
-            "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcjBlWGl6a1B6NmRsODJfLS1yUTNnVVhWUmlib1hMYjRuM0JUYXg0NmFZVDRRNk5OVXo0STMzd20yRnlrdUtfWF9MNGpMbVVJQXVZa0t2bTU5RzVia3MwSTVJbDllTlBYTUdGaTZRT3RwTFhfUjV6YjRqTUU0LVBNWDJaR1RQS0tBdjBWY3Joc3Qtdy1vSzREUVIwUFR1bmttR29pWmR5WkJVSXpKWDgtRVdXbGgyMTZZel9hRkJLa2cwWVpYU2pZOXJwdEZ3cl9FcHFTTUFIOG4ySUlNN3Z2YzhyUnd3Tm9CaDdvRw?oc=5"
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2FDeU40eEx6ZS12OHVQdVM3Rks1MmdWdlBfYU9ISHNVNkEzdWJmb3dieWt2Y2dkeGlnM2ZJdWpiaV9OdmNxa3JMNHhheV94QmFGRHIwMmpfMy1MeUZNMVdCZDdOSDJOQkxvczJXQWstZTVWcl9pYjBsQ2p1bHc0NEFPSWc4VFZFMGNQQlZQNWNkdGNHT3UzM2NWUnl2VXlKb00tMjdhQjhmV2ZRUXc?oc=5",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lRVhhbUota3oxWFZ6Ym5sLVg1a2dqV3RBQTF3U0I2SXQ1RWtib1Fsa3dMRUpoSm9sTWRFNExBa0NhZ1BEQ2xCaUNIQ3Q5Q0pDRUpvbkZvTjdSUQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTd4c2Nkem9FeUw3N2VqS3M2ZkRHUUhILVoxZHJmUms3ZDkyVGdCZDQzU3J2RUhlMjY2T0JjTWdiMkdrVXZZd3pSR01jc2hQc0MtTmFPeVhNdzFiOTd3VUlUZXBGU1lnV2gtc0JyXzFwVEZEUzZwbFdyYlpPM2RYTmoyZm9DYWQ4enB2ZW1FNk9JQ1hCSERNNDZTeFBJakFNLUdReEI2a0FNYmxjNFhUeW1USzRWbFVZbVY0SHFWVk10N0hkMlo4NA?oc=5"
           ]
         },
         {
-          "t": "Digital Asset Flows Shift Across Brazilian Markets",
-          "src": "Pluang · www.tokenpost.com",
-          "b": "Cryptocurrencies are digital money that exist online without a central bank. Bitcoin saw large money outflows reaching $46.59 million. At the same time, inflows tied to the Brazilian real reached $7.28 million. Bitcoin led both the largest crypto inflows and outflows overall.",
-          "i": "Bitcoin drove significant digital asset movements with outflows totaling $46.59 million. Conversely, Brazilian real crypto inflows reached $7.28 million. Bitcoin maintained its position leading both ends of the largest digital token volume shifts.",
-          "a": "Bitcoin commanded market activity by pacing both inbound and outbound digital asset volumes, culminating in $46.59 million in net outflows. Simultaneously, fiat-linked activity registered $7.28 million in Brazilian real inflows. These contrasting vectors illustrate segmented capital reallocations across domestic digital currency platforms.",
+          "t": "Brazilian Real Tracks Fiscal Policy and Dollar Moves",
+          "src": "FXStreet · ad-hoc-news.de",
+          "b": "Societe Generale notes that relief for the Brazilian currency depends heavily on government spending rules. The Brazilian Real has eyed further gains against the US Dollar. Meanwhile, the main Ibovespa stock index closed down 0.13% at 176,573.",
+          "i": "Societe Generale highlights that market relief for the Brazilian Real hinges on fiscal policy. The currency has targeted further gains against the US Dollar. On the equity side, the Ibovespa closed Friday down 0.13% at 176,573 due to foreign exchange pressures.",
+          "a": "Societe Generale frames ongoing market relief for the Brazilian Real as entirely contingent on fiscal policy execution. Spot dynamics continue eyeing further gains against the US Dollar. Across domestic equities, the Ibovespa index finished Friday down 0.13% at 176,573.",
           "links": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDRRZ3VnLXJsNldvaGxpMW13UHV2YWtMQWRhd2xXTmtFV3RBNjNfX2tPTHU0dkJVYnZuc1VNVjd2VUR4Z1ZmSWdfRjNCYTBSV2NjMHR1bTFkT1ZGZDZ5MWZvMjNSM1pwM1FjNElkUmJPOEhRd1A1dC1nektOTVktUGFIbjM1NFJyMUpHRER4bDFEazNwRHNoZ3lpbnY?oc=5",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBocm9UZ2Vkc2xYRkNFa05tZGhkUHJiTWtxbGtWQ2pMMTgzZEdzcGNMc3FnUDNfLU1GN1I5LU1FLTNNLU5xOUFobkVlZi1Nd2NZUV9sLVVDOUpOdw?oc=5"
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2o5SWhkSmh5TkF4MFU4VG11RVJzbms4NkgtZTRVMkhqUzVRSVFFQ1dubWV3WHRVRjluT1VLbko3b3JRRVNTREtvU2JyY2Q1NG1jLWVMTEs1eDdTZWxFZS14T1hSR2JjLURMMWt0Rm9MSGJfemMxWERPdWVxNmNscHJmVzc0eHlZOTNtcVpBZENNTHRHWHdWZnBENjBGWWwzbjY5Y3dfNGxPajV5QjZZcg?oc=5",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMURjd0lLeVRDR1ppbzhublFKSzNoNXYxNmhKa2xkNjFXU29wa1g2SzRJN083SDlsMHptaUZOZzU4VkxGUFZRMTdtdTZ4Q1Y0WVo4ajZHNnhFNGtpUkw5UW42d0Z6dE4yY3ZzREZGVDVrQ3N6Vi1WY1NKM2dzeDUwaHZrUy0zX2pHMlhrVE1GcW9HN2NubDJVV2g5akJ5UHFmbkxSVWpKUE1YLUFYd3pDWQ?oc=5",
+            "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjhQRlVwNm00UGR3bWgtLXI5OHpNcnNtSjRMenc1RVN1X05GeXdpaVdRdnQ3MFdJcmlkZ19lMTlPZkNteFJINFNYTGxNV3MzRXU5X2h2clpudURjU05saW9takJ6VEw2UHFsTjJkR3RMZThhcjhGQV95MDhoeUxJYmRUUEtCQmNTSUl1bUtQaG1ON1hHVXhSZzVaZHhTZlhOc2EwZGk4QVM4a1M2dnBGOTFB?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Government regulators hold the power to approve or stop energy production projects. Petrobras must wait for official permission to restart output at the P-77 facility. These state-linked decisions affect corporate capital plans and local employment.",
-        "i": "State regulatory oversight directly dictates operational timelines for major energy assets like the P-77 facility. Petrobras navigates these bureaucratic approvals while managing state-influenced capital distributions and asset consolidation. Local industrial hubs like Aracruz remain sensitive to these public-private project awards.",
-        "a": "Regulatory bodies retain direct jurisdiction over production authorizations, exemplified by the P-77 freeze awaiting state clearance. Petrobras balances these compliance mandates with state-directed capital distributions and asset acquisition strategies. Industrial capacity at shipyards like Aracruz directly depends on these institutional procurement cycles."
+        "b": "Government spending plans remain central to how financial markets treat the Brazilian currency. Analysts emphasize that fiscal choices dictate market relief.",
+        "i": "Fiscal policy serves as the primary transmission mechanism for currency sentiment, with market relief hinging directly on government budget paths.",
+        "a": "Fiscal policy anchors currency valuation models, dictating whether sovereign risk premiums compress or expand relative to the US Dollar.",
+        "sources": {
+          "0": {
+            "outlet": "FXStreet",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjhQRlVwNm00UGR3bWgtLXI5OHpNcnNtSjRMenc1RVN1X05GeXdpaVdRdnQ3MFdJcmlkZ19lMTlPZkNteFJINFNYTGxNV3MzRXU5X2h2clpudURjU05saW9takJ6VEw2UHFsTjJkR3RMZThhcjhGQV95MDhoeUxJYmRUUEtCQmNTSUl1bUtQaG1ON1hHVXhSZzVaZHhTZlhOc2EwZGk4QVM4a1M2dnBGOTFB?oc=5"
+          }
+        }
       },
       "timeline": [
         [
-          "29 Nov",
-          "Petrobras reported a R$15.6 billion payout alongside production halts and asset changes."
+          "30 Nov",
+          "Ibovespa closes Friday down 0.13% at 176,573 on foreign exchange moves"
+        ],
+        [
+          "30 Nov",
+          "J.P. Morgan cuts Petrobras to Neutral with an $18 price target"
+        ],
+        [
+          "30 Nov",
+          "Petrobras options put-to-call ratio rises to 1.09"
         ]
       ]
     },
     "Saudi Arabia": {
       "iso3": "SAU",
       "label": "Saudi Arabia",
-      "sub": "OPEC+ deadlock and Saudi industrial supply deals",
+      "sub": "OPEC+ defers quota decisions as Iraq clashes over capacity",
       "ind": [],
       "stories": [
         {
-          "t": "OPEC+ Delays 2027 Production Decisions",
-          "src": "Investors King · The Daily Scrum News",
-          "b": "OPEC+ is a big group of countries that sell oil together. They met to decide how much oil to pump for 2027. They could not agree because different countries want to pump more oil. The group decided to keep oil output targets unchanged into the first months of 2027.",
-          "i": "OPEC+ delayed its 2027 oil production decision following disputes over output capacity. Member states such as Iraq and Nigeria pushed for higher quotas. The cartel kept its oil output targets unchanged into the first months of 2027.",
-          "a": "OPEC+ deferred its 2027 production policy amid fractured internal consensus regarding baseline capacities. Capacity assessments for nations like Nigeria and quota demands from participants such as Iraq created friction that stalled negotiations. The coalition consequently maintained existing production targets for the opening months of 2027.",
+          "t": "OPEC+ Pushes 2027 Quotas to June",
+          "src": "Forex Factory · Energy Intelligence · Oz Arab Media",
+          "b": "OPEC+, a big group of countries that control oil production to influence prices, decided to wait until June 6 to make decisions about quotas for 2027. Quotas are limits on how much oil each member country is allowed to pump out of the ground. The group put off this baseline decision because members could not agree on production capacity limits. Saudi Arabia rejected claims that the group is breaking up because of these arguments.",
+          "i": "OPEC+ delayed its 2027 output policy decisions until June 6 following disputes over production capacity baselines. The ministerial group pushed back the timeline as delegates grappled with internal disagreements. Saudi officials rejected claims of an impending cartel breakup amid the policy friction.",
+          "a": "OPEC+ deferred baseline quota decisions to June 6 in response to contentious debates over production capacity metrics. The postponed timeline underscores persistent structural friction within the alliance over baseline allocations. Saudi representatives publicly dismissed speculation of an organizational fracture stemming from the capacity disputes.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVBmMktfc3BhdDRKZXRUZHlDeURlbUxhSjN6OWNHNHZlVC1YUFFUNWZBNDhoS0VSS0t5VXpfY0hGRTVYU3hHUDZxT19tcER5OHhRQ1hrUnBvS2swRE5jRGt5NElaQjBFVG1aanhvOFZ5R3ZNT1FOOTFxSXFvREg5Qy1XTTUtei1DRWhuSmQtNEs3UVJJdWpMSzJYeTFGaC1peDhDOVBzazlpbmN5cDVNTndJbUNiTVVIcnfSAb8BQVVfeXFMUGw5SGU2OE1LbEZ2b1d0QnJtRHRuc0VGUFR6azNZU3VoNDlQeDI4QVBPRVNEZEZiYzl1am5VV091N1VRWFF1Vk9neFo5Q0lGNlNRb1ljYjlsWlZXdkdOakxSUGVVTjBfRUR6TWVBdGJJRm1pdHBvZDdzLUNwZTUxX2g0MkozamVqMW45WUxBbDdFNTVtcVNCdDJ1cURXbGVpUTVwaC1ybXN6T3BZX2hJZlcwN3NiNHB4NzRpazZiXzg?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdU5mM3Ewb2xoMFVxSWtuZ01XVm1BcTBVTlpDR1BqTHVSNVU1cGxDWWFvWExoTWlYWmRVcE02N2gxTmxzRVZXY0w1VXVIcy1yR2tlanZtbDBtRFhwTFI0UVdGNEtwcWl3RmEtclRGLWxYLVhCSXNKV3N6dS1HTjNCNjMtSTlJQkxRVm4wcmM1YUhMb0dCZW9ydERzZ1VPOTVCLWVJd2dZT0FWaXZrMnc?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3RzaVF6V1BzMmZkTWo5aFRkTDkyQXZKdWlBWjBnTTFjRWVldGN1Rk1tMDUzdEJ2amhVX2NQcm5TMUlNa2NkQTYwcGdna2xESVg5MlVlMldJTEdkSlV6VS1KWmhPUEl3UU5YTjZUcDV4V3YtZklEdXZFeXlFdzJkSUpmVdIBiAFBVV95cUxNdzBfNnBHcjkxMWQ1Sms1YUJ4S25hS29RMWlHdnJ3VEUxNXZFMm5FOTJMRWRTTXc5MmJQQ0g2aDdlTnNFNDFPNFAwX2pVdW1Dc0JWVlhnaExYVVdZYlNYajBTN1ZhRkpGS2lncUwzcVNwT2FMOFJCLWVtSGRMbUNFVzFSbWJMMlhw?oc=5",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9JQlJvM1ZxZUpxVUp1UVg5QncyUDg0T0VjN2g0UjN0dEY3LXFOeVNjWWFXVlhkVXZkVElZdjZHeXRZYkEwMTVCV3huWHdvYndQZ291STVYd1FlU2NSWm9lSGQzTFRKTTJ5YWVjUEx3YmQxZw?oc=5",
+            "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2ZFWTlTdnJvX2pTdUo5T2djTXBZbmJhTXhxS1ZEV2xwcUtPcU8xZ2R3MVRvX0MzZXdKcUF3UEdyMzJNaWhaSVdXRk4wRmUzbmhIX0dJMlkyRTA0M3MzOS1xWkRXczVKRzg2bWUyendJbzg3dktpblJIUXZwVE5oMTY0ODladHAxN0NhSHFKT3Y0TUZ3anh2XzlUa3BMZm55SW16U0V1Y25qMV9iNUY2N2dDc21NXzlKYkNRX2NnU3ZyRF9ITUlVUDlWVzhON0pkRUR2Rm4wOG05ekF3dkhZTmlTRUFKM1FEWlNrcQ?oc=5"
           ]
         },
         {
-          "t": "GAS Arabian Services Secures Aramco Contract",
-          "src": "Gulf Daily News",
-          "b": "GAS Arabian Services is a business that supplies equipment. The company won a contract from Aramco, which is the state oil company of Saudi Arabia. The deal involves supplying skids, which are equipment assemblies built on a frame. Financial details of the agreement were not stated.",
-          "i": "GAS Arabian Services landed a supply contract with Aramco. The company will deliver skids under the new procurement agreement. Operations and delivery schedules will support ongoing infrastructure needs.",
-          "a": "GAS Arabian Services executed a supply contract for skids with Aramco. The procurement award integrates into the broader vendor ecosystem supporting domestic energy extraction infrastructure. Execution specifics remain bound to standard delivery frameworks.",
+          "t": "Iraq Denies Withdrawal Rumours",
+          "src": "Al Arabiya English · The National · MLQ.ai",
+          "b": "Iraq denied reports that it plans to quit or suspend its membership in OPEC. Reports had claimed that Iraq wanted to leave because it rejected a capacity review. Iraq pushed for a higher output quota during the discussions. Saudi Arabia also pushed back against fears that the oil group is falling apart.",
+          "i": "Iraq formally denied intentions to suspend or withdraw its membership from OPEC following reports of a capacity clash. Baghdad pushed for higher production quotas during the ministerial discussions. Iraqi officials rejected claims that a potential exit was under consideration.",
+          "a": "Baghdad issued explicit denials regarding potential withdrawal or suspension from OPEC after disputes over capacity reviews leaked to media outlets. The delegation maintained pressure for an elevated production ceiling amid negotiations. Iraqi authorities countered suggestions that the institutional rift threatened total membership continuity.",
           "links": [
-            "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnhaMG82eW9wSk9QdGNyVDY3S0dOSW9BNFRGeWJ4dng2T3hsdTgxVk04cGxsWmUxVER0LWllbVBXb2dfUkZlVVhfZTBPdmJtalgzSWxpTlI1RG1HaVFPYXk2ME8tN21YZ3lXdUxrWEhEdUVCYmpYTVhwOEhDOTEzQ1c2U3JWTlFJNXRDWmQyS21OcmdIdXNiblJJdUJJYXM?oc=5"
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNjVRakQxMDB6eXBTN085cURqOW1LX252YmloSkpCcE1aLUNMWTRGY1lONkhEMGpHTEJIem1famp5U1RkXzNET2lKLXY4X2Zmc1luMS16WFBoZWQ2ZUwwMXY0QnVlbTduM2FDZV9Wd2Nhbld4LUFyNWVmNzZJRGlWcmNRVC02Q1U5MnpXY0J5Qk9obWZlaHFFNk5JMHpYa0UwNFdNY2FjdXjSAa4BQVVfeXFMTUhMMkh1eUM3cldJakU1STg4VkRJTjFmLS1Lem5YUFNOMzhjV1RLaGd2RjJaVVhNZENLWEx4TjF2VHdtWWlzdHF0bkZSSTBiNDlkcHZQSm9VUHFVSEk5dEI2U3kzdmZHUGllWGptX0psb1dmVjd4NkhGTXluNGhVSWxiZTBoblpUMjdTYkZOaGNsbmlFbVZXc24xN3haS2NkU213RVpvT00wZmg5LTJB?oc=5",
+            "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTRuTzE5eWVxdkxSc2lsR2t6aUJ0Mm0yZHY2UGpJalVISElpdjJpTU83RmR6QWIxdDBKOHc0Y2JmMlBPbnpvX3NTc29ZOUlSYTl4Q3JSeXRwenFmeWpmdFJPQmNmZHZiTFVtdEtieW1YSi1tWjNZTnVDUGJfMlZqSDRuNXdHS1A4WDVrVThySmlXMmVYb2hDSl9meTNhd2VfVE1z?oc=5",
+            "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUngySGxuUmtZNjBuaDZIWHN1TUtVcGtwRm00U3Y5c3NOb1E2eHJRS3c3X0U2dFV5SGdkU2YzQU5oTVUwVzVZOTB3dzBGQzJ3eDVMckJDaUF2bXo0ZXpfSWdmcU4xenVtRTc3TGhMRjRHY3NITDVnV2pldXMxX2hBeEdILUdzMEI5eGJobnQxcw?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Saudi Economy Minister Faisal Alibrahim spoke about Vision 2030. He explained that the economic plan is moving to a right cost strategy.",
-        "i": "Saudi Economy Minister Faisal Alibrahim outlined adjustments to the national development agenda. Vision 2030 is shifting toward a right cost strategy.",
-        "a": "Saudi Economy Minister Faisal Alibrahim detailed tactical modifications to long-term national planning. Vision 2030 execution models are transitioning into a right cost strategy framework."
+        "b": "Saudi Arabia and Iraq are key members of the OPEC oil cartel. Ministers from member countries hold meetings to negotiate production volumes and national quotas. Disagreements between member states recently sparked public denials about the group's future.",
+        "i": "OPEC negotiations hinge on consensus between major producers like Saudi Arabia and Iraq. Production quotas and capacity assessments dictate national revenues and geopolitical leverage within the cartel. Ministerial disagreements tested diplomatic relations among member states.",
+        "a": "Intra-cartel dynamics between Riyadh and Baghdad dictate the operational floor of OPEC output policy. Capacity baseline disputes expose underlying tensions over sovereign production rights versus collective market management. Ministerial negotiations require careful diplomatic signaling to prevent public fractures in alliance cohesion."
       },
       "timeline": [
         [
           "30 Nov 2026",
-          "GAS Arabian Services secures Aramco skids supply contract."
+          "Iraq denied reports of considering an OPEC membership suspension"
         ],
         [
           "30 Nov 2026",
-          "OPEC+ maintains output targets for early 2027 following stalled quota talks."
+          "Saudi minister rejected claims of an OPEC breakup during policy talks"
+        ],
+        [
+          "30 Nov 2026",
+          "OPEC+ deferred its 2027 output decision to June 6"
         ]
       ]
     },
     "Nigeria": {
       "iso3": "NGA",
       "label": "Nigeria",
-      "sub": "Nigeria's currency arrests, OPEC oil quota, and CBN rates",
+      "sub": "Naira exchange rates and festive season currency pressures",
       "ind": [],
       "stories": [
         {
-          "t": "Lagos Police Seize Counterfeit Banknotes",
-          "src": "National Accord Newspaper · Punch Newspapers",
-          "b": "Police officers in Lagos arrested three people for holding fake money. The suspects carried counterfeit naira, euros, and US dollars. The total fake cash seized included 287,000 naira, 18,650 euros, and 30,200 US dollars. Lagos police caught these individuals with the forged currency notes.",
-          "i": "Lagos police apprehended three suspects for possessing counterfeit banknotes across multiple currencies. Officers confiscated forged physical tender totalling 287,000 naira, 18,650 euros, and 30,200 US dollars. The arrests target regional currency fraud in the commercial hub.",
-          "a": "Law enforcement in Lagos detained three individuals holding forged physical notes denominated in naira, euros, and US dollars. Seizures reached 287,000 naira alongside 18,650 euros and 30,200 US dollars. The operation highlights ongoing domestic enforcement against multi-currency counterfeiting networks.",
+          "t": "Naira Moves in Official and Parallel Foreign Exchange Markets",
+          "src": "Daily Post Nigeria · MarketForces Africa · PM News Nigeria",
+          "b": "The official foreign exchange market is where businesses and banks trade money legally at set rates. The naira strengthened to N1,376 per dollar in this official market. Meanwhile, the British pound traded at N1,793 due to high demand for foreign currency in December. Higher demand for foreign money pushes the local currency value down.",
+          "i": "Foreign exchange demand outpaced supply and pushed the naira down to N1,381 in parallel trading sessions. Official market figures showed the naira strengthening to N1,376 against the dollar. Concurrently, the British pound reached N1,793 because seasonal December requirements strained currency reserves.",
+          "a": "Divergent pricing persists between the official window, where the naira strengthened to N1,376 per dollar, and unofficial channels where parallel market rates weakened to N1,381. Seasonal December liquidity pressures exacerbated structural foreign exchange deficits, driving the British pound to N1,793. Importers continue to navigate persistent FX rationing despite central bank interventions.",
           "links": [
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlZpSElUMF9EWnBkbkVlWnRabEkxbzBuNkJ5eTV2b2NSS21RMnQxVVowV0hWdkJTMmJGRG5iU3NuTGVXTGhRU25FZmY3bDJXc2FhcUJsVlhYWlpjaUZNY0p3MDNadS1DR3E2WS1vMC13d2tEZHVmRmJ0REM5cDVpMEpyOGM3c3JHMjlESWVoX2F1YmREcXRVUUpZVkszcnk0VVZYT3FEU1RrTGxpMkE?oc=5",
-            "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3gyRndZZV90bldDMTdMc3RselNhQXFpZ2hWT210X3pOVDBGYjl0NE9qamwyNXJOZWxzQS1YNWxBbVdRT3llQ250TmxqSVlHSzFvZTQ2X3FiOWVnM1d1WHZUdDRjSGJtelJpdFBuWnJxZGhYMXdqQ0x1WVpmTzNlcUVBZy1odw?oc=5"
-          ]
-        },
-        {
-          "t": "Nigeria Eyes Higher OPEC Quota After Capacity Review",
-          "src": "ThePointNG · The Tide News",
-          "b": "Nigeria wants a bigger oil production quota from OPEC. An assessment shows the country has the capacity to pump more crude than its current limit. The upcoming 2027 allocation review approaches. OPEC previously set a quota of 1.5 million barrels per day.",
-          "i": "Nigeria is pursuing a larger oil production quota from OPEC ahead of the 2027 allocation review. Recent capacity assessments indicate the country can exceed its previous 1.5 million barrels per day limit. OPEC evaluates these output capabilities for future member limits.",
-          "a": "Nigerian authorities are lobbying OPEC for an increased production ceiling ahead of the 2027 allocation review cycle. Capacity assessments demonstrate domestic output potential exceeding the existing 1.5 million barrels per day baseline. The cartel evaluates these metrics to readjust member quotas.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEctU2pJMDdKR0Fkc01RM1E2SEhPZjhSbkF4aE5pSGQ2eVlYTC10T04zZVl1LTJvZ0pnSVdVSURHOXd4bmluR1BnbVZIQVBSN2JicVFVVnlacVo5Wjg2YkRVbHNJcHVTc3liSGhJcXJQbFAxMFdDM0RfXzlEeVpXM3RWMzA5NlBzczkxdHFZT1ZyS045bktoV3FIdw?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxQendoUHFpRlQ1anYyOXMxek5UQ0NvRTJnUW9LUEl1YkVVNUFXVVpWNjRSdk1GWmNzVmxIUk1Hblg4ak5Uc01mR3RsWWZyZk9CM2RiZ2FXN3BjOVl5YktaM0FvdThoWEtDUVJoUTRDNHJzTl9LNnRtTkZ2a3dMaTRFN0g3dkdEWE5OWDJrVVl1Q3ZhUTBmaGVXdEppOXQ4V2hCSllHU2FiZnhGZVJ2akE?oc=5"
-          ]
-        },
-        {
-          "t": "Central Bank Holds Rate at 23% Amid Currency Rebound",
-          "src": "The Nation Newspaper · The Sun Nigeria",
-          "b": "The Central Bank of Nigeria keeps its interest rate at 23%. Falling <span class='term' data-t='inflation'>inflation</span> and a stronger naira support this decision. The naira sustains its recent market rebound. Officials balance borrowing costs against currency stability.",
-          "i": "The Central Bank of Nigeria maintains its benchmark interest rate at 23%. Falling <span class='term' data-t='inflation'>inflation</span> metrics and a resilient currency back the monetary stance. The naira sustains its rebound against foreign exchange pressures.",
-          "a": "The Central Bank of Nigeria maintains its policy rate at 23% in response to decelerating <span class='term' data-t='inflation'>inflation</span> prints and a strengthening exchange rate. The naira sustains its ongoing appreciation on unofficial and official markets. Policymakers anchor rates to preserve domestic purchasing power.",
-          "gloss": "inflation",
-          "links": [
-            "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUVXRG5Kb1U3T2xySFpxczU1OFpIcENUM2dHaDNRZHdkWUxTaHJnNi1ZZElDcXNPR25kSHRQN1lqZE15S1VDZVgtZ3dMNDNuMnlhR3l6NjdNalNsOXI2eTVhb0FkUDBOZHBYdFZxbVB2UlJYRExaeVVRNGFsd1J5LVlNTnAyc1JaMFlSNkw2ZE5lQdIBlwFBVV95cUxQcC1FdjRqXzBEZ21BZWpaOTZOU1dVenduV1dSVzFkZ281T0hSMko5UGxYMTJCYlNaRDlSX2tVVGNCbjUyWWJ4MUJTSlFVbTkwQmhiQk12M3dXTWtmclM1MHo5dFZkQktzVDcyT0JSUHdtVmdza1F6VnI1eWtUQWlNaGptSl96bkc5YnJubEZveEpMM2Fqd3ow?oc=5",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KbFNONDJjWWFxaEJjaVFXQzJlTGlFUlh0Q1VTQ3dTdnkyNDc1WjhaaFNwU2x2cDg5aDVpaG90MXhlNWFNRkZTR2VOeXJwXFRZZlVpQUNoTEVVUVBTek5tSmpWcGE5bk5Cel9NbzRfaw?oc=5"
+            "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVI1cHJpUncxZlZpOGZELVFVMUVKVEhCWXZZOGRSeExWb0lIMUhqbGpVblBIaWFUdEFqckFaSDhCTnNDaFBGTUdOYktBUUxUczJiWUwxaloxUzhpakVrYU92dnN4QW1fZUx3eVRPYXFaOU9LblRmRUcwSTdXNnk5dk5fdU1oM2ZGRl8weXBabWhzMHdaUnRHaTUtZTBCblZ3bmZEOFRkMTZIOVd0anNMS1RJRXA0ckFiMjdNM2kxd3JQZFBIT3JuZEZOQTRBMnZ3SkJuOFVTbC0tN0FqWElqRkNB?oc=5",
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDdiNnBUZjdQMC03RDdmZVVsc1VkVDRUXzRnWmRSQkk0em1HX3Jzb2QwZUpGNW5ZZVNkbDJULU5ZdmZzVFptTHlBX3JVbUtGamQ5c2pvOTVRVnA4YjNuNXJhZGgzRWJnZWxZVmVHdk8xQkxRbE1tZE5kdG5pTVpPUWlNMzdsRERXNHc?oc=5",
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxPNEZiWXVSQ0E5OXN3c2ljdHRvTXh5VFBuMXB0eVFDaURrZkh3ekUyekZESzluVU5MWWRmLXlEMjFzZ2JzVWRwMFctSXFKd01kVldwc1FLS3ZFbG5sSFJMR3pXck80bmtPNXI0djhyUm5fRDBoMEhUcjMwazFiN2t4UDliT0Vab1l4QVV1Yi1wYnRPMVM2TXpTX1I2UnNGQQ?oc=5",
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYl9OVklSb1NVQkh3enJlZ2lMR2ZMSlZob01jeklWSmdFbkpNWXU4MXBaLVNncmx0TmlTYU1GdzB0c0VRejBHZlAxM2F1MWo2QWc0LWVjc0lxeE1wQjZZMURJdUpoeFRrR1ZDQS1Ic3FtOG43bG1JVXNFY2M5aWRJdlZGS0gtN05DeHI2MVEtR0xnV1J3N1d6TC00WHp5bTFpRVpmRQ?oc=5",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUERkZVNhQW1IZXlLQ0Nncjc5MTdxZHRZSDBocm1ndHctSG0zdFlxdFBHcEQzTENjblBwWDgwcXdtVFYzcE5EMXhVTi1ma3dzQTBxV2d1YkJhaHY0enZwSThJMWlPN3JKc0llZlZJV3I3WVJZekRmdXM4ZmZHMjNHLWdrUllTU1BoUUp3LUZjZmJvQWE2b1FocTBzTDFYUTFZSF85MkVORVZ4NjNuQTJnRmJjYTRyZm5yT1dmQkJR?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "The Central Bank of Nigeria holds interest rates steady at 23% while managing currency stability. Police authorities crack down on counterfeit foreign and domestic banknotes in Lagos. Nigerian officials engage with OPEC regarding oil production allowances ahead of 2027.",
-        "i": "Monetary authorities maintain the policy rate at 23% while currency markets experience a sustained rebound. Law enforcement addresses financial crime through arrests for multi-currency counterfeiting. Concurrently, state delegations negotiate production capacities with OPEC.",
-        "a": "The Central Bank anchors monetary policy at 23% amid moderating price growth and exchange rate appreciation. Law enforcement interdicts physical currency forgery rings across major commercial nodes. Government bodies coordinate hydrocarbon strategy ahead of OPEC's upcoming production quota reviews."
+        "b": "Lagos police arrested three suspects in Ikorodu for allegedly possessing counterfeit naira, dollars, and euros. The aviation commission summoned Air Peace and United Nigeria Airlines over high festive ticket fares. Abuja aims to turn its oil production capacity rating into a higher OPEC quota for 2027.",
+        "i": "Lagos police apprehended three suspects in Ikorodu and recovered suspected counterfeit notes in naira, dollars, and euros. The aviation commission summoned Air Peace and United Nigeria Airlines regarding festive fare pricing. Abuja targeted a higher OPEC quota for 2027 based on verified production capacity ratings.",
+        "a": "Law enforcement in Ikorodu seized counterfeit local and foreign currency denominations from three detained suspects. Regulatory authorities intervened in domestic aviation markets by summoning Air Peace and United Nigeria over seasonal tariff hikes. Abuja leveraged current capacity metrics to lobby for an expanded OPEC production baseline in 2027."
       },
       "timeline": [
         [
-          "26 Nov 2026",
-          "Black market dollar to naira exchange rate tracked by Investors King."
+          "27 Nov 2026",
+          "The naira recorded depreciation against the dollar despite central bank interventions."
         ],
         [
           "30 Nov 2026",
-          "Lagos police arrest three suspects possessing fake naira, euro, and dollar bills."
+          "The official exchange rate reached N1,376 per dollar while parallel rates touched N1,381."
         ]
       ]
     },
     "Australia": {
       "iso3": "AUS",
       "label": "Australia",
-      "sub": "Corporate updates and upcoming economic data releases",
+      "sub": "ASX edges up while mining sell-off draws pushback",
       "ind": [],
       "stories": [
         {
-          "t": "Lendlease Prepares Bond Redemption",
-          "src": "Kalkine",
-          "b": "Lendlease is getting ready to pay back a debt worth A$1.22 billion. A bond is a certificate where an investor lends money to a company in exchange for regular interest payments. The company must return the borrowed money on a specific date. Lendlease has not yet stated every detail of how it will cover this large cost. This redemption date falls into the company's upcoming financial schedule.",
-          "i": "Lendlease faces a debt repayment totaling A$1.22 billion for a maturing <span class='term' data-t='gilt'>bond</span>. The corporation manages this liability as part of its ongoing capital allocation strategy. Market participants track the refinancing mechanism the issuer selects to clear the obligation. The redemption schedule forms a key component of the firm's balance sheet management.",
-          "a": "Lendlease structures the refinancing of its A$1.22 billion note maturity against prevailing credit spreads. The implied cost of capital for the takeout will test institutional appetite for the developer's senior paper. Refinancing execution risk centers on whether the issuer utilizes syndicated facilities or asset rotation proceeds to neutralize the duration gap.",
-          "gloss": "gilt",
+          "t": "ASX Set for Modest Gains Following US Tech Rally",
+          "src": "Capital Brief · SMH.com.au",
+          "b": "Australian shares are on track for modest gains when trading begins. This follows a strong rally in American technology stocks driven by artificial intelligence companies. Markets use stock exchanges to buy and sell portions of public companies, like the ASX in Sydney. A rise in overseas markets often pulls local share prices higher too.",
+          "i": "Australian shares are positioned for modest gains at the opening bell. The positive lead follows an artificial intelligence-fueled rally on the Nasdaq index in the United States. Local equities on the ASX track these offshore technology gains higher.",
+          "a": "Australian shares are poised for modest gains following an artificial intelligence-led surge in United States equities. The local market mirrors the risk-on sentiment originating from offshore technology outperformance. Cross-border correlation continues to drive domestic index direction in early trade.",
           "links": [
-            "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVgyWGdNVkxXVzdCVS15RUNPVzdDaW5Uci1idEt1azEzN2dhZ21TNG40LXNqZkM5bC04VkNzMlhweldhNnlLcjdvV0U1YUNXaVZFVHBwQ2tZTkRiWklUSUQ5WXNlODVzYWt2ZEJfejUzcUdwWWxqQ1hQX2l3SFFYam1iMmNCVjdybDF5N29EQzhYM1F4ZHV6VjBfSWVVdVVIazU5N0pn?oc=5"
+            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYk12Y0tmbEZWSjZXRFo1TllKYjNSZmUxdWVCRU1KcVdRSTdKQXBVY1hKTF9Hbi15WW5JR2R2U2lUc1BYbmlIZXBIaEpnbnhEUjdTREdaWnFmbzVuU0pKQ2JXX0JjOFo3WkVkQWxfYVdaV04tNDRoTzNsRG1pRG94NDkzNFZJWmhwVG9xSlZEdjNwdDdsZWFDVEJrM0tBc201TVpsdEhPWTNEeGEyblBNcXZvWVg2anJPZ3JFdVVycS1aUDNrbW54enFCZmpkekJiWVhDUUc4cw?oc=5",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZExkRFpHTFZfSW03dXRITWN4ejBJNk05LVl0TVJlUUtSdWxfWUhwRW9jTW5aVUhlVDMxTVNDZXVzd0E4bGR4YjZpcTZfXzg0Mm41ZjM3WFo0dUhPbXBNZ1RFX2pBWnlwVUZSWHR5cGZGNlZUTW5YcGtVcUE0V1ZnV21XR3JDaVF5N3duX3pqdWg1Z3NRUkREUHlUZ3ZWWGxJN1M0VVZTcmZJaG1lMVJ4cw?oc=5"
           ]
         },
         {
-          "t": "Newmont Reports Q3 Net Income",
-          "src": "Kalkine",
-          "b": "Newmont earned US$2.3 billion in adjusted net income during the third quarter of 2026. Net income is the total profit a business makes after subtracting all its expenses and taxes. This big profit number makes the company one of the prominent members of the S&P/ASX 200 index. An index tracks the overall performance of a group of major shares on the stock exchange.",
-          "i": "Newmont posted an adjusted net income of US$2.3 billion for the third quarter of 2026. The gold producer ranks as a constituent of the S&P/ASX 200 index. Commodity price realizations and operational output drove the bottom-line figures for the period. The earnings print contributes to the broader sector's reported profitability metrics.",
-          "a": "Newmont delivered US$2.3 billion in adjusted third-quarter net income for 2026. The S&P/ASX 200 constituent benefited from structural margin expansion supported by underlying bullion realizations. Free cash flow conversion rates from this earnings base will dictate dividend sustainability and capital return trajectories.",
+          "t": "Fund Manager Argues Mining Equities Sell-Off Is Overdone",
+          "src": "Stockhead",
+          "b": "Fund manager Stephen Gorenstein says the recent drop in mining company shares has gone too far. Mining companies dig up valuable minerals and metals from the ground to sell worldwide. Their share prices often swing wildly based on global commodity demand. He believes the negative market reaction is unwarranted based on the underlying business value.",
+          "i": "Fund manager Stephen Gorenstein argues that the recent sell-off in mining equities is overdone. Domestic resource stocks have suffered widespread capital outflows amid shifting commodity sentiment. Valuation pressures on these mining companies ignore their fundamental earnings capacity.",
+          "a": "Fund manager Stephen Gorenstein contends that the sector-wide <span class='term' data-t='deflation'>deflation</span> in mining valuations is excessive relative to operational fundamentals. Equity markets have heavily discounted resource shares despite steady underlying cash flows. This divergence creates a potential mispricing in heavy materials providers.",
+          "gloss": "deflation",
           "links": [
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYi1faDVkX3Z4d2xEbjVlQ3Rnd3JoTlo5bndibjB0aGtYTG16VmVrc2haeFZHTzNMWHpDU2xlUFZxVDJKMjhEbnNwRHdxakNjZHBhZktYMzlVNmRFenhXRWV3OUt6Y3JyS0Z3eXVNcllyVzR1bWlQTG9BSnpjaDZIUTl3TmFDdDdRM1FIc2dObmtaaXpiSnI1RVJ6SlN0QWZORmUxYlFOb0EzaFVzNlNDVlZoT0V0QnRsU2RXb2l6S2JTVk8xVW52RWhraUk?oc=5"
-          ]
-        },
-        {
-          "t": "GQG Partners Funds Under Management Contract",
-          "src": "Kalkine",
-          "b": "GQG Partners saw its funds under management drop to US$131.6 billion in October 2026. Funds under management represent the total monetary value of all the investments that a firm manages for its clients. The company is a member of the S&P/ASX 200. This drop reflects changes in the capital overseen by the asset manager during the month.",
-          "i": "GQG Partners recorded a decrease in its funds under management to US$131.6 billion in October 2026. The S&P/ASX 200 member experienced client asset adjustments over the monthly cycle. Investment performance and net flows dictate the contraction of the asset pool. The firm reports these totals as a core operational indicator for its fund management business.",
-          "a": "GQG Partners registered a contraction in assets under management to US$131.6 billion for October 2026. The S&P/ASX 200 entity faced headwinds in portfolio valuations and client allocation shifts. Fee revenue generation models for the manager correlate directly with this aggregate pool size. The reported metric establishes the baseline for upcoming quarterly earnings projections.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVVBYQU16TTJXNzFEa3Y1elZWQ2lXVXBmQ2xsM2U5RW1OU0JwTTFxdmJ0cTVwV1dpaUxSRDY0QnlKQ2ZqT0NtZ18zWTBRVE5nUGVTSDBwZXQyRkszdGlETTlkWHBhUHBuNUVCWlZFaUloYnREb3FZOE41ekZLMFA2cmEweUlYcHhGam1qWmlrWEo1amNnUHVpQnNEOENVMzFFeDQ2R1hPYVgybFRyVUJBek1XeWxORTVfdkhla2RKODI1aFBnQ3g0b2VjWU51NU5pRWV2ZDBRdFFKZ0Nl?oc=5"
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXVueGFtR2FoRUNnengyOHVxM1hsVElNaTB3RENWS0tETHZmaUlPWmM3SlA0bHIxcUJuUXBiU2tzUXpMMU5qNTg0bDhEWm5BaXBKMVFOaVI3LVprZm8zcml0elc2TFhjQWZfWnYySTJBZ0p1YlBVckc1OWpVMEhXdENFa0wzZUlWRTYzNjFocExhR09PbjBkNFphaTA5XzdoTGZ2V2ZWLTFyM0hMYndF?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "The Reserve Bank of Australia is preparing a monetary policy decision. Lawmakers and financial analysts are also reviewing the latest Gross Domestic Product data. Gross Domestic Product measures the total value of all goods and services produced in the country. These economic updates help people understand the current state of the national economy.",
-        "i": "The Reserve Bank of Australia prepares its upcoming policy determination. Analysts evaluate the latest Gross Domestic Product figures alongside central bank guidance. These economic indicators frame the macroeconomic backdrop for local equities. Market participants monitor the policy rate trajectory for potential shifts.",
-        "a": "The Reserve Bank of Australia interest rate decision intersects with incoming Gross Domestic Product prints to set the macroeconomic vector. Rate expectations price in growth momentum and inflation dynamics across the domestic economy. Asset valuations across the S&P/ASX 200 respond directly to these monetary policy signals."
+        "b": "There are no political updates listed in today's financial news reports.",
+        "i": "No government policy announcements or political developments are detailed in the current market reporting.",
+        "a": "The provided data contains no reference to fiscal policy, regulatory changes, or sovereign political actions."
       },
       "timeline": [
         [
-          "October 2026",
-          "GQG Partners reports funds under management at US$131.6 billion."
+          "30 Nov 2026",
+          "Stephen Gorenstein calls the mining equities sell-off overdone."
         ],
         [
-          "Q3 2026",
-          "Newmont logs US$2.3 billion in adjusted net income."
+          "30 Nov 2026",
+          "Westpac shares trade higher following a long run of gains."
+        ],
+        [
+          "1 Dec 2026",
+          "Australian shares head toward a modest opening gain."
         ]
       ]
     }
