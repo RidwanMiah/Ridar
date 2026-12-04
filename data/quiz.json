@@ -1,239 +1,707 @@
 {
-  "generated": "2026-12-04T17:00:16.085Z",
+  "generated": "2026-12-04T23:55:08.132Z",
   "questions": [
+    {
+      "lvl": "b",
+      "tag": "United States of America · Equities",
+      "q": "Why did US equities and the US dollar fall?",
+      "o": [
+        "An unexpected contraction in November employment data",
+        "An unexpected interest rate hike by the central bank",
+        "New regulatory restrictions on technology sector indexes",
+        "A sudden disruption in domestic energy infrastructure tenders"
+      ],
+      "a": 0,
+      "e": "The November payroll data showed an unexpected contraction in employment, which led investors to reprice risk assets and caused the US dollar to decline. The other options are not mentioned in the source texts as causes for this specific drop."
+    },
+    {
+      "lvl": "b",
+      "tag": "United States of America · Equities",
+      "q": "What happens when companies like Cheniere Energy enter the S&P 500 index?",
+      "o": [
+        "Passive funds tracking the benchmark adjust their portfolios to match the new composition",
+        "Management immediately issues a multi-billion-dollar share buyback programme",
+        "Commercial banks must offer general-purpose rupee bonds to finance the addition",
+        "The central bank intervenes by lowering overnight variable rate repo auctions"
+      ],
+      "a": 0,
+      "e": "When companies join a major index like the S&P 500, passive funds tracking that benchmark must adjust their portfolios to match the new composition. Share buybacks, rupee bonds, and repo auctions are unrelated financial mechanisms."
+    },
+    {
+      "lvl": "b",
+      "tag": "United Kingdom · Equities",
+      "q": "What drove the FTSE 100 to a record high above 11,000?",
+      "o": [
+        "Capital rotating out of overseas technology holdings into London-listed blue chips",
+        "A massive capital expenditure plan focused on oil-led hydrocarbon expansion",
+        "The Central Bank of Nigeria setting a new capital requirement for dealers",
+        "A massive share buyback programme totaling 2.2 trillion yen in market cap"
+      ],
+      "a": 0,
+      "e": "The FTSE 100 reached a record peak as capital rotated out of overseas technology holdings into London-listed blue chips. The other choices involve entirely different geographic regions and unrelated corporate activities."
+    },
+    {
+      "lvl": "b",
+      "tag": "United Kingdom · Technology",
+      "q": "Why did the Bank of England urge lenders to adopt post-quantum cryptography quickly?",
+      "o": [
+        "To protect institutional data against emerging computational threats from quantum machines",
+        "To prevent foreign exchange spreads from widening past 100 naira in interbank markets",
+        "To help state governments raise funds through dated security auctions",
+        "To ensure commercial lenders can participate in overnight variable rate repo auctions"
+      ],
+      "a": 0,
+      "e": "The Bank of England wants lenders to upgrade their data protocols to defend against emerging computational threats from quantum machines. Cryptographic obsolescence has nothing to do with currency spreads or repo auctions."
+    },
+    {
+      "lvl": "b",
+      "tag": "Germany · Equities",
+      "q": "What helped the DAX 40 advance during the session?",
+      "o": [
+        "Weak US employment numbers that eased anxiety over future borrowing costs",
+        "A multi-billion dollar debt restructuring plan for distressed property developers",
+        "An overnight variable rate repo auction scheduled by the central bank",
+        "A massive commodity export liquidation caused by a weakening local currency"
+      ],
+      "a": 0,
+      "e": "The DAX 40 gained support and rose as weak US employment numbers tempered expectations for future borrowing costs. Property debt restructuring and repo auctions are unrelated to the German equity index's drivers."
+    },
+    {
+      "lvl": "b",
+      "tag": "Germany · Construction",
+      "q": "What happened to the German construction sector during the session?",
+      "o": [
+        "It experienced a minor moderation or softening in its ongoing sector downturn",
+        "It secured inclusion in the S&P 500 benchmark via a quarterly rebalance",
+        "It announced a share buyback program representing 13.8% of its capital",
+        "It faced strict computational threats from future quantum computing machines"
+      ],
+      "a": 0,
+      "e": "German construction registered a minor moderation or softening of its ongoing downturn. Index inclusions and share buybacks do not apply to this specific sector report."
+    },
+    {
+      "lvl": "b",
+      "tag": "Japan · Corporate",
+      "q": "Why is Honda's selection of a new president notable for market observers?",
+      "o": [
+        "Executive restructuring arrives as Japanese manufacturers confront intensifying technological transitions",
+        "The new leader must immediately issue general-purpose rupee bonds to fund operations",
+        "Management is mandated to enforce a US$500m remittance test for non-bank forex dealers",
+        "The firm plans to reduce its refining capacity at its main São Paulo facility"
+      ],
+      "a": 0,
+      "e": "Honda's leadership transition happens as Japanese manufacturers confront intensifying technological transitions. Rupee bonds and forex dealer remittance tests are entirely unrelated to Japanese automotive leadership."
+    },
+    {
+      "lvl": "b",
+      "tag": "Japan · Equities",
+      "q": "What does Kioxia Holdings' share buyback programme represent relative to the company?",
+      "o": [
+        "It represents 13.8% of the company market capitalisation",
+        "It represents nearly six hundred billion yuan of total liabilities",
+        "It represents a 13.8% drop in the FTSE 100 index level",
+        "It represents a 20 billion naira capital floor for foreign exchange operators"
+      ],
+      "a": 0,
+      "e": "The planned share buyback by Kioxia Holdings equals 13.8% of its market capitalisation. The other numbers correspond to entirely different companies or regulatory requirements in other countries."
+    },
+    {
+      "lvl": "b",
+      "tag": "China · Debt",
+      "q": "What is the primary action in China Fortune Land's restructuring draft?",
+      "o": [
+        "Restructuring nearly six hundred billion yuan of debt alongside a Chengfeng consortium equity injection",
+        "Issuing general-purpose rupee bonds to expand financing avenues for commercial lenders",
+        "Launching offshore oil and natural gas infrastructure tenders in regional energy markets",
+        "Executing a 2.2 trillion yen share buyback programme and an ADS listing"
+      ],
+      "a": 0,
+      "e": "China Fortune Land unveiled a draft to restructure nearly six hundred billion yuan of debt with a Chengfeng consortium injection. Rupee bonds and yen buybacks belong to different economies entirely."
+    },
+    {
+      "lvl": "b",
+      "tag": "China · Currency",
+      "q": "What did Commerzbank project regarding the Chinese currency?",
+      "o": [
+        "A deceleration in the pace of currency appreciation throughout the year two thousand and twenty-seven",
+        "An immediate collapse of the official NFEM window spread due to heavy liquidity absorption",
+        "A rapid expansion in oil production policy targets heading toward the month of June",
+        "A severe correction that would vaporize 130 billion dollars in equity market capitalization"
+      ],
+      "a": 0,
+      "e": "Commerzbank analysts expect the inflation-adjusted strength and appreciation pace of the Chinese currency to decelerate through 2027. The other options mix up unrelated metrics from Nigeria, OPEC, and Australia."
+    },
+    {
+      "lvl": "b",
+      "tag": "India · Banking",
+      "q": "What change does the Reserve Bank of India's draft framework propose for banks?",
+      "o": [
+        "Permitting banks to issue rupee general-purpose bonds to broaden past debt restrictions",
+        "Mandating a 20 billion naira capital requirement for independent currency dealers",
+        "Forcing commercial lenders to adopt post-quantum cryptography standards immediately",
+        "Enforcing a 13.8% share buyback across all major state-owned energy institutions"
+      ],
+      "a": 0,
+      "e": "The proposed RBI framework enables banks to issue general-purpose rupee bonds, moving past previous restrictions. Naira requirements and quantum cryptography apply to Nigeria and the UK, respectively."
+    },
+    {
+      "lvl": "b",
+      "tag": "India · Liquidity",
+      "q": "Why did the Reserve Bank of India schedule an overnight variable rate repo auction of 75,000 crore rupees?",
+      "o": [
+        "To manage near-term short-term liquidity conditions",
+        "To restructure nearly six hundred billion yuan of property debt",
+        "To fund a $122 billion capital expenditure plan focused on oil",
+        "To offset a 130 billion dollar plunge in Australian equity valuations"
+      ],
+      "a": 0,
+      "e": "The RBI scheduled the 75,000 crore rupee overnight variable rate repo auction specifically to manage near-term liquidity conditions. Property debt, oil capital expenditure, and Australian equities are completely unrelated."
+    },
+    {
+      "lvl": "b",
+      "tag": "Brazil · Energy",
+      "q": "What is the main focus of Petrobras's $122 billion capital expenditure plan?",
+      "o": [
+        "Oil-led growth, shareholder returns, and $13.5 billion in transition investments",
+        "Rapid acquisition of non-bank foreign exchange dealers in international markets",
+        "Retreating agricultural commodity derivatives positions and local currency liquidation",
+        "Upgrading post-quantum cryptographic encryption standards across financial institutions"
+      ],
+      "a": 0,
+      "e": "Petrobras outlined a $122 billion capital expenditure plan focused on oil-led growth, shareholder returns, and transition investments. Forex dealers and quantum cryptography are entirely unrelated subjects."
+    },
+    {
+      "lvl": "b",
+      "tag": "Brazil · Agriculture",
+      "q": "Why did Brazilian coffee prices move lower during the session?",
+      "o": [
+        "Ample global inventory converged with sustained depreciation of the Brazilian real",
+        "The central bank imposed a strict overnight variable rate repo auction on local growers",
+        "State-backed producers launched multiple offshore tenders for liquefied natural gas",
+        "Equity indices absorbed artificial intelligence sector overhang from overseas tech stocks"
+      ],
+      "a": 0,
+      "e": "Coffee futures retreated because robust global supplies met a weakening local currency that accelerated export liquidation. Repo auctions, LNG tenders, and AI overhang have no connection to coffee futures."
+    },
+    {
+      "lvl": "b",
+      "tag": "Saudi Arabia · Energy",
+      "q": "What decision did OPEC+ make regarding its oil production policy?",
+      "o": [
+        "It kept its oil production policy unchanged and postponed 2027 target decisions to June",
+        "It announced a 2.2 trillion yen share buyback programme to boost market capitalization",
+        "It slashed non-oil private sector growth targets following a seven-month contraction low",
+        "It mandated a 20 billion naira capital floor for all independent petroleum exporters"
+      ],
+      "a": 0,
+      "e": "OPEC+ maintained its oil production policy and deferred 2027 decisions to June. Share buybacks and naira capital floors belong to entirely different corporate and regional contexts."
+    },
+    {
+      "lvl": "b",
+      "tag": "Nigeria · Regulation",
+      "q": "What regulatory hurdles did the Central Bank of Nigeria institute for non-bank forex dealers?",
+      "o": [
+        "A 20 billion naira capital requirement alongside an additional US$500m remittance test",
+        "A 75,000 crore rupee variable rate repo auction to manage near-term liquidity",
+        "A strict requirement to issue general-purpose rupee bonds for balance-sheet expansion",
+        "A $122 billion capital expenditure plan focused on hydrocarbon and transition outlays"
+      ],
+      "a": 0,
+      "e": "The Central Bank of Nigeria instituted a 20 billion naira capital requirement and a US$500m remittance test for non-bank foreign exchange operators. Rupee bonds and oil capital expenditures are from India and Brazil."
+    },
+    {
+      "lvl": "b",
+      "tag": "Australia · Equities",
+      "q": "What caused the S&P/ASX 200 index to plunge to a four-year low?",
+      "o": [
+        "Acute geopolitical risks and escalating Gulf concerns that rattled domestic order books",
+        "An unexpected contraction in US payroll data combined with currency depreciation",
+        "A massive multi-billion-dollar debt restructuring plan launched by property developers",
+        "The Bank of England's urgent push to upgrade post-quantum cryptographic standards"
+      ],
+      "a": 0,
+      "e": "The S&P/ASX 200 plummeted as participants reacted to acute geopolitical risks and escalating Gulf concerns. US payrolls, Chinese property debt, and UK cryptography are separate topics."
+    },
+    {
+      "lvl": "b",
+      "tag": "Australia · Currency",
+      "q": "How did the Australian dollar react initially to US non-farm payroll figures?",
+      "o": [
+        "It discovered fleeting support and temporary respite following softer-than-expected US figures",
+        "It depreciated sharply to 1,440 per dollar as parallel market transactions priced it lower",
+        "It experienced an immediate surge past 11,000 driven by a rotation into blue chips",
+        "It rose by 0.40% as weak overseas data eased anxiety over future borrowing costs"
+      ],
+      "a": 0,
+      "e": "The Australian dollar gained temporary respite and discovered fleeting support following softer-than-expected US non-farm payrolls. The other options mix up Nigerian parallel market rates, the FTSE index, and German equities."
+    },
+    {
+      "lvl": "i",
+      "tag": "United States of America · Equities",
+      "q": "Why did US equities and the US dollar fall following the release of the November payroll data?",
+      "o": [
+        "An unexpected contraction in employment caused market participants to reprice risk assets and growth assumptions.",
+        "Federal Reserve rate hikes were announced simultaneously with the employment figures.",
+        "Tech sector earnings reports missed analyst estimates across all major indices.",
+        "Foreign central banks dumped US Treasury holdings in response to trade data."
+      ],
+      "a": 0,
+      "e": "The payroll data showed an unexpected contraction in employment, which directly challenged growth assumptions and caused a sharp sell-off in both risk assets and the dollar. Other options introduce events not present in the sources."
+    },
+    {
+      "lvl": "i",
+      "tag": "United States of America · Equities",
+      "q": "What mechanism forces passive funds to adjust their portfolios when Cheniere Energy and Roivant Sciences enter the S&P 500?",
+      "o": [
+        "Funds tracking the benchmark must rebalance their holdings to match the new index composition.",
+        "Arbitrageurs sell their shares directly to the central bank to maintain index pricing parity.",
+        "Index providers execute mandatory share buybacks on behalf of retail investors.",
+        "Constituent changes trigger automatic dividend payouts to all institutional holders."
+      ],
+      "a": 0,
+      "e": "Index inclusion forces passive funds that track the benchmark to adjust their portfolios to mirror the updated index composition. The other choices involve incorrect actors or actions."
+    },
+    {
+      "lvl": "i",
+      "tag": "United Kingdom · Equities",
+      "q": "How did capital movements contribute to the FTSE 100 reaching a record high above 11,000?",
+      "o": [
+        "Capital rotated out of overseas technology holdings into London-listed blue chips.",
+        "The Bank of England injected emergency liquidity directly into retail equity funds.",
+        "Foreign central banks purchased large blocks of UK government debt to support the index.",
+        "London-listed firms executed massive share buybacks funded by sovereign wealth funds."
+      ],
+      "a": 0,
+      "e": "The milestone coincided with a decline in US tech stocks as capital rotated out of overseas tech holdings and into London-listed blue chips. The other answers rely on interventions not supported by the text."
+    },
+    {
+      "lvl": "i",
+      "tag": "United Kingdom · Banking",
+      "q": "Why is the Bank of England accelerating demands for post-quantum cryptography among commercial lenders?",
+      "o": [
+        "Systemic operational risk motivates the preemptive stance against future decryption capabilities of quantum machines.",
+        "Commercial lenders requested higher capital requirements to fund quantum computing infrastructure.",
+        "International regulators mandated identical encryption standards to prevent currency arbitrage.",
+        "Quantum machines had already breached existing institutional data protocols."
+      ],
+      "a": 0,
+      "e": "The central bank wants faster migration because of emerging computational threats and systemic operational risk from future quantum decryption capabilities. The other options misstate the timeline or regulatory motivation."
+    },
+    {
+      "lvl": "i",
+      "tag": "Germany · Equities",
+      "q": "What macroeconomic signal caused the DAX 40 to advance despite ongoing construction sector contraction?",
+      "o": [
+        "Weak US employment numbers eased market anxiety over future borrowing costs.",
+        "The European Central Bank lowered its deposit facility rate to zero.",
+        "German industrial output posted its highest quarterly growth on record.",
+        "Federal budget surpluses eliminated the need for sovereign debt issuance."
+      ],
+      "a": 0,
+      "e": "Equities gained support and tempered rate expectations because weak US labour market numbers eased market anxiety over future borrowing costs. The other choices introduce central bank actions or data points not found in the sources."
+    },
+    {
+      "lvl": "i",
+      "tag": "Germany · Construction",
+      "q": "How did the German construction sector interact with broader market trends during the session?",
+      "o": [
+        "A minor moderation in the ongoing sector downturn accompanied broader equity gains.",
+        "Construction firms absorbed artificial intelligence overhang by increasing commercial real estate loans.",
+        "Housing developers issued new bonds to finance artificial intelligence infrastructure projects.",
+        "Higher interest rates caused construction activity to collapse while equities rose."
+      ],
+      "a": 0,
+      "e": "German construction experienced a minor moderation in its ongoing sector downturn that accompanied broader equity gains as markets absorbed artificial intelligence headwinds. The other options mischaracterise the relationship between the sectors."
+    },
+    {
+      "lvl": "i",
+      "tag": "Japan · Corporate",
+      "q": "What potential consequence follows Honda selecting Mahito Shikama as its next president?",
+      "o": [
+        "His background as a developer signals potential shifts in product development priorities.",
+        "The automaker must immediately divest its overseas manufacturing subsidiaries.",
+        "Shareholders will vote on liquidating the firm's equity float in the upcoming quarter.",
+        "Passive funds are required to rebalance their portfolios based on executive compensation."
+      ],
+      "a": 0,
+      "e": "The elevation of the developer signals potential shifts in product development priorities as Japanese manufacturers confront technological transitions. The other choices describe structural changes not mentioned in the text."
+    },
+    {
+      "lvl": "i",
+      "tag": "Japan · Corporate",
+      "q": "How does Kioxia Holdings' 2.2 trillion yen share buyback affect its market structure?",
+      "o": [
+        "The repurchase represents 13.8% of market capitalisation, substantially altering equity float and shareholder concentration.",
+        "The transaction transfers majority ownership of the company to foreign central banks.",
+        "The buyback forces the firm to de-list from all international stock exchanges immediately.",
+        "Management must issue new debt to cover the exact cost of the ADS listing."
+      ],
+      "a": 0,
+      "e": "Capital allocation shifts of this magnitude substantially alter equity float and shareholder concentration by capturing 13.8% of market capitalisation. The other options involve inaccurate corporate restructuring outcomes."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Real Estate",
+      "q": "What mechanism allows the Chengfeng consortium to take control of China Fortune Land?",
+      "o": [
+        "A one billion two hundred million yuan equity injection executed alongside a debt restructuring blueprint.",
+        "A hostile takeover using borrowed funds from offshore bondholders.",
+        "A direct purchase of the company's foreign exchange reserves from the central bank.",
+        "A mandatory conversion of all outstanding yuan debt into government bonds."
+      ],
+      "a": 0,
+      "e": "The consortium secured control via a one billion two hundred million yuan equity injection as part of the restructuring plan for its roughly six hundred billion yuan liability stack. The other options rely on incorrect transaction structures."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Foreign Exchange",
+      "q": "What macroeconomic assumption underlies Commerzbank's forecast for slowing yuan appreciation?",
+      "o": [
+        "Domestic monetary easing is expected to outpace external adjustments.",
+        "The central bank will peg the currency directly to a basket of commodities.",
+        "Foreign investors will liquidate all offshore debt holdings to purchase domestic equities.",
+        "Global trade volumes will contract by half over the forecast period."
+      ],
+      "a": 0,
+      "e": "The underlying macroeconomic assumptions rely on domestic monetary easing outpacing external adjustments, which frames the trajectory of cross-border capital flows. The other choices involve unsupported monetary policies."
+    },
+    {
+      "lvl": "i",
+      "tag": "India · Banking",
+      "q": "How does the Reserve Bank of India's proposed general-purpose bond framework alter bank financing?",
+      "o": [
+        "It expands financing avenues by allowing lenders to issue rupee general-purpose bonds beyond past restrictions.",
+        "It forces commercial lenders to convert all housing and infrastructure loans into equity holdings.",
+        "It restricts all future debt issuances strictly to short-term liquidity management operations.",
+        "It replaces regulatory capital requirements with mandatory state-level security auctions."
+      ],
+      "a": 0,
+      "e": "The draft framework broadens past restrictions that confined debt issuance strictly to regulatory capital and infrastructure financing, allowing wider balance-sheet expansion. The other options describe tighter limits rather than expansion."
+    },
+    {
+      "lvl": "i",
+      "tag": "India · Liquidity",
+      "q": "What was the purpose of the Reserve Bank of India scheduling a 75,000 crore rupee overnight variable rate repo auction?",
+      "o": [
+        "To manage near-term liquidity conditions alongside state government dated security auctions.",
+        "To finance the debt restructuring plans of distressed commercial property developers.",
+        "To alter the foreign exchange spread between official and parallel currency windows.",
+        "To purchase sovereign debt from international institutional investors."
+      ],
+      "a": 0,
+      "e": "The central bank scheduled the overnight variable rate repo auction to manage near-term liquidity conditions alongside state government auctions. The other options mix up unrelated policy tools and countries."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Energy",
+      "q": "How do Petrobras's capital expenditure plans interact with its operational service providers?",
+      "o": [
+        "Hydrocarbon expansion and transition outlays drove adjacent scope expansion for subsea and seismic service providers.",
+        "Service providers were forced to cancel all exploration contracts to fund refining capacity reductions.",
+        "Weatherford and TGS acquired controlling stakes in the São Paulo refinery to secure future contracts.",
+        "Petrobras reduced its capital spending, causing service providers to slash their subsea intervention budgets."
+      ],
+      "a": 0,
+      "e": "The $122 billion strategic plan and operational scaling led service providers to capture adjacent scope expansion, such as Weatherford scaling its contract and TGS clinching the seismic monitoring award. The other choices contradict the text."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Commodities",
+      "q": "Why did coffee futures decline alongside the depreciation of the Brazilian real?",
+      "o": [
+        "Persistent currency weakness lowered local-currency cost bases relative to dollar benchmarks, accelerating export liquidation.",
+        "Domestic producers chose to burn their stored inventory rather than pay higher export tariffs.",
+        "The central bank banned agricultural commodity exports to stabilise the foreign exchange spread.",
+        "Global supplies vanished, forcing international traders to abandon derivatives positions."
+      ],
+      "a": 0,
+      "e": "The sliding local currency lowered cost bases relative to dollar benchmarks, which incentivised domestic producers to export stored inventory and accelerated export liquidation. The other options misstate the economic mechanism."
+    },
+    {
+      "lvl": "i",
+      "tag": "Saudi Arabia · Energy",
+      "q": "What is the status of OPEC+ production policy amid regional hostilities and member exit rumors?",
+      "o": [
+        "The alliance keeps its oil production policy unchanged and defers any decision on 2027 targets to June.",
+        "OPEC+ immediately slashes production targets to counter regional security incidents at corporate facilities.",
+        "Members vote to dissolve the alliance entirely following disagreements over export demand.",
+        "Iraq and other exiting members establish a rival pricing framework for liquefied natural gas."
+      ],
+      "a": 0,
+      "e": "OPEC+ keeps its oil production policy unchanged, postponing decisions on 2027 targets to June while warning of potential dissolution. The other answers describe policy shifts that did not occur."
+    },
+    {
+      "lvl": "i",
+      "tag": "Saudi Arabia · Economy",
+      "q": "What factors caused Saudi non-oil private sector growth to slow to a seven-month low?",
+      "o": [
+        "Softer export demand and ongoing geopolitical hostilities pushing metrics toward contraction territory.",
+        "A complete collapse in domestic energy production caused by infrastructure attacks.",
+        "The central bank imposing a 20 billion naira capital floor on non-bank financial firms.",
+        "Massive capital inflows into liquefied natural gas tenders diverting labor away from private enterprises."
+      ],
+      "a": 0,
+      "e": "Non-oil private sector expansion decelerated on softer export demand as ongoing geopolitical hostilities exerted pressure on economic metrics. The other options introduce unrelated regulatory rules or extreme events."
+    },
+    {
+      "lvl": "i",
+      "tag": "Nigeria · Regulation",
+      "q": "Why is the Central Bank of Nigeria instituting a 20 billion naira capital requirement and a US$500m remittance test for non-bank forex dealers?",
+      "o": [
+        "To target institutional consolidation and squeeze smaller operators out of the interbank liquidity space through compliance costs.",
+        "To finance the debt restructuring of state-owned energy infrastructure projects.",
+        "To artificially appreciate the official NFEM exchange rate against parallel market transactions.",
+        "To replace all physical currency in circulation with digital central bank reserves."
+      ],
+      "a": 0,
+      "e": "The regulatory tightening targets institutional consolidation among non-bank market makers, where compliance costs will likely squeeze smaller operators out of the interbank liquidity space. The other choices involve incorrect policy goals."
+    },
+    {
+      "lvl": "i",
+      "tag": "Australia · Equities",
+      "q": "What caused the S&P/ASX 200 index to plunge to a four-year low and vaporise $130 billion in market capitalization?",
+      "o": [
+        "Broad-based selling pressure overwhelmed domestic order books as participants reacted to acute geopolitical risks from the Gulf.",
+        "The Reserve Bank of Australia unexpectedly raised interest rates to combat artificial intelligence overhang.",
+        "Domestic commercial lenders failed their post-quantum cryptographic security tests.",
+        "Foreign exchange traders liquidated all holdings of Australian dollar derivatives."
+      ],
+      "a": 0,
+      "e": "The severe correction was driven by broad-based selling pressure overwhelming domestic order books as participants reacted to acute geopolitical risks emanating from the Gulf. The other choices misattribute the cause of the market sell-off."
+    },
     {
       "lvl": "a",
       "tag": "United States of America · Equities",
-      "q": "Why did Anthropic shares fall on overnight markets despite its inclusion in the Nasdaq 100 during the annual index review?",
+      "q": "What mechanism drove the US dollar lower following the November payroll report?",
       "o": [
-        "Simultaneous Nasdaq futures sank amid broader artificial intelligence sector concerns, outweighing the mechanical buying from the index inclusion announcement.",
-        "Passive index funds sold their entire holdings ahead of the review to avoid regulatory penalties associated with post-IPO volatility.",
-        "The Federal Reserve announced an unexpected emergency interest rate hike that specifically targeted technology sector valuations.",
-        "Anthropic failed to meet the minimum market capitalisation threshold required for continued membership within the benchmark."
+        "An unexpected employment contraction challenged prevailing growth assumptions, prompting market participants to reprice risk assets and reduce greenback exposure.",
+        "Tech-sector repricing directly forced the Federal Reserve to intervene in foreign exchange markets by selling dollars.",
+        "Passive index rebalancing shifted institutional capital reserves out of dollar-denominated assets entirely.",
+        "Weak macroeconomic indicators forced arbitrageurs to liquidate structural commodity holdings denominated in foreign currencies."
       ],
       "a": 0,
-      "e": "Anthropic joined the index following a volatile post-IPO history, but broader AI sector concerns sank futures simultaneously and dragged down overnight shares. The wrong option involving regulatory penalties is incorrect because no such rules were mentioned in the source."
+      "e": "The November payroll print showed an unexpected contraction in employment, which caused growth assumptions to shift and triggered a decline in the US dollar as risk assets were repriced. The other options introduce interventions or liquidations not supported by the sources."
+    },
+    {
+      "lvl": "a",
+      "tag": "United States of America · Equities",
+      "q": "How do index-tracking vehicles and arbitrageurs respond to the inclusion of Cheniere Energy and Roivant Sciences in the S&P 500?",
+      "o": [
+        "They adjust portfolio weights ahead of the implementation date to match the new benchmark composition.",
+        "They short the newly included stocks to exploit expected valuation drops caused by excessive retail demand.",
+        "They petition index providers to reverse the constituent changes to protect passive fund liquidity.",
+        "They sell existing large-cap holdings to fund emergency redemptions triggered by the quarterly rebalance."
+      ],
+      "a": 0,
+      "e": "Passive funds and arbitrageurs adjust their weights ahead of the effective implementation date to match the composition dictated by index providers. The alternative choices misstate the actions taken by institutional tracking vehicles."
     },
     {
       "lvl": "a",
       "tag": "United Kingdom · Equities",
-      "q": "How did the FTSE 100's performance compare to continental European benchmarks at the close of the week?",
+      "q": "What sectoral rotation accompanied the FTSE 100 reaching a record high above 11,000?",
       "o": [
-        "The FTSE 100 outperformed both the DAX and the CAC 40, breaching the 11,000 handle with a 0.92% session gain.",
-        "The FTSE 100 underperformed continental peers due to heavy selling pressure from domestic banking security upgrades.",
-        "The DAX and CAC 40 both surged past the FTSE 100 driven by neutral momentum and strong technology sector rallies.",
-        "The FTSE 100 matched the DAX exactly while the CAC 40 declined following US non-farm payrolls data releases."
+        "Capital rotated out of overseas technology holdings into London-listed blue chips as US tech stocks tumbled.",
+        "Funds shifted from London-listed blue chips into domestic construction equities following easing rate concerns.",
+        "Institutional investors fled British equities entirely to purchase emerging market debt instruments.",
+        "Central bank intervention forced commercial lenders to liquidate large-cap holdings to fund quantum security upgrades."
       ],
       "a": 0,
-      "e": "The source explicitly states that the domestic benchmark outperformed both the DAX and the CAC 40 with a 0.92% gain reaching the 11,000 milestone. Selecting the underperformance option misreads the explicit comparison provided in the text."
+      "e": "The milestone coincided with US tech stocks tumbling, driving a divergence where capital rotated out of overseas technology holdings into London-listed blue chips. The other options misidentify the direction of capital flows."
     },
     {
       "lvl": "a",
-      "tag": "United Kingdom · Financial Technology",
-      "q": "Why did the Bank of England direct domestic lenders to accelerate their transition to post-quantum cryptography?",
+      "tag": "United Kingdom · Banking",
+      "q": "Why is the Bank of England accelerating demands for post-quantum cryptography among commercial lenders?",
       "o": [
-        "The central bank aims to mitigate future cryptographic decryption risks stemming from emerging technological vulnerabilities.",
-        "International trade agreements require all commercial lenders to adopt quantum encryption standards by the end of the fiscal year.",
-        "Quantum computing adoption by retail customers has made traditional banking passwords completely obsolete for transactions.",
-        "The government mandated the security overhaul to reduce operational costs associated with legacy database maintenance."
+        "Systemic operational risk motivates this preemptive stance against the future decryption capabilities of quantum machines.",
+        "Commercial lenders face imminent cryptographic obsolescence from immediate artificial intelligence overhang.",
+        "Data security protocols must match the record performance levels established by the FTSE 100 index.",
+        "Regulatory capital rules mandate that all retail banks transition their debt issuance structures to quantum-resistant standards."
       ],
       "a": 0,
-      "e": "The central bank pressed firms to upgrade their security architecture without delay to mitigate future cryptographic decryption risks. The option regarding international trade agreements introduces unmentioned external mandates."
+      "e": "Systemic operational risk drives the central bank's preemptive stance against future decryption capabilities of quantum machines. The wrong options incorrectly attribute the security upgrade to AI overhang or market index milestones."
     },
     {
       "lvl": "a",
       "tag": "Germany · Equities",
-      "q": "What enabled the DAX index to advance roughly 1.5% and approach the 26,093 resistance barrier?",
+      "q": "What transmission channel supported the DAX 40's 0.40% advance to 25,917.05?",
       "o": [
-        "Persistent buying interest materialised near the threshold, countering broader technology sector weakness driven by artificial intelligence growth concerns.",
-        "The European Central Bank lowered benchmark interest rates to inject emergency liquidity into domestic manufacturing firms.",
-        "Strong inflation trends unexpectedly accelerated consumer demand across all major retail and industrial conglomerates.",
-        "Foreign investors reallocated capital out of US markets entirely due to federal spending talks suspensions."
+        "Weak US employment numbers tempered federal funds rate expectations, easing market anxiety over future borrowing costs.",
+        "A massive share buyback programme executed by domestic manufacturing firms reduced equity float across European exchanges.",
+        "The European Central Bank slashed interest rates to offset artificial intelligence headwinds in the construction sector.",
+        "Arbitrageurs aggressively rebalanced passive portfolios following unexpected structural debt restructurings."
       ],
       "a": 0,
-      "e": "The index gained roughly 1.5% as buying interest countered broader technology weakness linked to artificial intelligence growth concerns. The option regarding an ECB rate cut is false because monetary policy adjustments were not cited as the driver."
+      "e": "Macro signals from the US labour market tempered federal funds rate expectations, which eased borrowing cost anxieties and supported the DAX 40. The other answers rely on events from different regions or market segments."
     },
     {
       "lvl": "a",
-      "tag": "Germany · Macroeconomics",
-      "q": "How did market participants position themselves in the DAX ahead of the US employment report release?",
+      "tag": "Germany · Construction",
+      "q": "How did German construction indicators behave alongside broader equity gains?",
       "o": [
-        "Market participants adopted defensive postures and navigated intraday weakness while maintaining focus on Federal Reserve policy trajectories.",
-        "Traders liquidated all equity holdings and moved capital into short-term German government bonds until employment data cleared.",
-        "Institutional investors aggressively shorted the index anticipating an immediate collapse in global semiconductor manufacturing demand.",
-        "Asset managers increased leverage to maximise exposure to expected positive US payroll surprises."
+        "They registered a slight softening of the contraction rate as equity indices absorbed artificial intelligence sector overhang.",
+        "They experienced a severe contraction acceleration that overwhelmed domestic order books.",
+        "They stalled entirely because commercial lenders faced emerging computational threats to institutional data.",
+        "They surged to record highs driven by heavy capital inflows from overseas technology holdings."
       ],
       "a": 0,
-      "e": "Market participants adopted defensive postures and navigated intraday weakness while keeping a focus on Federal Reserve policy trajectories. The liquidation option is too extreme and unsupported by the text."
+      "e": "German construction indicators registered a slight softening of the ongoing sector downturn while equity indices absorbed artificial intelligence sector overhang. The incorrect choices exaggerate the construction data or attribute unrelated phenomena to it."
     },
     {
       "lvl": "a",
-      "tag": "Japan · Currencies",
-      "q": "What factors limited the Japanese Yen's upside movements despite firming after a non-farm payrolls shock?",
+      "tag": "Japan · Automakers",
+      "q": "What broader structural context accompanies Honda's selection of Mahito Shikama as its next president?",
       "o": [
-        "Existing monetary policy constraints and the constant threat of official intervention capped further appreciation against the greenback.",
-        "Commercial banks dumped large reserves of foreign currency to artificially depress domestic export competitiveness.",
-        "The Bank of Japan raised short-term interest rates aggressively, triggering massive capital outflows into sterling.",
-        "Global energy prices collapsed, removing the primary trade surplus backing the domestic currency."
+        "Executive restructuring arrives as Japanese manufacturers confront intensifying technological transitions.",
+        "Management attempts to offset massive equity float reductions caused by multi-trillion-yen share buybacks.",
+        "The firm prepares an ADS listing for 2027 that requires immediate leadership stabilization.",
+        "Central bank monetary easing forces domestic automakers to restructure legacy debt obligations."
       ],
       "a": 0,
-      "e": "Existing monetary policy constraints restrict broader appreciation channels, and losses against the US dollar remain capped by intervention threats. The option about aggressive rate hikes contradicts the stated monetary policy constraints."
+      "e": "The executive restructuring at Honda occurs as Japanese manufacturers confront intensifying technological transitions. The other options misattribute the timing to unrelated capital allocation or listing events."
     },
     {
       "lvl": "a",
-      "tag": "Japan · Equities",
-      "q": "What structural characteristic of the Nikkei index was highlighted by its plunge below the 60,000 threshold on Friday?",
+      "tag": "Japan · Corporate Finance",
+      "q": "What structural impact will Kioxia Holdings' share buyback programme have on the firm?",
       "o": [
-        "Underlying volatility indices underscored heavy structural sensitivity and exposure to shifts in global technology demand cycles.",
-        "Foreign portfolio restrictions prevented institutional investors from rebalancing their portfolios during market hours.",
-        "The index has an overwhelming concentration of agricultural commodity producers that suffer during currency appreciations.",
-        "Cross-holdings among domestic commercial banks forced automatic circuit breakers to halt trading prematurely."
+        "The repurchase of 2.2 trillion yen, capturing 13.8% of market capitalisation, will substantially alter equity float and shareholder concentration.",
+        "The massive liquidity injection will force the central bank to intervene in the overnight variable rate repo market.",
+        "The transaction will completely eliminate the company's liability stack ahead of its 2027 ADS listing.",
+        "The capital allocation shift will trigger immediate passive rebalancing flows across the S&P 500 index."
       ],
       "a": 0,
-      "e": "Underlying volatility indices underscored structural index sensitivity to shifts in global technology demand cycles during the artificial intelligence sell-off. The other options introduce mechanisms not present in the text."
+      "e": "A share buyback of 2.2 trillion yen capturing 13.8% of market capitalisation substantially alters equity float and shareholder concentration. The wrong options incorrectly link this corporate action to central bank repos or foreign indices."
     },
     {
       "lvl": "a",
-      "tag": "China · Corporate Strategy",
-      "q": "What is the primary commercial objective behind Tesla introducing its driver assistance software suite in China priced at 64,000 yuan?",
+      "tag": "China · Debt Restructuring",
+      "q": "What dual outcome does China Fortune Land's restructuring blueprint achieve through the Chengfeng consortium?",
       "o": [
-        "The release scales the automaker's driver-assist footprint in a competitive EV market, testing consumer willingness to pay for premium autonomy.",
-        "Chinese regulatory authorities mandated the inclusion of assisted driving features on all electric vehicles sold domestically.",
-        "Tesla needed to offset severe losses incurred from manufacturing semiconductor laser chips in Shenzhen and Shanghai.",
-        "The software package replaces traditional vehicle insurance requirements for local consumers purchasing new models."
+        "The consortium takes control of the distressed developer via an equity injection while simultaneously executing a pivot into the computing sector.",
+        "The enterprise liquidates its entire roughly six hundred billion yuan liability stack to fund a sovereign bond framework.",
+        "The developer issues general-purpose rupee bonds to absorb short-term liquidity across offshore debt markets.",
+        "The firm avoids insolvency by merging with Commerzbank to regulate currency appreciation trajectories."
       ],
       "a": 0,
-      "e": "The release scales the automaker's driver-assist footprint in a competitive EV market and tests consumer willingness to pay for premium autonomy features. The regulatory mandate option is false because the text describes it as a corporate launch."
+      "e": "The Chengfeng consortium secured control via an equity injection that simultaneously executed a strategic pivot into the computing sector. The other options mix corporate restructuring details with unrelated debt instruments."
     },
     {
       "lvl": "a",
-      "tag": "China · Investment",
-      "q": "What does the 700 billion yuan transaction threshold reached at the Shenzhen Global Investment Promotion Conference signify?",
+      "tag": "China · Foreign Exchange",
+      "q": "What macroeconomic assumption underpins Commerzbank's forecast for Chinese currency appreciation in 2027?",
       "o": [
-        "It underscores regional efforts to anchor multinational capital commitments from participating Fortune 500 enterprises.",
-        "It represents the total amount of debt issued by local commercial lenders to finance affordable housing projects.",
-        "It reflects emergency liquidity injections executed by the central bank to stabilize the domestic currency.",
-        "It measures the total annual revenue generated by laser chip manufacturers across Shenzhen and Shanghai."
+        "Domestic monetary easing is projected to outpace external adjustments.",
+        "Aggressive central bank liquidity absorption will force parallel market exchange rates to widen significantly.",
+        "Massive capital expenditure plans in hydrocarbon extraction will strengthen the local-currency cost base.",
+        "Post-quantum cryptography standards will stabilize cross-border capital flows across offshore debt issuance."
       ],
       "a": 0,
-      "e": "The conference drew over 280 Fortune 500 enterprises and crossed 700 billion yuan, underscoring regional efforts to anchor multinational capital commitments. The debt issuance option misattributes the source of the funds."
+      "e": "The underlying macroeconomic assumption in Commerzbank's forecast relies on domestic monetary easing outpacing external adjustments. The alternative choices bring in unrelated metrics like hydrocarbon outlays or quantum security."
     },
     {
       "lvl": "a",
-      "tag": "India · Fixed income",
-      "q": "How does the Reserve Bank of India's proposed regulatory framework alter commercial bank debt issuances compared to existing regulations?",
+      "tag": "India · Banking",
+      "q": "How does the Reserve Bank of India's draft framework for general-purpose bonds alter bank debt issuance?",
       "o": [
-        "It formalises issuance mechanics for vanilla general purpose bonds, whereas previous guidelines restricted debt instruments to regulatory capital and long-term infrastructure and affordable housing obligations.",
-        "It abolishes the requirement for banks to hold regulatory capital, replacing it entirely with short-term variable rate repo instruments.",
-        "It restricts all future commercial bank borrowing exclusively to foreign currency denominated debt instruments.",
-        "It transfers direct responsibility for issuing infrastructure bonds from commercial banks directly to the central bank."
+        "It broadens past restrictions that confined debt issuance strictly to regulatory capital and infrastructure financing, allowing balance-sheet expansion.",
+        "It forces commercial lenders to restrict all lending activities to overnight variable rate repo auctions.",
+        "It mandates that state governments raise capital exclusively through re-issued dated securities like Assam's 2037 paper.",
+        "It replaces the entire interbank liquidity space with non-bank foreign exchange remittance tests."
       ],
       "a": 0,
-      "e": "The expanded framework formalises issuance mechanics for vanilla general purpose bonds, moving beyond previous restrictions limiting debt mostly to regulatory capital and specific long-term obligations. The abolition of regulatory capital is a fabricated claim."
+      "e": "The draft framework expands financing avenues by broadening past restrictions that confined issuance to regulatory capital and infrastructure, enabling balance-sheet expansion. The incorrect answers describe monetary policy operations rather than structural debt issuance rules."
     },
     {
       "lvl": "a",
       "tag": "India · Monetary Policy",
-      "q": "What was the operational purpose of the Reserve Bank of India scheduling an overnight variable rate repo auction for 75,000 crore rupees?",
+      "q": "What is the primary objective of the Reserve Bank of India scheduling a 75,000 crore rupee variable rate repo auction alongside state auctions?",
       "o": [
-        "It actively managed near-term liquidity conditions by absorbing or injecting liquidity under standard liquidity adjustment facility terms.",
-        "It permanently recapitalised commercial lenders struggling with non-performing loans in the affordable housing sector.",
-        "It facilitated the immediate acquisition of foreign exchange dealers to meet newly established capital minimums.",
-        "It set the permanent benchmark interest rate for long-term infrastructure project financing over a one-year tenor."
+        "To manage near-term liquidity conditions and test current absorption capacity across short-term and state-level sovereign debt curves.",
+        "To restructure roughly six hundred billion yuan of distressed property developer liabilities.",
+        "To enforce a 20 billion naira capital floor for non-bank foreign exchange operators.",
+        "To counter artificial intelligence headwinds affecting the broader domestic equity market."
       ],
       "a": 0,
-      "e": "The auction targets liquidity management under evolving near-term conditions using standard liquidity adjustment facility parameters over a single-day tenor. The permanent recapitalisation option misstates a temporary liquidity operation as structural capital support."
+      "e": "The overnight variable rate repo and state auctions target near-term liquidity management and test current absorption capacity across short-term and state-level debt curves. The other options refer to completely different countries and policy measures."
     },
     {
       "lvl": "a",
-      "tag": "Brazil · Equities",
-      "q": "Why did the Ibovespa drop more than 2% following the administration's decision to halt spending talks?",
+      "tag": "Brazil · Energy",
+      "q": "How are Petrobras's capital plan and service provider contract expansions structurally connected?",
       "o": [
-        "The sudden pause in fiscal negotiations triggered immediate selling pressure, diminishing fiscal credibility and causing duration repricing across local risk assets.",
-        "Foreign investors were legally required to liquidate domestic equities whenever government officials renegotiated sovereign debt terms.",
-        "The suspension of talks caused an immediate default on all outstanding soft commodity futures contracts in local exchanges.",
-        "Commercial banks raised reserve requirements to compensate for the sudden loss of government bond liquidity."
+        "Petrobras's $122 billion hydrocarbon expansion and exploration drilling partnered with BP drove adjacent scope expansion for service providers like Weatherford and TGS.",
+        "Petrobras used the entire capital budget to fund a share buyback programme that altered its equity float.",
+        "Petrobras increased refining capacity at São Paulo solely to offset the depreciation of the Brazilian real.",
+        "Petrobras shifted all transition investments into computing sector pivots managed by the Chengfeng consortium."
       ],
       "a": 0,
-      "e": "The sharp contraction reflects diminishing fiscal credibility and immediate duration repricing across local risk assets as policy visibility deteriorated. The legal liquidation requirement option invents a non-existent rule."
+      "e": "Operational scaling, exploratory drilling, and infrastructure development provided the catalyst for service providers like Weatherford and TGS to scale their subsea and seismic contracts. The wrong choices attribute the capital plan to unrelated corporate actions."
     },
     {
       "lvl": "a",
       "tag": "Brazil · Commodities",
-      "q": "What macroeconomic and physical market factors caused coffee futures to drift lower?",
+      "q": "Why did sustained depreciation of the Brazilian real accelerate export liquidation by domestic coffee holders?",
       "o": [
-        "Local currency depreciation paired with abundant physical supplies and inventory surpluses accelerated the sell-off in soft commodities.",
-        "A severe drought destroyed major producing regions, forcing producers to dump emergency reserves at discounted spot prices.",
-        "International trade tariffs imposed by importing nations blocked Brazilian soft commodities from reaching foreign ports.",
-        "Central bank interest rate hikes incentivised producers to hoard physical inventory rather than selling on spot markets."
+        "It lowered local-currency cost bases relative to dollar-denominated international benchmarks, making foreign sales more attractive.",
+        "It forced agricultural derivatives traders to reprice risk assets based on soft non-farm payroll prints.",
+        "It eliminated global supply surpluses by restricting access to offshore debt issuance.",
+        "It triggered immediate intervention by the central bank in the overnight variable rate repo market."
       ],
       "a": 0,
-      "e": "Coffee values dropped due to a weak Brazilian real and unconstrained near-term availability from inventory surpluses and abundant physical supplies. The severe drought option contradicts the text's note of ample supplies and unconstrained availability."
+      "e": "Persistent currency weakness lowered local-currency cost bases relative to dollar-denominated international benchmarks, accelerating export liquidation by domestic holders. The incorrect choices mix currency mechanics with unrelated macroeconomic indicators."
     },
     {
       "lvl": "a",
-      "tag": "Saudi Arabia · Technology",
-      "q": "What role did artificial intelligence solutions play in Saudi Aramco's technology portfolio performance during 2025?",
+      "tag": "Saudi Arabia · Energy",
+      "q": "What dynamic characterizes Saudi Aramco's ongoing infrastructure tenders and procurement steps?",
       "o": [
-        "They accounted for approximately half of the $5.3 billion aggregate value produced by the firm's proprietary technology stack.",
-        "They served as the primary regulatory hurdle that delayed the company's inclusion in MSCI global standard index suites.",
-        "They were entirely written off as capital expenditures following failed internal enterprise software integration tests.",
-        "They replaced crude oil export revenues as the single largest contributor to the national macroeconomic budget."
+        "They advance to drive an expansion strategy despite regional security incidents affecting corporate facilities.",
+        "They have been completely halted due to member disagreements and exit rumors within OPEC+.",
+        "They are funded entirely by capital reallocation resulting from non-oil private sector contractions.",
+        "They rely on post-quantum cryptography upgrades to protect liquefied natural gas supply deals from computational threats."
       ],
       "a": 0,
-      "e": "AI solutions generated nearly half of the $5.3 billion in value created by Aramco's proprietary technologies, benchmarking internal monetization rates. The regulatory hurdle option is false because AI did not prevent index inclusion."
+      "e": "Saudi Aramco launches offshore tenders and procurement steps to advance its expansion strategy despite regional security incidents affecting corporate facilities. The alternative choices misstate the operational status or funding sources of the firm."
     },
     {
       "lvl": "a",
-      "tag": "Saudi Arabia · Indices",
-      "q": "What mechanical effect does inclusion in the MSCI global standard index suite have on firms like Saudi Aramco and the Dangote refinery?",
+      "tag": "Nigeria · Foreign Exchange",
+      "q": "What regulatory squeeze is anticipated from the Central Bank of Nigeria instituting a 20 billion naira capital floor and a US$500m remittance test for non-bank forex dealers?",
       "o": [
-        "It dictates passive capital flows from institutional portfolios, forcing index-tracking funds to adjust their asset allocations and altering liquidity profiles.",
-        "It guarantees exemption from all domestic taxation and removes requirements to publish quarterly financial statements.",
-        "It forces member companies to merge their operations with competing energy cartels to stabilise global output quotas.",
-        "It caps the maximum share price appreciation allowed by international stock exchange trading limit rules."
+        "Compliance costs will likely squeeze smaller operators out of the interbank liquidity space as institutional consolidation occurs.",
+        "Commercial lenders will be forced to absorb all state-level sovereign debt auctions to maintain currency stability.",
+        "The official NFEM window and parallel market spread will permanently narrow to zero.",
+        "Independent currency dealers will abandon foreign exchange operations entirely to issue general-purpose rupee bonds."
       ],
       "a": 0,
-      "e": "Membership dictates passive capital flows from institutional portfolios tracking global equity weightings, altering liquidity profiles by forcing asset adjustments. The tax exemption option is entirely fabricated."
-    },
-    {
-      "lvl": "a",
-      "tag": "Nigeria · Currencies",
-      "q": "What unusual market dynamic occurred with the Nigerian naira on December 4, 2026?",
-      "o": [
-        "Spot exchange rates depreciated to N1,391 per dollar, decoupling from a 172% expansion in foreign exchange turnover.",
-        "The currency appreciated sharply against the dollar as foreign exchange turnover dropped to zero.",
-        "The Central Bank fixed the exchange rate permanently after commercial banks failed to meet the N20bn capital floor.",
-        "Foreign exchange dealers suspended all trading activities because public debt obligations exceeded $120.9bn."
-      ],
-      "a": 0,
-      "e": "The naira depreciated to N1,391 against the dollar despite a 172% surge in foreign exchange turnover, representing a decoupling of price and volume. The other options contradict the direct facts reported in the text."
+      "e": "The regulatory tightening targets institutional consolidation, where compliance costs will likely squeeze smaller operators out of the interbank liquidity space. The other options describe impossible market outcomes or confuse Nigerian rules with Indian debt tools."
     },
     {
       "lvl": "a",
       "tag": "Australia · Equities",
-      "q": "How did the broader Australian stock market perform during the weekly session despite steep pullbacks in speculative counters like Evergold Minerals?",
+      "q": "What transmission mechanism caused the S&P/ASX 200 index to plunge to a four-year low and wipe $130 billion in market capitalization?",
       "o": [
-        "Broader market indices found underlying support from resource and banking heavyweights while small-cap segments demonstrated relative outperformance overall.",
-        "The entire exchange collapsed into a bear market triggered by sudden foreign exchange intervention by the central bank.",
-        "Large-cap banking institutions suffered record losses that completely wiped out gains made by engineering and coal assets.",
-        "All trading was suspended indefinitely after multiple small-cap mining corporations defaulted on corporate share buybacks."
+        "Broad-based selling pressure overwhelmed domestic order books as participants reacted to acute geopolitical risks emanating from the Gulf.",
+        "Weak US non-farm payroll figures forced algorithmic traders to liquidate all domestic banking sector shares.",
+        "The Reserve Bank of Australia unexpectedly raised interest rates to counter sluggish non-oil private sector growth.",
+        "Passive index tracking funds executed massive rebalancing flows ahead of a quarterly rebalance."
       ],
       "a": 0,
-      "e": "Broader market indices found underlying support from resource and banking heavyweights, and small-cap segments demonstrated relative outperformance despite isolated steep pullbacks. The bear market option ignores the positive support from heavyweights."
+      "e": "Broad-based selling pressure overwhelmed domestic order books as participants reacted to acute geopolitical risks emanating from the Gulf. The alternative choices incorrectly cite US payrolls, domestic rate hikes, or index rebalancing as the primary shock."
     },
     {
       "lvl": "a",
-      "tag": "Australia · Currencies",
-      "q": "Why did the AUD/USD currency pair trade lower as market participants adjusted their monetary policy expectations?",
+      "tag": "Australia · Currency",
+      "q": "Why was the Australian dollar's respite following softer-than-expected US non-farm payrolls described as temporary?",
       "o": [
-        "Rate-cut pricing dissolved into a consensus of an extended central bank pause, removing near-term policy catalysts and narrowing rate differentials against the greenback.",
-        "The Reserve Bank of Australia announced an emergency rate hike that triggered massive capital outflows into domestic equities.",
-        "Wealth managers completed their share buyback schedules, flooding the foreign exchange market with excess domestic currency.",
-        "Coal export revenues dropped to zero, forcing the central bank to devalue the currency to maintain trade balances."
+        "Domestic monetary policy expectations dictated by the Reserve Bank of Australia remained a primary structural headwind capping recovery attempts.",
+        "Persistent weakness in the Brazilian real forced cross-asset liquidations across all major commodity currencies.",
+        "The central bank announced a massive overnight variable rate repo auction that drained domestic liquidity.",
+        "Escalating Gulf concerns triggered immediate capital flight into London-listed blue chips."
       ],
       "a": 0,
-      "e": "Expectations of a prolonged hold by the Reserve Bank of Australia removed near-term policy adjustment catalysts, narrowing rate differentials against the greenback. The emergency rate hike option is incorrect because markets priced in a pause, not a hike."
+      "e": "Domestic monetary policy expectations dictated by the Reserve Bank of Australia remained a primary structural headwind capping broader recovery attempts near critical technical support despite soft US payrolls. The wrong options invoke unrelated regional market drivers."
     }
   ]
 }
