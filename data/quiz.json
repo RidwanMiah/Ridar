@@ -1,707 +1,707 @@
 {
-  "generated": "2026-12-06T23:19:16.632Z",
+  "generated": "2026-12-07T07:59:30.945Z",
   "questions": [
     {
       "lvl": "b",
       "tag": "United States of America · Equities",
-      "q": "What caused the S&P 500 and Nasdaq to fall?",
+      "q": "What happened to the Nasdaq index following the drop in Nvidia shares?",
       "o": [
-        "Artificial intelligence jitters and weak US jobs data",
-        "Surging oil prices and unexpected central bank rate cuts",
-        "Higher tax rates and record corporate earnings beats",
-        "Massive currency appreciation and retail tourism inflows"
+        "The Nasdaq index dropped by more than 2%.",
+        "The Nasdaq index rose by more than 2%.",
+        "The Nasdaq index remained completely unchanged.",
+        "The Nasdaq index doubled in value."
       ],
       "a": 0,
-      "e": "The briefings state that the S&P 500 and Nasdaq fell due to artificial intelligence jitters and weak US jobs. Rate cuts or higher taxes are not mentioned in relation to this stock decline."
+      "e": "The sources state that the Nasdaq index dropped by more than 2% following a sharp decline in Nvidia shares. A rise or stability would contradict the direct text."
     },
     {
       "lvl": "b",
-      "tag": "United States of America · Trading",
-      "q": "When did US stock markets launch overnight trading sessions?",
+      "tag": "United States of America · Commodities",
+      "q": "Why did oil prices increase by over $1 a barrel?",
       "o": [
-        "Late Sunday",
-        "Early Friday morning",
-        "Midday Wednesday",
-        "Saturday afternoon"
+        "Supply concerns and tanker attacks.",
+        "An unexpected global surplus in storage.",
+        "A sudden drop in global energy demand.",
+        "Lower production costs for refiners."
       ],
       "a": 0,
-      "e": "The text explicitly notes that US stock markets launched overnight trading late Sunday. None of the other time periods appear in the source material."
-    },
-    {
-      "lvl": "b",
-      "tag": "United Kingdom · Currencies",
-      "q": "What did sterling do against the dollar according to StoneX data?",
-      "o": [
-        "Retreated to yearly lows",
-        "Surged to all-time highs",
-        "Remained entirely flat",
-        "Hit a 19-year record"
-      ],
-      "a": 0,
-      "e": "The sources state that sterling retreats to yearly lows against the dollar according to StoneX data. It did not surge or remain flat."
+      "e": "The briefing explicitly notes that oil prices increased by over $1 a barrel driven by supply concerns and tanker attacks. The other options describe conditions that would usually lower prices."
     },
     {
       "lvl": "b",
       "tag": "United Kingdom · Equities",
-      "q": "Which UK index did a broker suggest might outperform the other in 2027?",
+      "q": "What milestone did the FTSE 100 index cross during the session described?",
       "o": [
-        "The FTSE 250 index might outperform the FTSE 100 index",
-        "The FTSE 100 index might outperform the FTSE 250 index",
-        "The FTSE AIM index might outperform the FTSE 250 index",
-        "The FTSE All-Share index might outperform the FTSE SmallCap index"
+        "It surpassed eleven thousand points.",
+        "It crossed ten thousand points.",
+        "It fell below five thousand points.",
+        "It reached twenty thousand points."
       ],
       "a": 0,
-      "e": "The briefing notes a broker forecast that the FTSE 250 index might outperform the FTSE 100 index in 2027. The reverse direction is a misconception."
+      "e": "The text reports that the FTSE 100 index surpassed eleven thousand points to reach a new record level. The other thresholds are not supported by the text."
     },
     {
       "lvl": "b",
-      "tag": "Germany · Fixed income",
-      "q": "What happened to Eurozone bond yields alongside equity gains?",
+      "tag": "United Kingdom · Regulation",
+      "q": "Which organizations released an eighteen-point tokenisation roadmap?",
       "o": [
-        "They increased",
-        "They fell to zero",
-        "They remained unchanged",
-        "They turned negative"
+        "The Financial Conduct Authority and the Bank of England.",
+        "The Federal Reserve and the US Treasury.",
+        "The European Central Bank and the DAX exchange.",
+        "The Reserve Bank of Australia and the ASX."
       ],
       "a": 0,
-      "e": "The sources explicitly state that Eurozone bond yields increased alongside equity gains. They did not fall or remain unchanged."
+      "e": "The briefing specifies that the Financial Conduct Authority and the Bank of England released the eighteen-point tokenisation roadmap. Mixing central banks across jurisdictions is a common distractor."
     },
     {
       "lvl": "b",
-      "tag": "Japan · Currencies",
-      "q": "Where did the Japanese yen trade against the dollar despite past rate hikes?",
+      "tag": "Germany · Equities",
+      "q": "How did DAX futures perform ahead of the market open?",
       "o": [
-        "Near 160 and 161",
-        "Near 100 and 101",
-        "Near 130 and 131",
-        "Near 180 and 181"
+        "DAX futures fell 0.2%.",
+        "DAX futures rose by 5%.",
+        "DAX futures gained 2.5%.",
+        "DAX futures remained entirely flat with zero movement."
       ],
       "a": 0,
-      "e": "The text reports that the Japanese yen trades near 160 and 161 against the dollar. The other numerical bands are incorrect according to the sources."
+      "e": "The source data states plainly that DAX futures fell 0.2%. The other choices are incorrect values unsupported by the text."
     },
     {
       "lvl": "b",
-      "tag": "Japan · Retail",
-      "q": "What milestone did the won-yen exchange rate reach, and what did it drive?",
+      "tag": "Germany · Central Banks",
+      "q": "What was the rate of Eurozone inflation mentioned in the briefing?",
       "o": [
-        "A 19-year low, driving a surge of travelers from South Korea to Japan",
-        "A 19-year high, driving a collapse in retail tourism",
-        "A 50-year low, driving massive corporate debt defaults",
-        "A record peak, driving a rush of Japanese tourists to South Korea"
+        "3.7%",
+        "1.5%",
+        "5.0%",
+        "6.01%"
       ],
       "a": 0,
-      "e": "The briefing explains that the won-yen exchange rate reached a 19-year low, driving a surge of travelers from South Korea to Japan. It did not reach a high or drive travel in the opposite direction."
+      "e": "The text notes that Eurozone inflation remained steady at 3.7%. The other numbers refer to different metrics or countries in the briefings."
+    },
+    {
+      "lvl": "b",
+      "tag": "Japan · Central Banks",
+      "q": "What policy rate change is the Bank of Japan preparing for December?",
+      "o": [
+        "A lift from 1.25% to 1.5%.",
+        "A cut from 1.5% to 1.25%.",
+        "A drop to zero percent.",
+        "An increase to 6.01%."
+      ],
+      "a": 0,
+      "e": "The briefing outlines that the Bank of Japan prepares to lift its policy rate from 1.25% to 1.5% in December. Reversing the direction of the rate change is a standard incorrect distractor."
+    },
+    {
+      "lvl": "b",
+      "tag": "Japan · Equities",
+      "q": "Which Japanese company outperformed the broader market by rising over 4% following a buyback announcement?",
+      "o": [
+        "Kioxia",
+        "Nvidia",
+        "Santos",
+        "Metcash"
+      ],
+      "a": 0,
+      "e": "The sources state that Kioxia shares outperformed by rising over 4% following a buyback announcement. The other firms belong to different regions or sectors mentioned elsewhere."
     },
     {
       "lvl": "b",
       "tag": "China · Currencies",
-      "q": "Why are offshore yuan traders increasing protection and adding carry structures?",
+      "q": "How did the People's Bank of China set the yuan midpoint relative to forecasts?",
       "o": [
-        "Because the currency's rally faces reversal risk",
-        "Because the central bank abolished all exchange rates",
-        "Because the currency achieved complete stability against gold",
-        "Because foreign reserves fell to zero overnight"
+        "Stronger than forecasts.",
+        "Weaker than forecasts.",
+        "Exactly equal to zero.",
+        "Below the parallel black market rate."
       ],
       "a": 0,
-      "e": "The sources state that offshore yuan traders increase protection as the currency's rally faces reversal risk. Abolishing exchange rates or zero reserves are not mentioned."
+      "e": "The briefing states that the People's Bank of China set a stronger midpoint than forecasts. Choosing a weaker setting is the typical misconception."
     },
     {
       "lvl": "b",
-      "tag": "China · Entertainment",
-      "q": "What milestone did Avengers: Doomsday cross in China?",
+      "tag": "China · Trade",
+      "q": "What did consensus polling from Reuters indicate about China's November exports?",
       "o": [
-        "100 million yuan in advance ticket sales",
-        "1 billion yuan in box office receipts on day one",
-        "10 million yuan in merchandise pre-orders",
-        "500 million yuan in streaming revenue"
+        "They were projected to extend their solid growth momentum.",
+        "They were expected to drop to zero.",
+        "They were forecast to halt completely.",
+        "They were predicted to contract by 50%."
       ],
       "a": 0,
-      "e": "The briefing notes that Avengers: Doomsday crosses 100 million yuan in advance ticket sales in China. The other figures do not appear in the text."
+      "e": "The text mentions that China's exports were projected to extend their solid growth momentum through November. Predicting a halt or sharp drop contradicts the consensus polling."
     },
     {
       "lvl": "b",
-      "tag": "India · Equities",
-      "q": "How many points did the Sensex drop, and what contributed to it?",
+      "tag": "India · Central Banks",
+      "q": "By how much did the Reserve Bank of India increase its benchmark cost of borrowing?",
       "o": [
-        "Dropped 852 points as crude oil prices climbed and rate hike fears mounted",
-        "Dropped 150 points as crude oil prices fell and interest rates were cut",
-        "Dropped 2,000 points as retail sales surged and inflation vanished",
-        "Dropped 50 points as foreign investment reached record highs"
+        "50 basis points.",
+        "10 basis points.",
+        "2 percentage points.",
+        "100 basis points."
       ],
       "a": 0,
-      "e": "The text reports that the Sensex dropped 852 points as crude oil prices climbed and fears over a central bank interest rate hike mounted. Rate cuts or falling oil prices contradict the source."
+      "e": "The source reports that the Reserve Bank of India lifted borrowing costs by 50 basis points. The other amounts are incorrect figures not found in the text."
     },
     {
       "lvl": "b",
-      "tag": "India · Regulation",
-      "q": "What did the central bank revise regarding foreign exchange reserves?",
+      "tag": "India · Liquidity",
+      "q": "What was the cut-off and weighted average rate recorded in the Reserve Bank of India repo auctions?",
       "o": [
-        "Rules for import hedges",
-        "Rules for tourist cash withdrawals",
-        "Rules for cryptocurrency trading",
-        "Rules for gold bullion storage"
+        "6.01%",
+        "3.7%",
+        "1.5%",
+        "1.25%"
       ],
       "a": 0,
-      "e": "The briefings state that the central bank revised foreign exchange reserve rules regarding import hedges. Cryptocurrencies, gold storage, and cash withdrawals are not mentioned."
+      "e": "The text notes that both operations recorded a cut-off and weighted average rate of 6.01%. The other percentages belong to different indicators in the briefings."
     },
     {
       "lvl": "b",
-      "tag": "Brazil · Corporate",
-      "q": "What financial action did Petrobras schedule for December 9?",
+      "tag": "Brazil · Energy",
+      "q": "How much capital allocation did Petrobras commit toward refining, transportation, and maritime operations?",
       "o": [
-        "A 15.60 billion Brazilian real payout",
-        "A 122 billion dollar debt default",
-        "A complete stock market delisting",
-        "A mandatory share buyback of PETR4 shares"
+        "US$24 billion.",
+        "US$5.33 billion.",
+        "US$1.38 billion.",
+        "US$5.65 trillion."
       ],
       "a": 0,
-      "e": "The sources specify that Petrobras scheduled a 15.60 billion Brazilian real payout with an ADR date of December 9. It did not schedule a delisting or a default."
+      "e": "The briefing specifies that Petrobras commits US$24 billion toward these operations. The other figures are pulled from unrelated currency or reserve metrics."
     },
     {
       "lvl": "b",
-      "tag": "Brazil · Operations",
-      "q": "What did TGS secure over the Búzios Field?",
+      "tag": "Brazil · Technology",
+      "q": "Which technology did AWS and Anthropic integrate into enterprise data centers?",
       "o": [
-        "A 4D OBN monitoring contract",
-        "An exclusive crude oil export monopoly",
-        "A retail gasoline distribution license",
-        "A commercial banking charter"
+        "Claude",
+        "Nvidia",
+        "Kioxia",
+        "Metcash"
       ],
       "a": 0,
-      "e": "The text records that TGS secured a 4D OBN monitoring contract over the Búzios Field. Export monopolies or banking charters are not in the source text."
+      "e": "The text explains that AWS and Anthropic integrate Claude into enterprise data centers. The other names are hardware or retail companies mentioned elsewhere."
     },
     {
       "lvl": "b",
       "tag": "Saudi Arabia · Commodities",
-      "q": "What adjustment did Saudi Aramco make to its official selling prices for Asian buyers?",
+      "q": "What adjustment did Saudi Aramco make to its January Arab Light price for Asia?",
       "o": [
-        "Lowered them for the third consecutive month",
-        "Raised them to a record multi-decade high",
-        "Froze them permanently to stabilize regional markets",
-        "Abolished them in favor of a barter system"
+        "Reduced it by $8 a barrel.",
+        "Increased it by $8 a barrel.",
+        "Kept it completely unchanged.",
+        "Doubled the price."
       ],
       "a": 0,
-      "e": "The briefing states that Saudi Aramco lowers its official selling prices for Asian buyers for the third consecutive month. Raising them to a high or abolishing them contradicts the facts."
+      "e": "The sources state that Saudi Aramco reduced its January Arab Light price for Asia by $8 a barrel. Reversing the action to an increase is a common incorrect option."
     },
     {
       "lvl": "b",
-      "tag": "Saudi Arabia · Security",
-      "q": "Which location's infrastructure was explicitly targeted by direct threats from Houthi forces?",
+      "tag": "Saudi Arabia · Trade",
+      "q": "Why did Saudi Arabia widen its crude discounts directed at India?",
       "o": [
-        "Riyadh following a strike on the Faisaliah Tower",
-        "Jeddah following a strike on the port terminal",
-        "Mecca following a strike on the grand mosque",
-        "Dammam following a strike on the oil refinery"
+        "To counter Russian crude supplies.",
+        "To match US technology trends.",
+        "To comply with the Bank of England roadmap.",
+        "To eliminate central bank repo auctions."
       ],
       "a": 0,
-      "e": "The sources note that Houthi forces issue direct threats targeting prominent locations in Riyadh following a strike on the Faisaliah Tower. The other cities and targets are not mentioned."
-    },
-    {
-      "lvl": "b",
-      "tag": "Nigeria · Fixed income",
-      "q": "What happened to benchmark yields on Nigeria bonds as investors dumped naira assets?",
-      "o": [
-        "They climbed",
-        "They dropped to zero",
-        "They remained completely fixed",
-        "They decoupled from inflation"
-      ],
-      "a": 0,
-      "e": "The text states that the benchmark yield on Nigeria bonds climbs as investors dump naira assets. Selling pressure pushes asset prices down and lifts yields."
+      "e": "The briefing states that Saudi Arabia widened its crude discounts directed at India to contest Russian market share. The other choices combine unrelated topics from different briefings."
     },
     {
       "lvl": "b",
       "tag": "Nigeria · Currencies",
-      "q": "What was the price of a dollar in the parallel market compared to the central bank rate?",
+      "q": "What happened to external reserves in Nigeria according to the report?",
       "o": [
-        "₦1,471 in the parallel market versus ₦1,385 at the central bank rate",
-        "₦1,000 in the parallel market versus ₦1,500 at the central bank rate",
-        "₦1,385 in the parallel market versus ₦1,471 at the central bank rate",
-        "₦2,000 in the parallel market versus ₦500 at the central bank rate"
+        "They fell to $53.31bn.",
+        "They rose to $100bn.",
+        "They remained perfectly steady at zero change.",
+        "They matched the currency in circulation at N5.65tn."
       ],
       "a": 0,
-      "e": "The sources report that the dollar sells for ₦1,471 in the parallel market while the central bank rate stands at ₦1,385. Reversing these figures contradicts the provided facts."
+      "e": "The text states that external reserves fell to $53.31bn. Claiming an increase contradicts the reported data."
     },
     {
       "lvl": "b",
-      "tag": "Australia · Corporate",
-      "q": "What did Metcash report regarding its half-year revenue and underlying earnings?",
+      "tag": "Australia · Equities",
+      "q": "What happened to the Australian share market's winning streak ahead of the central bank meeting?",
       "o": [
-        "A 4.5% increase in revenue alongside lower underlying earnings",
-        "A 4.5% decrease in revenue alongside higher underlying earnings",
-        "A flat revenue line alongside record profit growth",
-        "A complete collapse in revenue and soaring operating margins"
+        "It snapped a seven-day winning streak.",
+        "It extended its winning streak to ten days.",
+        "It closed the entire stock exchange permanently.",
+        "It doubled its daily trading volume."
       ],
       "a": 0,
-      "e": "The briefing notes that Metcash reported a 4.5% increase in half-year revenue to reach $10bn, while underlying earnings moved lower. A decrease in revenue or higher earnings contradicts the source."
+      "e": "The briefing reports that the Australian share market snapped a seven-day winning streak ahead of the central bank meeting. Extending the streak is the opposite of the reported event."
     },
     {
       "lvl": "i",
-      "tag": "United States of America · Equities",
-      "q": "Why did major Wall Street indexes such as the S&P 500 and Nasdaq experience downward pressure?",
+      "tag": "United States of America · Technology",
+      "q": "Why did the Nasdaq index drop by more than 2%?",
       "o": [
-        "Concerns regarding artificial intelligence and weak employment data shifted investor sentiment ahead of a central bank rate decision.",
-        "An unexpected interest rate cut by the Federal Reserve triggered massive profit-taking in large-cap technology stocks.",
-        "New regulatory caps on overnight stock trading sessions forced institutional investors to liquidate their equity portfolios.",
-        "A sudden collapse in crude oil prices reduced capital expenditure plans across the entire energy sector."
+        "A sharp sell-off and plunge in Nvidia shares weakened technology market sentiment.",
+        "An unexpected interest rate hike by the Federal Reserve triggered automated selling.",
+        "Escalating conflict in the Persian Gulf disrupted technology supply chains.",
+        "Disappointing export data from major trading partners forced broad liquidations."
       ],
       "a": 0,
-      "e": "The briefings state that the S&P 500 and Nasdaq fell due to artificial intelligence jitters and weak US jobs data ahead of a central bank rate decision. The alternative options involve events or policies not mentioned in the source material regarding these indexes."
+      "e": "The drop in the Nasdaq was driven directly by the steep decline in Nvidia shares, which deteriorated sentiment across the tech sector. Other macroeconomic triggers like Fed rate decisions or supply shocks were not the cause of this specific index contraction."
     },
     {
       "lvl": "i",
-      "tag": "United Kingdom · Foreign Exchange",
-      "q": "What trend did Sterling exhibit according to StoneX data?",
+      "tag": "United States of America · Commodities",
+      "q": "What drove crude oil prices up by more than $1 a barrel?",
       "o": [
-        "It retreated to yearly lows against the dollar.",
-        "It strengthened past historical resistance levels against the euro.",
-        "It remained completely flat during overnight trading sessions.",
-        "It appreciated rapidly following positive domestic jobs figures."
+        "Supply concerns and reported tanker attacks.",
+        "An official production increase announced by Saudi Aramco.",
+        "A weaker US dollar reducing the cost of dollar-denominated contracts.",
+        "Higher export quotas approved by central bank authorities."
       ],
       "a": 0,
-      "e": "StoneX data indicates that Sterling retreated to yearly lows against the dollar. The other choices contradict this specific currency movement reported in the briefing."
+      "e": "The gains in oil prices were explicitly caused by supply concerns and tanker attacks. Production cuts or currency changes were not cited as the primary drivers for these specific gains."
     },
     {
       "lvl": "i",
-      "tag": "Germany · Fixed Income",
-      "q": "How did Eurozone bond yields respond alongside equity market gains?",
+      "tag": "United Kingdom · Equities",
+      "q": "What factor challenged the FTSE 100 index after it crossed eleven thousand points?",
       "o": [
-        "They increased as market pricing recalibrated toward potential interest rate hikes.",
-        "They plummeted because investors fled sovereign debt for risk-free cash.",
-        "They remained completely unchanged due to central bank intervention caps.",
-        "They dropped sharply following unexpectedly soft regional employment metrics."
+        "External technology sector headwinds, notably a deepening Nvidia share sell-off.",
+        "An emergency tokenisation roadmap introduced by banking regulators.",
+        "A surprise interest rate cut that reduced commercial banking margins.",
+        "A massive contraction in domestic currency circulation."
       ],
       "a": 0,
-      "e": "Eurozone sovereign yields tracked equity gains higher as pricing recalibrated toward potential interest-rate hikes and borrowing costs climbed. The incorrect options describe opposite market behaviors not supported by the text."
+      "e": "While artificial intelligence shares drove the FTSE 100 to record levels, external tech sector headwinds and the Nvidia sell-off threatened those high valuations. Regulatory frameworks or domestic currency shifts were separate developments."
     },
     {
       "lvl": "i",
-      "tag": "Japan · Foreign Exchange",
-      "q": "Despite previous interest rate increases, why did the Japanese yen trade in a volatile band around 160 to 161 per dollar?",
+      "tag": "United Kingdom · Regulation",
+      "q": "What was the purpose of the eighteen-point tokenisation roadmap released by the FCA and Bank of England?",
       "o": [
-        "Ongoing carry trade unwinding pressures and weak sentiment continued to affect the currency.",
-        "The central bank officially abandoned its currency peg to stimulate domestic export growth.",
-        "Commercial banks flooded the market with foreign currency to drive down import costs.",
-        "Retail investors completely liquidated their cross-border positions to buy domestic equities."
+        "To integrate digital ledger technology into traditional financial markets and modernize market infrastructure.",
+        "To lower commercial borrowing costs for real estate developers during economic downturns.",
+        "To restrict the circulation of physical currency and replace it entirely with central bank reserves.",
+        "To subsidize technology equities facing steep international sell-offs."
       ],
       "a": 0,
-      "e": "Market participants cited ongoing carry trade unwinding pressures alongside persistent weak sentiment keeping the yen weak despite prior rate increases. The other options describe actions or structural shifts not found in the sources."
+      "e": "The regulatory roadmap was designed to structure blockchain-based asset representation and modernize market infrastructure, rather than manage interest rates or subsidize equities."
     },
     {
       "lvl": "i",
-      "tag": "South Korea · Foreign Exchange",
-      "q": "What cross-border consequence emerged from the won-yen exchange rate reaching a 19-year low?",
+      "tag": "Germany · Central Banking",
+      "q": "How did European markets react to Eurozone price pressures and central bank signals?",
       "o": [
-        "It drove a surge of retail tourism inflows from South Korea into Japan.",
-        "It forced South Korean manufacturers to halt all inbound shipments from Japanese suppliers.",
-        "It eliminated all currency risk for cross-border retail investors holding unhedged positions.",
-        "It prompted the central bank to intervene directly to strengthen the won."
+        "DAX and Euro Stoxx futures slipped as inflation printed at 3.7% and an ECB official telegraphed a December rate hike.",
+        "European indices surged because investors priced in an emergency liquidity injection.",
+        "Bond yields collapsed to zero following unexpected confirmation of deflationary trends.",
+        "Banking shares rallied strongly to offset losses in export-heavy manufacturing firms."
       ],
       "a": 0,
-      "e": "The won-yen cross rate touching a 19-year low directly incentivised significant retail tourism inflows from South Korea into Japan. The wrong choices attribute different, unmentioned consequences to this valuation mismatch."
+      "e": "With inflation holding steady at 3.7% and an ECB official signaling a rate hike, futures for the DAX and Euro Stoxx 50 retreated in anticipation of a soft open. Markets did not rally on this hawkish policy tightening."
     },
     {
       "lvl": "i",
-      "tag": "China · Derivatives",
-      "q": "Why did offshore yuan participants aggressively increase their hedging ratios?",
+      "tag": "Japan · Monetary Policy",
+      "q": "Why is the Bank of Japan preparing to lift its policy rate to 1.5% in December?",
       "o": [
-        "Spot appreciation carried reversal risks against persistent structural pressures and yield differential compression.",
-        "New financial regulations mandated that all import hedges be denominated in domestic currency.",
-        "The central bank removed all capital controls, eliminating currency volatility entirely.",
-        "A sudden spike in box office receipts forced traders to rebalance their foreign exchange portfolios."
+        "To achieve sustainable price stability with executive branch concurrence.",
+        "To counteract a massive surge in external export demand.",
+        "To defend the exchange rate against capital outflows caused by falling oil prices.",
+        "To offset a sharp contraction in corporate stock buybacks."
       ],
       "a": 0,
-      "e": "Offshore yuan traders increased protection and hedging because spot appreciation faced reversal risk amid yield differential compression and spot volatility. The alternative options invent regulatory or commercial drivers not present in the text."
+      "e": "The Bank of Japan aims to lift rates to 1.5% to target sustainable price stability under appropriate monetary settings. It is not an emergency defense against falling oil prices or export surges."
     },
     {
       "lvl": "i",
-      "tag": "China · Media",
-      "q": "What did exhibition data indicate regarding the release of Avengers: Doomsday in China?",
+      "tag": "Japan · Equities",
+      "q": "Why did Kioxia shares outperform the broader Japanese market by rising over 4%?",
       "o": [
-        "Robust consumer demand and front-loaded ticket acquisition pushed advance sales past 100 million yuan.",
-        "Disappointing pre-release figures forced distributors to cancel several theatrical screenings.",
-        "Consumer interest lagged significantly behind comparable Hollywood franchise rollouts.",
-        "Ticket sales stagnated due to tightening regulatory rules on foreign entertainment imports."
+        "The company announced a corporate share buyback.",
+        "Regional sentiment rebounded sharply following a surprise trade surplus.",
+        "The central bank lowered borrowing costs for technology manufacturers.",
+        "Foreign investors shifted capital away from gold mining equities."
       ],
       "a": 0,
-      "e": "The film surpassed 100 million yuan in advance ticket sales, with exhibition data showing robust consumer demand and front-loaded ticket acquisition. The wrong choices contradict the positive pre-sales figures provided in the sources."
+      "e": "Kioxia bucked the wider downward trend of the Nikkei 225 specifically due to corporate buyback news. Broader regional sentiment remained subdued and indices closed lower."
     },
     {
       "lvl": "i",
-      "tag": "India · Equities",
-      "q": "What primary factors drove the Sensex down by 852 points over two consecutive sessions?",
+      "tag": "China · Currency",
+      "q": "What effect did the People's Bank of China's stronger-than-expected yuan midpoint have on the market?",
       "o": [
-        "Escalating crude oil prices and tightening expectations following central bank rate hike fears.",
-        "A sudden reduction in foreign exchange reserve requirements for corporate import hedges.",
-        "Massive profit-taking by retail investors following record-breaking box office figures.",
-        "An unexpected appreciation of the domestic currency against the US dollar."
+        "It generated divergent signals for USD/CNY upside and corporate hedging demand.",
+        "It completely eliminated currency volatility in derivative markets.",
+        "It forced commercial banks to lower their benchmark lending rates immediately.",
+        "It triggered an immediate outflow of all foreign exchange reserves."
       ],
       "a": 0,
-      "e": "Equities declined as the Sensex lost 852 points driven by escalating crude oil prices and tightening expectations following central bank rate hike fears. The other answers mix up unrelated economic announcements from the briefings."
+      "e": "The central bank's fixing strategy forced market participants to re-evaluate volatility assumptions, generating USD/CNY upside and hedging demand rather than removing all volatility."
     },
     {
       "lvl": "i",
-      "tag": "India · Regulation",
-      "q": "How did the central bank modify its foreign exchange reserve regulations?",
+      "tag": "China · Trade",
+      "q": "What did Reuters consensus polling indicate about China's November trade data?",
       "o": [
-        "It widened the operational scope of import hedges used by companies to manage currency risks.",
-        "It completely banned domestic corporations from holding foreign exchange reserves for trade.",
-        "It restricted access to hedging contracts exclusively to state-owned energy producers.",
-        "It lowered the reserve requirements for commercial banks operating in parallel foreign exchange markets."
+        "Export growth momentum was projected to extend, defying broader regional deceleration trends.",
+        "Manufacturing output was expected to contract severely due to declining overseas demand.",
+        "Container throughput figures would decline sharply because of domestic currency appreciation.",
+        "Customs data would confirm a complete halt in international trade activity."
       ],
       "a": 0,
-      "e": "The central bank updated forex reserve regulations governing import hedges by expanding the operational scope for these instruments to manage external vulnerabilities. The wrong options suggest restrictions or prohibitions not supported by the text."
+      "e": "Polling pointed to sustained overseas demand keeping export growth on an upward trajectory, defying regional deceleration. Contraction was not expected by analysts."
     },
     {
       "lvl": "i",
-      "tag": "Brazil · Corporate",
-      "q": "What notable financial actions did Petrobras schedule and disclose recently?",
+      "tag": "India · Monetary Policy",
+      "q": "Why did the Reserve Bank of India execute a 50 basis point hike to borrowing costs?",
       "o": [
-        "It scheduled a 15.60 billion Brazilian real payout with an ADR date of December 9, and its Chief Commercial Officer filed a Form 4 disclosure.",
-        "It cut its 122 billion dollar investment plan by half after reporting steep losses on domestic oil refining.",
-        "It cancelled its dividend distribution to fund a new deepwater monitoring contract over the Búzios Field.",
-        "It transitioned its stock listing from the BOVESPA to an overseas exchange following executive disclosures."
+        "To counter exchange rate pressures on the rupee.",
+        "To provide extra liquidity to real estate developers facing stock crashes.",
+        "To finance government capital expenditure in maritime operations.",
+        "To align domestic rates with falling oil prices in the Persian Gulf."
       ],
       "a": 0,
-      "e": "Petrobras scheduled a 15.60 billion real payout with an ADR date of December 9, and Chief Commercial Officer Angelica Garcia Cobas Laureano filed a Form 4 disclosure on November 30 while maintaining a 122 billion dollar investment plan. The other choices present fictional corporate events."
+      "e": "The central bank raised the repo rate by 50 basis points to defend the exchange rate of the rupee against downward pressure. It was a tightening measure, not a liquidity provision."
+    },
+    {
+      "lvl": "i",
+      "tag": "India · Liquidity Management",
+      "q": "What was the purpose of the Reserve Bank of India's twin variable rate repo auctions on December 7, 2026?",
+      "o": [
+        "To absorb system liquidity and manage near-term corridor rates.",
+        "To inject massive emergency capital into real estate equity funds.",
+        "To devalue the local currency and stimulate export manufacturing.",
+        "To purchase foreign crude oil reserves directly from state producers."
+      ],
+      "a": 0,
+      "e": "The RBI executed these variable rate repo auctions to absorb system liquidity and actively manage short-term corridor rates at a 6.01% cut-off. They were liquidity absorption tools, not stimulus injections."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Energy",
+      "q": "How does Petrobras plan to deploy its US$24 billion capital expenditure program?",
+      "o": [
+        "Across refining, transportation, and maritime segments to target core infrastructure development.",
+        "Into digital ledger technology and blockchain-based tokenisation infrastructure.",
+        "By purchasing international technology firms to deploy enterprise artificial intelligence.",
+        "Through variable rate repo auctions managed by central banking authorities."
+      ],
+      "a": 0,
+      "e": "Petrobras allocates its US$24 billion toward heavy physical assets including refining, transportation, and maritime operations, testing cash flow resilience against commodity fluctuations."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Technology",
+      "q": "What operational benefit does the AWS and Anthropic partnership provide to enterprise clients?",
+      "o": [
+        "Localized on-premises server deployment of Claude to mitigate data residency concerns.",
+        "Guaranteed reductions in international crude oil prices for industrial consumers.",
+        "Direct central bank foreign exchange interventions to stabilize local currency values.",
+        "Automatic inclusion in major domestic equity indices like the FTSE 100."
+      ],
+      "a": 0,
+      "e": "Provisioning Claude within on-premises enterprise architectures allows local server deployment, directly addressing data security and data residency concerns for institutional users."
     },
     {
       "lvl": "i",
       "tag": "Saudi Arabia · Commodities",
-      "q": "Why did Saudi Aramco lower its official selling prices for Asian buyers for the third consecutive month?",
+      "q": "Why did Saudi Aramco reduce its January Arab Light official selling price for Asia by $8 a barrel?",
       "o": [
-        "Softer regional demand dynamics pushed Arab Light crude to an $8 discount against regional benchmarks.",
-        "Direct security threats against domestic infrastructure forced the company to dump inventory locally.",
-        "New regional trade agreements mandated a fixed price cap on all petroleum exports to Asia.",
-        "A massive surge in domestic refining capacity left excess crude needing immediate overseas disposal."
+        "To contest Russian market share and counter rival crude supplies to India.",
+        "To comply with an emergency mandate issued by international financial regulators.",
+        "To offset massive capital losses incurred by domestic technology equities.",
+        "To match the collapse of currency reserves in West African markets."
       ],
       "a": 0,
-      "e": "Saudi Aramco implemented a third consecutive monthly price reduction, contracting Arab Light to an $8 discount to reflect softer regional demand dynamics. The wrong choices incorrectly attribute the price cut to unrelated geopolitical or capacity factors."
+      "e": "Saudi Arabia widened its crude discounts directed at India specifically to contest Russian market share and counter rival supplies, alongside adjustments responding to Gulf inventory recoveries."
     },
     {
       "lvl": "i",
-      "tag": "Saudi Arabia · Geopolitics",
-      "q": "What security developments impacted risk premiums across domestic industrial installations in Saudi Arabia?",
+      "tag": "Nigeria · Currency",
+      "q": "Why did central bank forex sales of $4.79bn fail to lift the Nigerian naira?",
       "o": [
-        "Houthi actors directed escalating rhetoric toward Riyadh infrastructure and singled out the state oil producer's headquarters following the Faisaliah Tower strike.",
-        "An unexpected labor strike halted all crude oil extraction operations across eastern production fields.",
-        "Foreign exchange market volatility disrupted the trade financing of key petroleum shipments.",
-        "Severe weather damage to regional refineries forced an emergency suspension of export terminals."
+        "Heavy year-end and electoral demand created structural pressure that outweighed the interventions.",
+        "Commercial banks locked up all available liquidity in variable rate repo auctions.",
+        "A sudden surge in foreign exchange reserves caused unexpected currency deflation.",
+        "The finance ministry mandated a fixed exchange rate pegged to gold equities."
       ],
       "a": 0,
-      "e": "Houthi actors directed escalating rhetoric toward Riyadh infrastructure following the Faisaliah Tower strike, specifically singling out the state oil producer's primary corporate headquarters and elevating risk premiums. The alternative options describe domestic operational disruptions not mentioned in the text."
+      "e": "Despite central bank forex sales, official and parallel exchange rates deteriorated further because seasonal liquidity and electoral positioning generated intense structural pressure."
     },
     {
       "lvl": "i",
-      "tag": "Nigeria · Fixed Income",
-      "q": "What caused benchmark yields on Nigerian bonds to climb across the curve?",
+      "tag": "Nigeria · Economy",
+      "q": "What positive macroeconomic indicator was reported alongside the expansion of currency in circulation in Nigeria?",
       "o": [
-        "Heavy liquidation of local debt instruments by investors dumping naira assets compressed valuations.",
-        "The central bank lowered benchmark interest rates to stimulate borrowing in the official window.",
-        "The debt office cancelled all domestic debt issuances for the remainder of the fiscal year.",
-        "A sudden tightening of the parallel market exchange rate eliminated demand for hard currency."
+        "Price growth receded to a six-year low while economic growth hit 5%.",
+        "External reserves expanded to record highs exceeding fifty billion dollars.",
+        "The official exchange rate surpassed the parallel black market valuation.",
+        "Commercial lending rates dropped to zero following aggressive monetary easing."
       ],
       "a": 0,
-      "e": "Heavy liquidation of local debt instruments as investors dumped naira assets compressed valuations and drove yields upward. The wrong options describe monetary easing or supply contractions that would typically lower yields rather than raise them."
+      "e": "Monetary aggregates widened as currency in circulation reached N5.65tn, while real output grew at 5% and inflation dropped to a six-year low according to finance ministry figures."
     },
     {
       "lvl": "i",
-      "tag": "Nigeria · Foreign Exchange",
-      "q": "What does the widening spread between the official central bank rate and the parallel market rate indicate?",
+      "tag": "Australia · Equities",
+      "q": "What caused the Australian share market's seven-day winning streak to snap?",
       "o": [
-        "Persistent FX rationing in the official window and elevated commercial demand for hard currency driving parallel venue activity.",
-        "An official devaluation of the currency designed to eliminate all unofficial trading channels.",
-        "A sudden surplus of hard currency reserves held by commercial banks in the official market.",
-        "Complete parity in purchasing power between domestic and foreign commercial participants."
+        "Intense selling pressure in consumer discretionary and retail equities ahead of an RBA decision.",
+        "A massive coordinated sell-off across safe-haven gold mining corporations.",
+        "An unexpected interest rate cut that crippled commercial banking profit margins.",
+        "Severe supply disruptions in the energy sector halting Santos's share price gains."
       ],
       "a": 0,
-      "e": "The widening spread toward a ₦100 differential underscores persistent FX rationing in the official window and elevated commercial demand driving activity in parallel venues. The alternative options contradict the existence of segmentation and currency rationing described in the sources."
+      "e": "Persistent cost-of-living constraints compressed retail multiples and dragged down consumer equities as market participants squared positions ahead of the Reserve Bank of Australia meeting, ending the win streak."
     },
     {
       "lvl": "i",
-      "tag": "Australia · Retail",
-      "q": "How did Metcash perform regarding revenue and underlying earnings in its half-year report?",
+      "tag": "Australia · Sectors",
+      "q": "How did sector performance diverge during the Australian trading session despite the net contraction of the ASX 200?",
       "o": [
-        "It posted a 4.5% expansion in revenue to $10bn alongside a contraction in underlying earnings.",
-        "It recorded a sharp drop in top-line revenue while underlying earnings surged to record highs.",
-        "It reported flat revenue growth accompanied by a proportional expansion in operating margins.",
-        "It achieved double-digit growth in both revenue and operating profitability across all distribution networks."
+        "Safe-haven gold equities and energy producer Santos experienced strong idiosyncratic rallies.",
+        "Retail heavyweights surged by thirty percent while technology stocks plummeted.",
+        "Banking shares absorbed all central bank liquidity through variable rate repos.",
+        "Export volumes doubled to defy broader regional deceleration trends."
       ],
       "a": 0,
-      "e": "Metcash posted a 4.5% expansion in half-year revenue to $10bn alongside a contraction in underlying earnings, illustrating that top-line growth failed to protect operating margins. The other choices present combinations of financial metrics that reverse the reported data."
-    },
-    {
-      "lvl": "i",
-      "tag": "Australia · Energy",
-      "q": "Despite broader index softening, how did energy and gold explorers on the ASX behave operationally?",
-      "o": [
-        "They sustained operational development on individual tenements while small-cap equities drifted lower in aggregate.",
-        "They suspended all capital expenditure programs until macroeconomic sentiment improved significantly.",
-        "They merged their corporate entities to offset rising borrowing costs across the commercial sector.",
-        "They completely liquidated their project pipelines to return cash to equity holders."
-      ],
-      "a": 0,
-      "e": "While small-cap equities on the ASX drifted lower in aggregate, energy and gold exploration constituents sustained operational development on individual tenements. The wrong options suggest operational halts or corporate restructuring not supported by the text."
-    },
-    {
-      "lvl": "i",
-      "tag": "United States of America · Infrastructure",
-      "q": "What new structural feature was introduced to US stock markets?",
-      "o": [
-        "Overnight trading sessions launched late Sunday, featuring stock futures with Nvidia in focus.",
-        "Mandatory circuit breakers that halt all equity trading whenever employment data misses consensus expectations.",
-        "A decentralized exchange platform operating exclusively outside traditional Wall Street regulatory frameworks.",
-        "Automated sector rotation protocols triggered automatically by central bank rate announcements."
-      ],
-      "a": 0,
-      "e": "US stock markets launched overnight trading late Sunday, with stock futures opening with Nvidia in focus. The other options describe regulatory mechanisms or trading rules not found in the source text."
-    },
-    {
-      "lvl": "i",
-      "tag": "Nigeria · Debt Management",
-      "q": "How did the debt office alter Nigeria's federal domestic debt position?",
-      "o": [
-        "It raised June federal domestic debt by ₦168.65 billion through domestic issuance, expanding the local liability stack.",
-        "It repurchased all outstanding sovereign bonds to lower domestic debt servicing obligations.",
-        "It converted all domestic local currency debt into foreign-denominated obligations.",
-        "It transferred the administration of all sovereign liabilities to the central bank's foreign exchange window."
-      ],
-      "a": 0,
-      "e": "The debt office raised Nigeria's June federal domestic debt by ₦168.65 billion through domestic issuance, expanding the sovereign's local liability stack and increasing debt servicing obligations. The wrong choices describe debt reduction or restructuring actions not mentioned in the sources."
+      "e": "While consumer weakness dragged down the broader index, gold equities received a coordinated bid and Santos outperformed, showing sector dispersion where commodity-linked issues decoupled from domestic consumer declines."
     },
     {
       "lvl": "a",
       "tag": "United States of America · Equities",
-      "q": "How does the pricing behavior of the S&P 500 and Nasdaq reflect current employment conditions and artificial intelligence sentiment?",
+      "q": "How did the Nasdaq's movement impact broader market sentiment indicators?",
       "o": [
-        "Equities are repricing risk downward as employment metrics soften and sector rotation accelerates alongside AI jitters ahead of a central bank rate decision.",
-        "Valuations are expanding aggressively due to surging labor productivity offsetting artificial intelligence capital expenditure concerns.",
-        "Tech indexes are rallying as strong jobs data forces the central bank to ease monetary policy sooner than expected.",
-        "Market participants are ignoring employment data entirely to focus on overnight trading session liquidity in Nvidia shares."
+        "The Fear & Greed Index entered the Fear territory following a contraction of over 2% driven by Nvidia shares.",
+        "The Fear & Greed Index rose into greed due to aggressive technology sector outperformance.",
+        "Sentiment indicators remained neutral because institutional investors absorbed tech liquidations.",
+        "The index contraction forced the Federal Reserve to pause its scheduled policy decision."
       ],
       "a": 0,
-      "e": "The sources state that the S&P 500 and Nasdaq fall as equities reprice risk while employment metrics soften prior to the Federal Reserve rate decision, accompanied by sector rotation driven by artificial intelligence jitters. Option A captures this exact mechanism of risk repricing and sector rotation. The other options contradict the stated facts regarding weak jobs data and falling index valuations."
+      "e": "The sources explicitly link a Nasdaq drop of more than 2% due to a steep Nvidia sell-off with sentiment indicators deteriorating enough to push the Fear & Greed Index into the Fear zone. Plausible wrong answers test whether investors absorbed the shock or if the Fed altered policy in response."
     },
     {
       "lvl": "a",
-      "tag": "United Kingdom · Currencies",
-      "q": "What does the StoneX data regarding sterling imply for the currency's valuation against the US dollar?",
+      "tag": "United States of America · Commodities",
+      "q": "What primary factors catalyzed the $1 per barrel advance in crude oil prices?",
       "o": [
-        "Sterling retreats to yearly lows against the dollar, printing yearly lows in the GBP/USD pair.",
-        "Sterling strengthens past historical resistance levels due to surging gilt yields outpacing US treasuries.",
-        "The British currency trades flat in a tight range as brokers forecast the FTSE 100 to outperform the FTSE 250.",
-        "Sterling surges to multi-year highs as UK equities decouple from global artificial intelligence jitters."
+        "Mounting supply concerns and reported tanker attacks drove the oil price higher.",
+        "Surging Chinese export demand depleted global inventories past historical thresholds.",
+        "OPEC+ emergency production cuts tightened the physical market unexpectedly.",
+        "Refining capacity bottlenecks in the United States restricted finished product delivery."
       ],
       "a": 0,
-      "e": "StoneX data indicates that sterling retreats to yearly lows against the dollar, printing yearly lows in the GBP/USD pair. Option A accurately reflects this currency movement. The remaining options describe market conditions not supported by the briefing texts."
+      "e": "Crude oil advanced by more than $1 per barrel specifically amid mounting supply concerns and reported tanker attacks. Wrong options introduce alternative commodity shocks like OPEC cuts or US bottlenecks that do not appear in the text."
     },
     {
       "lvl": "a",
-      "tag": "Germany · Fixed Income",
-      "q": "What transmission mechanism links Eurozone sovereign bond yields to equity market performance in the provided briefing?",
+      "tag": "United Kingdom · Equities",
+      "q": "What dynamic currently threatens the FTSE 100 index after it crossed eleven thousand points?",
       "o": [
-        "Pricing recalibrates toward potential interest-rate hikes as surging risk appetite tracks equity gains higher, resulting in tighter fixed-income valuations.",
-        "Central banks aggressively cut official rates to rescue falling stock markets, causing bond yields to plunge across the bloc.",
-        "Equities crash because rising sovereign yields drain all liquidity from the corporate sector.",
-        "Sovereign debt prices disconnect entirely from equity performance due to regulatory caps on borrowing costs."
+        "External technology sector headwinds, specifically a deepening Nvidia sell-off, challenge the sustainability of record valuations.",
+        "Regulatory intervention by the Financial Conduct Authority forces institutional liquidations across core index heavyweights.",
+        "Aggressive monetary tightening by the Bank of England compresses equity valuations below historical means.",
+        "A sudden collapse in domestic retail spending erodes artificial intelligence equity multiples."
       ],
       "a": 0,
-      "e": "The text states that Eurozone sovereign yields tracked equity gains higher as pricing recalibrated toward potential interest-rate hikes, linking surging risk appetite directly to tighter fixed-income valuations. Option A correctly identifies this transmission channel. The alternatives misstate the direction of the yield movement or the relationship between the asset classes."
+      "e": "The briefing notes that external tech sector headwinds, notably a deepening Nvidia sell-off, challenge the sustainability of record valuations following artificial intelligence-driven gains. Wrong answers incorrectly attribute the threat to domestic monetary policy or FCA rules."
     },
     {
       "lvl": "a",
-      "tag": "Japan · Currencies",
-      "q": "Why does spot dollar-yen trading remain volatile in the upper 159 to 161 range despite prior interest rate increases?",
+      "tag": "United Kingdom · Regulation",
+      "q": "What is the primary objective of the eighteen-point tokenisation roadmap released by UK regulators?",
       "o": [
-        "Official verbal pressure and coordinated intervention jitters cap upside momentum, while carry trade unwinding pressures and weak sentiment persist.",
-        "The central bank continues to aggressively lower borrowing costs, which completely offsets the earlier rate hikes.",
-        "Retail tourism inflows from South Korea have artificially depressed the spot exchange rate below fundamental levels.",
-        "Foreign exchange markets have eliminated all implied volatility because official intervention is fully transparent."
+        "To structure market infrastructure modernisation by delineating regulatory perimeters for blockchain-based asset representation.",
+        "To ban decentralized finance protocols and enforce strict capital controls on institutional investors.",
+        "To replace traditional central bank reserves with a fully digital retail currency.",
+        "To mandate automated smart contracts for all FTSE 100 equity settlements."
       ],
       "a": 0,
-      "e": "The briefings note that spot dollar-yen trades in a volatile band around 160 to 161 as authorities maintain verbal pressure against excessive moves, limiting upside momentum while carry trade unwinding and weak sentiment persist despite prior rate increases. Option A captures these precise dynamics. The other choices invent economic drivers absent from the source text."
+      "e": "The Financial Conduct Authority and Bank of England unveiled the roadmap targeting market infrastructure modernisation and delineating regulatory perimeters for blockchain-based asset representation. Wrong answers invent prohibitions on DeFi or retail CBDCs."
     },
     {
       "lvl": "a",
-      "tag": "Japan · Retail Finance",
-      "q": "What second-order financial risk do cross-border retail participants face when engaging in retail tourism amid the won-yen exchange rate hitting a 19-year low?",
+      "tag": "Germany · Macroeconomics",
+      "q": "What policy expectations are currently priced into the Eurozone curve based on recent data?",
       "o": [
-        "Unhedged retail positions face mark-to-market losses if home currency appreciation velocity outpaces initial purchasing power gains.",
-        "Retail buyers are legally mandated to pay foreign exchange penalties directly to the central bank upon returning home.",
-        "Commercial banks automatically liquidate all foreign cash holdings once the cross rate breaches a 20-year moving average.",
-        "Retail travelers must purchase compulsory forward contracts to hedge their travel expenditures against inflation."
+        "Inflation printing at 3.7% alongside a telegraphed December rate hike from an ECB official keeps policy tightening expectations priced in.",
+        "Persistent deflationary pressures force the European Central Bank to price in aggressive emergency rate cuts.",
+        "Stable price growth prompts market participants to price in an extended period of monetary policy neutrality.",
+        "Accelerating economic contraction eliminates any probability of future ECB tightening."
       ],
       "a": 0,
-      "e": "The text highlights that cross-border retail participants face mark-to-market risks if appreciation velocity in the home currency outpaces initial gains. Option A accurately states this risk. The other options introduce regulatory or structural fictions not mentioned in the sources."
+      "e": "Eurozone inflation printed at 3.7% and an ECB official telegraphed a December rate hike, keeping policy tightening expectations priced into the curve. Wrong answers rely on deflation or rate cuts, which contradict the text."
     },
     {
       "lvl": "a",
-      "tag": "China · Derivatives",
-      "q": "How are offshore yuan market participants positioning themselves as spot appreciation risks an abrupt reversal?",
+      "tag": "Germany · Derivatives",
+      "q": "What drove the soft market open expectations for DAX and Euro Stoxx 50 futures?",
       "o": [
-        "Participants aggressively increase hedging ratios, adding carry structures and downside instruments to protect against yield differential compression and spot volatility.",
-        "Traders liquidate all derivative positions to lock in profits from the 100 million yuan advance ticket sales milestone.",
-        "Market makers remove all downside protection because short-term momentum guarantees indefinite currency appreciation.",
-        "Exhibitors convert all box office receipts directly into foreign sovereign debt to eliminate currency risk."
+        "International cues drove expectations for a soft market open, leading to a 0.2% drop in DAX futures and a 0.1% retreat in Euro Stoxx 50 futures.",
+        "Unexpected domestic flash inflation prints forced European equity derivatives lower.",
+        "European Central Bank liquidity draining operations triggered widespread margin calls.",
+        "A breakdown in trade negotiations between Eurozone member states depressed regional futures."
       ],
       "a": 0,
-      "e": "The source notes that offshore yuan participants aggressively increase hedging ratios by adding carry structures and downside instruments, reflecting heightened sensitivity to yield differential compression and spot volatility as momentum fades. Option A describes this exact positioning. The remaining choices mischaracterize the trading behavior or mix unrelated metrics."
+      "e": "DAX futures dropped 0.2% and Euro Stoxx 50 futures retreated 0.1% due to international cues driving expectations for a soft market open. The wrong options invent domestic economic surprises."
     },
     {
       "lvl": "a",
-      "tag": "China · Consumer Markets",
-      "q": "What do pre-release figures for 'Avengers: Doomsday' indicate about consumer demand within the Chinese market according to exhibition data?",
+      "tag": "Japan · Monetary Policy",
+      "q": "How are Bank of Japan officials framing the anticipated December rate hike?",
       "o": [
-        "Demand is robust with front-loaded ticket acquisition, surpassing comparable Hollywood franchise rollouts as advance sales cross 100 million yuan.",
-        "Consumer demand is softening due to macroeconomic yield differential compression affecting discretionary spending.",
-        "Ticket sales are lagging behind historical benchmarks because offshore yuan depreciation limits entertainment budgets.",
-        "Exhibition data shows stagnant pre-sales metrics despite aggressive distribution marketing across domestic platforms."
+        "They are framing the tightening around achieving the price target sustainably through appropriate monetary settings with executive branch concurrence.",
+        "They are responding to uncontrolled currency depreciation that has decimated foreign exchange reserves.",
+        "They are executing an emergency liquidity withdrawal to stabilize collapsing domestic banking equities.",
+        "They are abandoning negative interest rates permanently to punish corporate debt accumulation."
       ],
       "a": 0,
-      "e": "The briefing states that Avengers: Doomsday surpasses 100 million yuan in advance ticket sales, with exhibition data indicating robust consumer demand and front-loaded ticket acquisition that outpaces comparable Hollywood franchise rollouts. Option A reflects these exact metrics. The other options contradict the positive pre-sale performance reported."
+      "e": "The Bank of Japan signals a policy rate hike to 1.5% supported by executive branch concurrence, framing the tightening around achieving the price target sustainably through appropriate monetary settings. Wrong answers speculate on reserve destruction or emergency banking interventions."
     },
     {
       "lvl": "a",
-      "tag": "India · Equities",
-      "q": "What twin pressures drove the Sensex down by 852 points over two consecutive sessions?",
+      "tag": "Japan · Equities",
+      "q": "How did Kioxia decouple from the broader downturn in the Japanese equity market?",
       "o": [
-        "Escalating crude oil prices and tightening expectations driven by central bank interest rate hike fears.",
-        "Sudden regulatory restrictions on foreign exchange import hedges and falling domestic debt issuance.",
-        "A sharp contraction in retail tourism inflows and lower official selling prices for crude oil.",
-        "Mass liquidation of corporate bonds following Petrobras ADR distribution announcements."
+        "Kioxia surged over 4% on corporate buyback news while the Nikkei 225 contracted 0.60%.",
+        "Kioxia announced a major artificial intelligence partnership that triggered aggressive foreign capital inflows.",
+        "Government intervention in the memory chip sector insulated Kioxia from regional selling pressure.",
+        "A massive short squeeze forced institutional bears to cover positions in Kioxia shares."
       ],
       "a": 0,
-      "e": "The source explicitly states that the Sensex lost 852 points driven by escalating crude oil prices and tightening expectations following central bank rate hike fears. Option A correctly identifies these drivers. The other options mix variables from different regions or unrelated briefings."
+      "e": "Kioxia bucked the trend by surging over 4% on corporate buyback news while Japanese equities finished lower with the Nikkei 225 contracting 0.60%. Wrong answers invent AI partnerships or short squeezes."
     },
     {
       "lvl": "a",
-      "tag": "India · Central Banking",
-      "q": "Why did India's central bank update its foreign exchange reserve regulations governing import hedges?",
+      "tag": "China · Foreign Exchange",
+      "q": "What market effect was generated by the People's Bank of China setting a stronger-than-expected yuan midpoint?",
       "o": [
-        "Officials expanded the operational scope for these hedging instruments to manage external vulnerabilities.",
-        "Regulators wanted to restrict companies from managing currency risks during periods of falling equity markets.",
-        "The central bank needed to lower benchmark yields across the sovereign debt curve to support small-cap stocks.",
-        "Rising crude oil prices forced the monetary authority to ban all corporate foreign exchange transactions."
+        "It generated divergent signals for USD/CNY upside and corporate hedging demand ahead of the Federal Reserve rate decision.",
+        "It forced immediate capital flight out of domestic mainland equities into safe-haven offshore assets.",
+        "It completely eliminated currency derivative volatility by locking the exchange rate within a narrow band.",
+        "It triggered aggressive short-selling of the yuan by international macro hedge funds."
       ],
       "a": 0,
-      "e": "The briefings state that the central bank updated forex reserve regulations governing import hedges by expanding the operational scope for these hedging instruments to manage external vulnerabilities. Option A captures this regulatory purpose. The alternative choices invent policy motives not present in the text."
+      "e": "The PBOC set a stronger-than-expected yuan midpoint, generating divergent signals for USD/CNY upside and corporate hedging demand while participants positioned cautiously ahead of the Fed rate decision. Wrong answers incorrectly state that volatility was eliminated or that capital flight occurred."
     },
     {
       "lvl": "a",
-      "tag": "Brazil · Corporate Actions",
-      "q": "What structural capital allocation details were disclosed regarding Petrobras operations and executive filings?",
+      "tag": "China · Trade",
+      "q": "What do Reuters consensus poll metrics indicate regarding China's November trade data?",
       "o": [
-        "Petrobras maintains a $122bn capital expenditure plan, scheduled a 15.60 billion Brazilian real distribution with a December 9 ADR date, and Chief Commercial Officer Angelica Garcia Cobas Laureano filed a Form 4 disclosure.",
-        "Petrobras cancelled its $122bn investment plan to fund the Búzios Field 4D OBN monitoring contract secured by TGS.",
-        "The firm reduced its domestic liabilities by issuing local bonds through the BOVESPA prior to the Angelica Garcia Cobas Laureano Form 4 filing.",
-        "Petrobras shifted its primary corporate headquarters to Riyadh following regional security threats."
+        "November export data will likely prolong existing growth momentum, defying broader regional deceleration trends.",
+        "Manufacturing output is collapsing due to declining container throughput and weaker customs figures.",
+        "External demand metrics show severe vulnerability to international tariff escalations.",
+        "Supply chain disruptions have completely stagnated outbound container shipments."
       ],
       "a": 0,
-      "e": "The sources state that Petrobras maintains a $122 billion capital expenditure plan, scheduled a 15.60 billion Brazilian real distribution with an ADR date of December 9, trades its PETR4 shares on the BOVESPA, and had Chief Commercial Officer Angelica Garcia Cobas Laureano file a Form 4 disclosure on November 30. Option A accurately aggregates these specific corporate disclosures. The other options combine incorrect figures or actions."
+      "e": "Consensus polling from Reuters indicated that November export data will likely prolong existing growth momentum, with external demand metrics defying broader regional deceleration trends. Wrong options wrongly suggest manufacturing collapse or supply chain stagnation."
     },
     {
       "lvl": "a",
-      "tag": "Saudi Arabia · Energy Pricing",
-      "q": "How does Saudi Aramco's recent pricing adjustment for Arab Light crude impact January deliveries to Asian refiners?",
+      "tag": "India · Monetary Policy",
+      "q": "What transmission mechanism triggered the immediate re-pricing in domestic Indian equities following the central bank rate decision?",
       "o": [
-        "It implements a third consecutive monthly price reduction, contracting Arab Light to an $8 discount that reflects softer regional demand dynamics and pushes costs to multi-decade lows.",
-        "It raises official selling prices to offset escalating security risks and infrastructure threats near Riyadh.",
-        "It establishes a parity benchmark with Brent crude futures to stabilize revenues amid declining downstream demand.",
-        "It halts all Asian export deliveries in response to Houthi actors targeting corporate headquarters."
+        "A 50 basis point hike to counter exchange rate pressures on the rupee established a higher repo rate floor of 6.01%, impacting corporate borrowing margins.",
+        "An aggressive expansion of money supply forced commercial banks to hike lending rates, crushing real estate valuations.",
+        "Direct central bank equity sales drained systemic liquidity, causing the Nifty Realty index to crash.",
+        "Foreign institutional investors dumped Indian assets following an unexpected cut to reserve requirement ratios."
       ],
       "a": 0,
-      "e": "The text explains that Saudi Aramco implements a third consecutive monthly price reduction for Asian clients, contracting Arab Light to an $8 discount reflecting softer regional demand dynamics, pricing January deliveries at multi-decade lows not seen in over 20 years. Option A covers these exact details. The other answers contradict the stated price reductions."
+      "e": "The Reserve Bank of India delivered a 50 basis point hike to counter rupee pressures, establishing a higher repo rate floor of 6.01% that triggered an immediate re-pricing in equities like the Nifty Realty index. Wrong answers misidentify the policy tool as money supply expansion or reserve requirement cuts."
     },
     {
       "lvl": "a",
-      "tag": "Saudi Arabia · Geopolitics",
-      "q": "What effect do escalating Houthi threats targeting Riyadh infrastructure have on domestic industrial assets?",
+      "tag": "India · Liquidity",
+      "q": "How did the Reserve Bank of India absorb system liquidity through its variable rate repo auctions on December 7, 2026?",
       "o": [
-        "They elevate risk premiums across domestic industrial installations following warnings explicitly singling out the state oil producer's primary corporate headquarters.",
-        "They force the central bank to immediately widen the spread between official and parallel currency exchange rates.",
-        "They cause sovereign bond yields to compress as foreign investors aggressively reallocate capital into local energy assets.",
-        "They prompt an immediate upward revision of official selling prices for crude oil exported to Asian buyers."
+        "It cleared 65,169 crore rupees in a primary auction and a fully allotted 5,000 crore rupees in an afternoon auction, both at a 6.01% rate.",
+        "It injected emergency funds into commercial banks to prevent a systemic gridlock in short-term corridor rates.",
+        "It purchased government securities from primary dealers to lower benchmark borrowing costs.",
+        "It auctioned foreign exchange reserves directly to commercial banks to stabilize the exchange rate."
       ],
       "a": 0,
-      "e": "The source notes that Houthi actors direct escalating rhetoric toward Riyadh infrastructure following the Faisaliah Tower strike, explicitly singling out the state oil producer's primary corporate headquarters and elevating risk premiums across domestic industrial installations. Option A correctly traces this security transmission. The remaining options incorrectly link geopolitical threats to unrelated macroeconomic indicators."
+      "e": "The RBI absorbed system liquidity via twin variable rate repo auctions, clearing 65,169 crore rupees in the primary auction and 5,000 crore rupees in the afternoon auction at a 6.01% cut-off rate. Wrong answers claim the operations were liquidity injections or foreign exchange interventions."
     },
     {
       "lvl": "a",
-      "tag": "Nigeria · Fixed Income",
-      "q": "What market mechanics explain the rising benchmark yields on Nigerian sovereign bonds?",
+      "tag": "Brazil · Capital Allocation",
+      "q": "What risk does Petrobras's US$24 billion capital expenditure profile introduce to the firm?",
       "o": [
-        "Heavy liquidation of local debt instruments compresses valuations and drives yields upward as sellers reallocate capital, expanding the duration risk premium.",
-        "The debt office reduces federal domestic debt issuance, forcing investors to bid up existing bond prices.",
-        "Surging hard currency liquidity in the parallel market drives massive institutional buying of naira-denominated assets.",
-        "The central bank lowers its official lending rate, causing a sharp contraction in secondary market yields."
+        "Strategic outlays at this magnitude test cash flow resilience against commodity price fluctuations due to heavy physical asset allocation.",
+        "Deploying funds across industrial footprints forces the company to dilute equity holders via secondary share offerings.",
+        "Heavy investment in maritime operations guarantees an immediate write-down of legacy refining infrastructure.",
+        "Capital deployment into non-core technology assets distracts management from core energy extraction."
       ],
       "a": 0,
-      "e": "The briefings state that heavy liquidation of local debt instruments compresses valuations and drives yields upward as investors dump naira assets, expanding the duration risk premium amid broader liquidity adjustments. Option A correctly identifies these fixed-income mechanics. The other choices contradict the direction of yield and price movements."
+      "e": "Petrobras earmarks US$24 billion for capital deployment across heavy physical assets, testing cash flow resilience against commodity price fluctuations. Wrong answers focus on equity dilution or non-core tech distractions not found in the text."
     },
     {
       "lvl": "a",
-      "tag": "Nigeria · Foreign Exchange",
-      "q": "What structural condition is highlighted by the widening spread between Nigeria's official central bank exchange rate and the parallel market rate?",
+      "tag": "Brazil · Enterprise Technology",
+      "q": "What specific infrastructure challenge do institutional users solve by deploying Anthropic's Claude via AWS on-premises?",
       "o": [
-        "Persistent FX rationing in the official window drives commercial demand for hard currency into parallel venues, creating a widening differential toward a ₦100 spread.",
-        "The debt office's decision to expand federal domestic debt by ₦168.65 billion has successfully unified the foreign exchange market.",
-        "A surge in sovereign bond yields has eliminated all demand for unofficial dollar trading channels.",
-        "Commercial banks are actively closing parallel market desks due to falling demand for hard currency."
+        "Localized server deployment mitigates data residency concerns for institutional users within secure cloud environments.",
+        "It completely eliminates the recurring cloud computing costs associated with third-party application hosting.",
+        "It bypasses strict domestic cybersecurity regulations by utilizing offshore server architectures.",
+        "It allows enterprises to train proprietary foundational models without utilizing hardware accelerators."
       ],
       "a": 0,
-      "e": "The sources indicate that the widening spread toward a ₦100 differential underscores persistent FX rationing in the official window, with elevated commercial demand driving activity in parallel venues. Option A accurately identifies this structural dynamic. The alternative options make unsupported claims about debt issuance or market unification."
+      "e": "AWS and Anthropic provision Claude within on-premises enterprise data architectures, where localized server deployment mitigates data residency concerns for institutional users. Wrong options invent cost elimination or regulatory circumvention."
     },
     {
       "lvl": "a",
-      "tag": "Australia · Retail and Earnings",
-      "q": "What underlying operational dynamic is revealed by Metcash reporting a 4.5% revenue increase alongside a contraction in underlying earnings?",
+      "tag": "Saudi Arabia · Commodities",
+      "q": "What broader market context accompanied Saudi Aramco's decision to slash its January official selling price for Asia by $8 a barrel?",
       "o": [
-        "Volume or pricing traction drove top-line expansion to $10bn, but cost pressures within the distribution network failed to protect operating margins.",
-        "Operating profitability surged past revenue growth due to falling crude oil prices and lower domestic borrowing costs.",
-        "The company reduced its capital expenditure program, causing top-line revenue to contract while earnings expanded.",
-        "Inflation-adjusted revenue fell because small-cap ASX equities drifted lower in aggregate."
+        "Falling Persian Gulf inventories and regional security disruptions involving Yemen strikes coincided with the downward pricing adjustment.",
+        "A complete collapse in global demand forced state producers to dump excess crude into floating storage vessels.",
+        "Unprecedented production surges from non-OPEC shale basins saturated Asian markets beyond capacity.",
+        " International regulatory caps on crude pricing compelled Middle Eastern producers to lower benchmarks."
       ],
       "a": 0,
-      "e": "The text states that Metcash posted a 4.5% expansion in half-year revenue to $10bn alongside a contraction in underlying earnings, illustrating volume or pricing traction that failed to protect operating margins due to cost pressures within the distribution network. Option A captures this operational divergence. The other options misstate the relationship between revenue and earnings."
+      "e": "Aramco slashed its January OSP for Asia by $8 a barrel to levels last recorded in 2003, a move coinciding with falling Persian Gulf inventories and regional security disruptions involving Yemen strikes. Wrong options rely on global demand collapse or international price caps."
     },
     {
       "lvl": "a",
-      "tag": "Australia · Energy and Small Caps",
-      "q": "How did Amplitude Energy and broader small-cap shares on the ASX behave during the reporting period?",
+      "tag": "Saudi Arabia · Market Share",
+      "q": "Why did Saudi Arabia widen its crude discounts directed at India?",
       "o": [
-        "Amplitude Energy progressed a $190m to $210m capital expenditure program for its gas asset, while small-cap equities drifted lower in aggregate as energy and gold explorers sustained operational development on individual tenements.",
-        "Amplitude Energy suspended its gas project due to rising bond yields, causing small-cap gold explorers to rally aggressively.",
-        "Small-cap ASX shares outperformed large-cap indices as Amplitude Energy completed its corporate debt restructuring.",
-        "Amplitude Energy divested its primary gas asset while small-cap energy explorers liquidated their tenements."
+        "To contest Russian market share while Aramco reduced its January Arab Light benchmark by a margin smaller than consensus trader expectations.",
+        "To comply with mandatory export quotas established during emergency OPEC cartel meetings.",
+        "To penalize Indian refiners for processing surplus domestic shale oil inventories.",
+        "To offset a catastrophic decline in domestic refining throughput caused by infrastructure maintenance."
       ],
       "a": 0,
-      "e": "The briefing states that Amplitude Energy progressed a capital expenditure program of $190m to $210m for its gas asset while small-cap equities on the ASX drifted lower in aggregate, with energy and gold explorers sustaining operational development on individual tenements. Option A faithfully reproduces these facts. The other choices present incorrect operational outcomes."
+      "e": "Saudi Arabia widened its crude discounts directed at India to contest Russian market share, while Aramco reduced its benchmark by a margin smaller than consensus expectations amid Gulf supply recovery. Wrong answers invent cartel quotas or penalties for domestic shale."
     },
     {
       "lvl": "a",
-      "tag": "Global · Multi-Market Overview",
-      "q": "Based on the provided briefings across multiple jurisdictions, which of the following statements accurately reflects a reported regional development?",
+      "tag": "Nigeria · Macroeconomics",
+      "q": "What fundamental pressures undermined the central bank's $4.79bn forex sales in Nigeria?",
       "o": [
-        "Saudi Aramco reduced official selling prices for Asian buyers to an $8 discount for Arab Light, marking its third consecutive monthly price reduction.",
-        "The Federal Reserve slashed interest rates to zero in response to surging AI jitters and weak US jobs data.",
-        "The Reserve Bank of India lowered benchmark lending rates by 852 points as crude oil prices plummeted.",
-        "Petrobras cancelled its $122bn investment plan following executive Form 4 disclosures."
+        "Structural pressures from seasonal liquidity and electoral positioning overwhelmed interventions, alongside declining external reserves and a weaker official exchange rate.",
+        "Massive capital repatriation by foreign portfolio investors fleeing high domestic interest rates caused the currency collapse.",
+        "A complete moratorium on commercial bank lending paralyzed foreign exchange liquidity channels.",
+        "Sudden import restrictions imposed by trade partners choked off dollar inflows into the economy."
       ],
       "a": 0,
-      "e": "The sources explicitly confirm that Saudi Aramco lowers its official selling prices for Asian buyers for the third consecutive month, contracting Arab Light to an $8 discount. Option A is fully supported by the text. The other options misstate central bank actions, asset price movements, or corporate plans found in the briefings."
+      "e": "Official exchange rates depreciated and external reserves contracted to $53.31bn, while $4.79bn in central bank interventions proved insufficient to counteract structural pressures from seasonal liquidity and electoral positioning. Wrong answers introduce portfolio investor flight or import restrictions."
     },
     {
       "lvl": "a",
-      "tag": "Global · Cross-Border Markets",
-      "q": "Which cross-border currency or commodity relationship is directly supported by the regional briefing texts?",
+      "tag": "Australia · Equities",
+      "q": "What transmission dynamic compressed retail equity multiples across the broader Australian index?",
       "o": [
-        "The won-yen cross rate reached a 19-year low, incentivising retail tourism inflows into Japan and creating mark-to-market risks for unhedged retail participants.",
-        "The Nigerian naira achieved parity with the US dollar as official FX rationing completely eliminated parallel market trading channels.",
-        "The offshore yuan surged past historical resistance levels, prompting market participants to eliminate all hedging structures.",
-        "The GBP/USD pair printed yearly highs as StoneX data recorded record capital inflows into UK gilts."
+        "Persistent cost-of-living constraints directly compressed retail multiples, dragging down consumer discretionary heavyweights like Metcash and Baby Bunting as positions were squared ahead of the RBA meeting.",
+        "Aggressive quantitative tightening by the central bank drained all retail bank deposits, causing systemic insolvencies.",
+        "A coordinated short-selling campaign by international hedge funds targeted the Australian consumer discretionary sector.",
+        "New retail governance regulations imposed by the corporate watchdog restricted profit margins for major chains."
       ],
       "a": 0,
-      "e": "The text notes that the won-yen cross rate touches a 19-year low, incentivising retail tourism inflows into Japan and exposing cross-border participants to mark-to-market risks on unhedged positions. Option A accurately matches the briefing details. The remaining options directly contradict the facts provided in the respective regional reports."
+      "e": "The transmission from persistent cost-of-living constraints directly compressed retail multiples across the broader index, dragging down heavyweights like Metcash and Baby Bunting as positions were squared ahead of the RBA meeting. Wrong options attribute the decline to systemic bank insolvencies or short-selling campaigns."
     }
   ]
 }
