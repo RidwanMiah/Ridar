@@ -1,707 +1,473 @@
 {
-  "generated": "2026-12-08T07:41:01.248Z",
+  "generated": "2026-12-08T20:25:20.482Z",
   "questions": [
     {
       "lvl": "b",
-      "tag": "United States of America · Fixed income",
-      "q": "What is a United States Treasury yield?",
+      "tag": "United States of America · Equities",
+      "q": "Why did Wall Street indexes ultimately advance during the session?",
       "o": [
-        "The return an investor gets on a bond, which is like a fixed loan made to the government",
-        "The official daily exchange rate set by the central bank for currency trading",
-        "The total value of goods a country sells abroad minus what it buys",
-        "A tax placed by the government on imported goods from other nations"
+        "A late session bounce and technology share recovery offset earlier losses.",
+        "The Federal Reserve announced an immediate interest rate cut.",
+        "Mega-cap technology weightings were completely removed from benchmarks.",
+        "Algorithmic rebalancing halted all intraday trading volatility."
       ],
       "a": 0,
-      "e": "A Treasury yield represents the financial return earned by an investor on a government bond, functioning similarly to interest on a loan. The other options describe an exchange rate, a trade surplus, and a tariff respectively."
+      "e": "Wall Street indexes advanced because a late session bounce and a recovery in technology shares helped offset earlier market losses. The other options describe events that did not occur in the source text."
     },
     {
       "lvl": "b",
-      "tag": "United States of America · Equity markets",
-      "q": "What does owning shares in a company like Life Time mean?",
+      "tag": "United States of America · Equities",
+      "q": "What caused broad equities to experience severe contraction prior to the market bounce?",
       "o": [
-        "Holding small pieces of ownership in that company",
-        "Lending money directly to the government for a fixed period",
-        "Paying a tax on imported goods brought into the country",
-        "Receiving a guaranteed weekly payment from the central bank"
+        "Concentrated selling in technology equities dragged down major benchmarks.",
+        "The Federal Reserve raised interest rates unexpectedly.",
+        "Exchange-traded funds tracking the broader market were banned.",
+        "Portfolio managers liquidated all non-tech assets simultaneously."
       ],
       "a": 0,
-      "e": "Shares represent fractional units of ownership in a corporate entity. They are equity instruments, not government loans, import taxes, or central bank subsidies."
-    },
-    {
-      "lvl": "b",
-      "tag": "United Kingdom · Foreign exchange",
-      "q": "What is inflation, as referenced in central bank monitoring?",
-      "o": [
-        "The rate at which prices for goods and services rise over time",
-        "The total amount of money lent by commercial banks to corporations",
-        "The official interest rate set by a central bank to control lending",
-        "The difference between a country's total exports and total imports"
-      ],
-      "a": 0,
-      "e": "Inflation measures the general increase in prices across an economy over time. It is distinct from interest rates, borrowing volumes, and trade balances."
+      "e": "Broad equities experienced severe contraction because concentrated selling in technology equities dragged down major benchmarks. The other options are either incorrect or completely absent from the briefing."
     },
     {
       "lvl": "b",
       "tag": "United Kingdom · Equities",
-      "q": "What is a stock market index like the FTSE 100?",
+      "q": "Which sectors dragged the FTSE 100 index lower during the session?",
       "o": [
-        "A group of stocks tracked together to measure overall market performance",
-        "A contract obligating a buyer to purchase an asset on a future date",
-        "A government tax applied directly to retail sales in shops",
-        "A direct loan given by a central bank to commercial banks"
+        "Financial firms and homebuilders.",
+        "Technology and consumer discretionary companies.",
+        "State-owned banks and agricultural enterprises.",
+        "Mining and heavy industrial manufacturing firms."
       ],
       "a": 0,
-      "e": "An index aggregates a selection of individual equities to provide a benchmark for market performance. Futures contracts, sales taxes, and repo loans are entirely different financial concepts."
+      "e": "The FTSE 100 index closed lower due to underperformance and declines in financial firms and homebuilders. The other sectors were mentioned in different geographic contexts."
+    },
+    {
+      "lvl": "b",
+      "tag": "United Kingdom · Monetary Policy",
+      "q": "What change did Nomura make to its monetary policy outlook for the United Kingdom?",
+      "o": [
+        "Raised its Bank of England interest rate hike forecast to three.",
+        "Predicted an immediate emergency rate cut by the central bank.",
+        "Eliminated all expectations for future central bank tightening.",
+        "Lowered its terminal rate projection to zero percent."
+      ],
+      "a": 0,
+      "e": "Nomura updated its monetary policy outlook by raising its Bank of England interest rate hike forecast to three. The other options contradict this specific forecast revision."
     },
     {
       "lvl": "b",
       "tag": "Germany · Equities",
-      "q": "What is a futures contract in financial markets?",
+      "q": "How did the DAX index perform by the close of trade in Frankfurt?",
       "o": [
-        "A contract obligating a buyer to purchase an asset at a predetermined future date and price",
-        "A small piece of company ownership purchased on a public stock exchange",
-        "A tax imposed by the government on goods shipped across borders",
-        "A direct cash payment made by a central bank to commercial lenders"
+        "It dropped 0.18% amid weak industrial data.",
+        "It surged by 2.3% driven by manufacturing growth.",
+        "It remained completely flat with zero price movement.",
+        "It rose 0.68% following positive export figures."
       ],
       "a": 0,
-      "e": "A futures contract is an agreement to buy an asset at a set price on a specified future date. Shares represent ownership, tariffs are taxes, and repo transactions are central bank loans."
+      "e": "The DAX index dropped 0.18% by the close of trade in Frankfurt as domestic industrial output contraction weighed on sentiment. The other figures belong to different countries or metrics."
     },
     {
       "lvl": "b",
-      "tag": "Germany · Central banks",
-      "q": "What is the role of the European Central Bank?",
+      "tag": "Japan · Currencies",
+      "q": "What range did the Japanese Yen trade in against the dollar?",
       "o": [
-        "Managing the euro currency and shaping rate expectations for the currency union",
-        "Setting individual share prices for private companies in the stock market",
-        "Collecting taxes on retail sales and corporate profits for member states",
-        "Building commercial logistics firms and state-backed transport networks"
+        "The upper 160s.",
+        "The lower 130s.",
+        "Exactly 100.",
+        "Below 90."
       ],
       "a": 0,
-      "e": "The European Central Bank oversees monetary policy and the euro currency across the currency union. It does not set individual stock prices, collect general taxes, or operate commercial logistics companies."
+      "e": "The Japanese Yen trades in the upper 160s against the dollar. The other exchange rate ranges are not supported by the sources."
     },
     {
       "lvl": "b",
-      "tag": "Japan · Equities",
-      "q": "What is the Nikkei 225?",
+      "tag": "Japan · Economy",
+      "q": "What was the primary catalyst for the downward revision in Japan's revised GDP output data?",
       "o": [
-        "A major stock index representing Japanese equities",
-        "A central bank interest rate set to control domestic borrowing",
-        "A government tax placed on imported raw materials",
-        "A four-year vessel contract signed by an energy company"
+        "Weaker export volumes.",
+        "An unexpected surge in domestic retail sales.",
+        "A massive influx of foreign capital repatriation.",
+        "Higher sovereign bond yields."
       ],
       "a": 0,
-      "e": "The Nikkei 225 is a prominent stock market index tracking Japanese companies. It is not an interest rate, a tariff, or an industrial contract."
+      "e": "Weaker export volumes served as the primary catalyst for the downward adjustment in output data. The other factors were either moving in a different direction or unrelated to the export-driven revision."
     },
     {
       "lvl": "b",
-      "tag": "Japan · Foreign exchange",
-      "q": "What is the Japanese yen?",
+      "tag": "Japan · Fixed Income",
+      "q": "What happened to the anticipated capital repatriation wave in Japan?",
       "o": [
-        "The official currency of Japan",
-        "A fixed loan made to the Japanese government",
-        "A raw rock material used to manufacture steel",
-        "A large trade negotiated between institutional investors"
+        "It fizzled out following a six-week window.",
+        "It permanently replaced foreign capital outflows.",
+        "It caused Japanese bond yields to fall to zero.",
+        "It was blocked by new central bank regulations."
       ],
       "a": 0,
-      "e": "The yen is the national currency used in Japan. Bonds are government loans, iron ore is a raw material, and block deals are large share trades."
-    },
-    {
-      "lvl": "b",
-      "tag": "China · Trade",
-      "q": "What is a trade surplus?",
-      "o": [
-        "When a country sells more goods abroad than it buys",
-        "When a central bank lowers its daily exchange rate fix",
-        "When a government spends more money than it collects in taxes",
-        "When investors buy more shares than they sell during a session"
-      ],
-      "a": 0,
-      "e": "A trade surplus arises when export revenues exceed import expenditures. It is unrelated to central bank currency fixes, government fiscal deficits, or daily stock trading volume."
-    },
-    {
-      "lvl": "b",
-      "tag": "China · Central banks",
-      "q": "What is the daily fix set by the People's Bank of China?",
-      "o": [
-        "The official exchange rate set every morning by the central bank",
-        "The total amount of iron ore dropped to a late-November low",
-        "The interest rate charged on central bank repo auctions",
-        "The minimum share price required for a company to list on an index"
-      ],
-      "a": 0,
-      "e": "The daily fix is the benchmark exchange rate determined each morning by China's central bank. It does not refer to commodity prices, repo rates, or stock listing requirements."
+      "e": "The anticipated capital repatriation wave fizzled out following a six-week window, allowing capital outflows to continue. The other options describe outcomes that did not happen."
     },
     {
       "lvl": "b",
       "tag": "China · Commodities",
-      "q": "What is iron ore?",
+      "q": "How much gold did the People's Bank of China add to its official holdings?",
       "o": [
-        "A raw rock used to make steel",
-        "A government bond issued to fund infrastructure",
-        "A financial contract settling on a future date",
-        "An import tax levied on foreign technology"
+        "19.9 tonnes.",
+        "2,455 tonnes.",
+        "3.5 billion tonnes.",
+        "200 million tonnes."
       ],
       "a": 0,
-      "e": "Iron ore is a natural mineral resource mined and processed into steel. It is not a bond, a futures contract, or a tariff."
+      "e": "The People's Bank of China added 19.9 tonnes of the precious metal to official holdings, bringing the total to 2,455 tonnes. The other numbers represent total reserves or unrelated figures."
     },
     {
       "lvl": "b",
-      "tag": "India · Central banks",
-      "q": "What happens in a variable rate repo auction conducted by the Reserve Bank of India?",
+      "tag": "China · Debt Restructuring",
+      "q": "What did Kenya do with $3.5 billion in Chinese railway loans?",
       "o": [
-        "The central bank lends money to commercial banks against collateral",
-        "Foreign investors buy local stocks and corporate bonds",
-        "Exporters sell foreign currency to accumulate domestic rupees",
-        "Large institutional investors negotiate block deals in private"
+        "Switched the denomination from dollars to yuan.",
+        "Cancelled the loans entirely in exchange for highway equity.",
+        "Converted the loans into local Kenyan shillings.",
+        "Defaulted on the payments due to currency depreciation."
       ],
       "a": 0,
-      "e": "A repo auction is a mechanism where the central bank provides liquidity by lending funds to commercial banks against eligible collateral. Portfolio inflows, currency sales, and block trades are different market activities."
-    },
-    {
-      "lvl": "b",
-      "tag": "India · Foreign exchange",
-      "q": "What are portfolio inflows?",
-      "o": [
-        "When foreign investors buy local assets like stocks or bonds",
-        "When a central bank buys back government debt from commercial banks",
-        "When corporations pay taxes on their annual earnings",
-        "When the government passes a new fiscal spending budget"
-      ],
-      "a": 0,
-      "e": "Portfolio inflows represent cross-border investments into domestic financial assets such as equities and fixed income securities. They differ from central bank open market operations, corporate tax payments, and government budgets."
+      "e": "Kenya switched $3.5 billion in Chinese railway loans from dollars to yuan under a bilateral arrangement. The other options are incorrect descriptions of the debt restructuring."
     },
     {
       "lvl": "b",
       "tag": "India · Equities",
-      "q": "What is a block deal?",
+      "q": "What drove the Sensex down by 71 points?",
       "o": [
-        "A large trade negotiated directly between institutional investors",
-        "An official exchange rate set every morning by a central bank",
-        "A four-year contract signed for offshore vessel services",
-        "A tax imposed on goods imported from foreign nations"
+        "Banking sector drag.",
+        "A massive surge in Nifty options volumes.",
+        "A sharp drop in crude oil prices.",
+        "State government securities auctions."
       ],
       "a": 0,
-      "e": "A block deal involves a substantial quantity of shares traded privately between large institutional participants. It is distinct from central bank currency fixes, commercial service contracts, and import tariffs."
+      "e": "The Sensex retreated 71 points driven by banking sector drag, contrasting with outperformance in midcaps. The other events happened concurrently but did not cause the index drop."
     },
     {
       "lvl": "b",
-      "tag": "Brazil · Energy",
-      "q": "Who is Petrobras?",
+      "tag": "India · Regulation",
+      "q": "What was the purpose of the Reserve Bank of India's draft amendment directions?",
       "o": [
-        "A major Brazilian state-backed energy company",
-        "The central bank responsible for setting interest rates in Brazil",
-        "A sovereign wealth fund that invests in non-oil logistics firms",
-        "A stock market index tracking the largest companies in Brazil"
+        "Targeting interest rate disclosure transparency across regulated entities.",
+        "Banning all microfinance loans across the country.",
+        "Setting a fixed exchange rate for the rupee against the dollar.",
+        "Eliminating state government securities auctions."
       ],
       "a": 0,
-      "e": "Petrobras is an integrated energy corporation backed by the Brazilian state. It is not a central bank, a sovereign wealth fund, or a stock index."
+      "e": "The Reserve Bank of India released draft amendment directions targeting interest rate disclosure transparency across all regulated entities. The other options misrepresent the regulatory updates."
     },
     {
       "lvl": "b",
-      "tag": "Saudi Arabia · Public finance",
-      "q": "What is a sovereign wealth fund like the Public Investment Fund?",
+      "tag": "Brazil · Equities",
+      "q": "Why did the Ibovespa fall and extend its losses past 2%?",
       "o": [
-        "An investment fund owned by the government that manages state capital",
-        "A commercial bank that lends money to retail consumers and businesses",
-        "A private stock exchange where shares of oil companies are traded",
-        "A central bank tool used to set daily currency exchange rates"
+        "Fiscal doubts and domestic risk premiums expanding.",
+        "An unexpected increase in Petrobras dividend payouts.",
+        "The immediate suspension of all offshore oil production.",
+        "A sharp rise in global industrial output data."
       ],
       "a": 0,
-      "e": "A sovereign wealth fund is a state-owned investment vehicle that holds and manages public assets across various sectors. It is separate from commercial high street banks, public stock exchanges, and central bank currency management."
+      "e": "The Ibovespa compressed as domestic risk premiums expanded and fiscal credibility concerns dominated positioning. The other options are either contradictory or unrelated to fiscal policy sentiment."
     },
     {
       "lvl": "b",
-      "tag": "Nigeria · Public finance",
-      "q": "What is an appropriation bill?",
+      "tag": "Saudi Arabia · Economy",
+      "q": "Which sector drove Q3 2026 growth according to the OECD and economic reports?",
       "o": [
-        "A proposal that sets aside money for government spending",
-        "A strict deadline enforced by a central bank for remittances",
-        "A tax applied to foreign currency transactions by exporters",
-        "An official stock market index measuring regional equities"
+        "Other manufacturing.",
+        "Crude oil extraction.",
+        "Bureau de change operations.",
+        "Highway construction."
       ],
       "a": 0,
-      "e": "An appropriation bill is a legislative proposal authorizing government expenditure. Remittance deadlines, currency export taxes, and stock indices represent entirely different mechanisms."
+      "e": "Other manufacturing drove Q3 2026 growth while non-oil sectors provided resilience against oil contractions. The oil sector itself contracted during this period."
     },
     {
       "lvl": "b",
-      "tag": "Australia · Labor economics",
-      "q": "What does unemployment measure?",
+      "tag": "Nigeria · Currencies",
+      "q": "What triggered a distinct slip for the naira in the parallel market?",
       "o": [
-        "The percentage of able-bodied people looking for work who cannot find a job",
-        "The total annual revenue generated by companies listed on a stock index",
-        "The interest rate charged by a central bank on commercial loans",
-        "The amount of money raised through a primary share offering"
+        "Liquidity bottlenecks and bureau de change struggles in accessing physical dollar allocations.",
+        "The setting of a specific special dividend exchange rate by Seplat.",
+        "An official revaluation of the currency by the central bank.",
+        "A massive influx of foreign direct investment into state banks."
       ],
       "a": 0,
-      "e": "Unemployment tracks the proportion of the active labor force that is jobless and seeking employment. It does not measure corporate revenues, central bank lending rates, or capital raised in share offerings."
+      "e": "The naira slipped in the parallel market because bureau de change operators faced continued friction and liquidity bottlenecks in accessing physical dollar allocations from the central bank. The Seplat dividend rate was a corporate calculation, not a market driver."
     },
     {
-      "lvl": "i",
-      "tag": "United States of America · Fixed income",
-      "q": "Why did United States Treasury yields remain little changed ahead of the Federal Open Market Committee meeting?",
+      "lvl": "b",
+      "tag": "Australia · Equities",
+      "q": "Why did ASX Ltd shares reach a fifty-two-week high?",
       "o": [
-        "Market pricing already discounted an impending rate hike while participants scrutinized the forward rate path.",
-        "The Federal Reserve announced an unexpected emergency rate cut prior to the gathering.",
-        "Foreign central banks intervened heavily in the domestic bond market to force yields downward.",
-        "Commercial banks flooded the short-term lending facilities with excess reserves."
+        "Sector rotation favored financials over technology and consumer discretionary issues.",
+        "Iron ore spot prices surged due to new Chinese stimulus.",
+        "Empire Metals raised eight million dollars in applications.",
+        "The central bank lowered interest rates to zero."
       ],
       "a": 0,
-      "e": "Treasury yields stayed range-bound because market pricing had already accounted for the expected rate shift while investors evaluated terminal rate assumptions. The wrong options introduce external central bank intervention or emergency cuts that did not occur."
+      "e": "ASX Ltd equities touched a fifty-two-week high as sector rotation favored financials over technology and consumer discretionary issues. The other choices involve separate companies or commodities."
     },
     {
-      "lvl": "i",
-      "tag": "United Kingdom · Fixed income",
-      "q": "How did expectations regarding central bank policy affect sterling depreciation?",
+      "lvl": "b",
+      "tag": "Australia · Commodities",
+      "q": "What caused iron ore spot prices to contract during the session?",
       "o": [
-        "Participants repriced terminal rate expectations ahead of Federal Reserve and Bank of England guidance.",
-        "The Bank of England unexpectedly slashed borrowing costs to zero during the morning session.",
-        "Foreign exchange traders abandoned all currency positions in response to falling retail sales.",
-        "Commercial lenders raised mortgage rates, forcing the central bank to sell foreign reserves."
+        "Expectations for Chinese fiscal stimulus evaporated alongside ongoing supply pressure.",
+        "A sudden surge in domestic demand from ASX financial firms.",
+        "The successful completion of Empire Metals' capital raise.",
+        "New regulations restricting commodity trading volumes."
       ],
       "a": 0,
-      "e": "Sterling depreciation accelerated as traders adjusted their views on where rates would peak based on central bank guidance. The alternative answers rely on fabricated policy moves or extreme trader behavior not present in the text."
+      "e": "Iron ore spot prices contracted as expectations for Chinese fiscal stimulus evaporated and ongoing supply pressure compounded downside momentum. The other options are unrelated domestic Australian events."
     },
     {
-      "lvl": "i",
-      "tag": "Germany · Central banking",
-      "q": "What role did Philip R. Lane's media interview play in European financial markets?",
+      "lvl": "b",
+      "tag": "China · Equities",
+      "q": "What was the purpose of Wuchan Zhongda's share buyback program?",
       "o": [
-        "European Central Bank communications anchored term premium assumptions and shaped rate expectations.",
-        "The published dialogue directly forced commercial banks to lower their retail lending rates.",
-        "Official statements triggered an immediate suspension of trading on the DAX index.",
-        "The press interview announced an unscheduled change in the central bank's reserve requirements."
+        "To target downward pressure on the company's equity valuation.",
+        "To fund the acquisition of new gold reserves.",
+        "To restructure railway debt from dollars into yuan.",
+        "To expand highway construction projects."
       ],
       "a": 0,
-      "e": "Central bank communications from officials like Lane help anchor term premium assumptions and guide rate expectations across the currency union. The wrong options assume direct administrative interventions rather than communication effects."
-    },
-    {
-      "lvl": "i",
-      "tag": "Japan · Foreign exchange",
-      "q": "Why did the Japanese yen weaken to a one-week low against the dollar?",
-      "o": [
-        "Persistent central bank policy ambiguity spurred renewed US dollar demand amid economic contraction.",
-        "The Ministry of Japan officially pegged the currency to the US dollar at a weaker rate.",
-        "Commercial banks refused to trade foreign currencies until interest rates rose above 5.0%.",
-        "A sudden surge in domestic industrial output overwhelmed the foreign exchange reserves."
-      ],
-      "a": 0,
-      "e": "The yen retreated because policy ambiguity and domestic economic contraction constrained rate-driven support, reviving dollar demand. The wrong choices cite non-existent currency pegs or trading bans."
-    },
-    {
-      "lvl": "i",
-      "tag": "China · Trade",
-      "q": "What drove China's trade surplus to $1.16 trillion despite external barriers?",
-      "o": [
-        "Surging exports drove the surplus higher, underscoring robust external demand despite US tariff pressure.",
-        "A sharp collapse in domestic consumption forced manufacturers to dump goods abroad at a loss.",
-        "The central bank lowered the daily yuan fix to artificially cheapen import costs.",
-        "Global commodity prices collapsed, reducing the total cost of raw material imports."
-      ],
-      "a": 0,
-      "e": "The text notes that surging exports drove the trade surplus to $1.16 trillion against US tariff pressure, reflecting robust external demand. The other options introduce domestic consumption collapses or import price shifts not found in the source."
-    },
-    {
-      "lvl": "i",
-      "tag": "India · Monetary policy",
-      "q": "What was the outcome of the Reserve Bank of India's 14-day variable rate repo auction?",
-      "o": [
-        "The central bank received 1,32,690 crore rupees in bids against a 1,00,000 crore rupee notification.",
-        "All participating commercial banks rejected the liquidity injection due to excessively high cutoff rates.",
-        "The auction failed to attract any bids because commercial banks held excess cash reserves.",
-        "The Reserve Bank of India canceled the auction after foreign portfolio inflows surged."
-      ],
-      "a": 0,
-      "e": "Total bids reached 1,32,690 crore rupees against the notified 1,00,000 crore rupees, with a cutoff rate of 6.01 per cent. The wrong options claim the auction failed or was canceled."
-    },
-    {
-      "lvl": "i",
-      "tag": "Brazil · Energy",
-      "q": "Why does the arrival of the P-80 production platform at the Búzios field not immediately boost oil output?",
-      "o": [
-        "Commercial output startup remains years away despite the arrival of the infrastructure asset.",
-        "Petrobras lacks the regulatory permits required to connect the platform to subsea pipelines.",
-        "Environmental protests have forced the temporary suspension of all offshore drilling activities.",
-        "The vessel contract with Seagems requires a four-year delay before production can begin."
-      ],
-      "a": 0,
-      "e": "The source explicitly notes that first oil output remains years away despite the arrival of the P-80 platform. The wrong choices invent regulatory permits, protests, or contract delays."
-    },
-    {
-      "lvl": "i",
-      "tag": "Saudi Arabia · Equities",
-      "q": "What does the contraction of non-institutional foreign ownership excluding Aramco to 10.96% indicate?",
-      "o": [
-        "It reflects shifts in cross-border portfolio flows within the benchmark index.",
-        "It proves that the sovereign wealth fund liquidated its entire domestic equity portfolio.",
-        "It signals the complete withdrawal of all foreign capital from the national oil champion.",
-        "It demonstrates that the local stock exchange suspended trading for overseas investors."
-      ],
-      "a": 0,
-      "e": "The metric reflects shifts in cross-border portfolio flows within the benchmark index, allowing strategists to assess international risk appetite. The wrong answers exaggerate the event by claiming complete liquidations or exchange suspensions."
-    },
-    {
-      "lvl": "i",
-      "tag": "Nigeria · Regulation",
-      "q": "How did the Central Bank of Nigeria respond to parallel market pressures regarding market operators?",
-      "o": [
-        "It enforced a strict 30-day remittance deadline to tighten its regulatory grip on operators.",
-        "It nationalized all commercial banks operating within the foreign exchange market.",
-        "It abolished the naira and pegged the domestic currency directly to the British pound.",
-        "It suspended all international wire transfers for an indefinite period."
-      ],
-      "a": 0,
-      "e": "The Central Bank of Nigeria intensified operator oversight via a mandated 30-day remittance window. The other options describe extreme regulatory takeovers not mentioned in the briefing."
-    },
-    {
-      "lvl": "i",
-      "tag": "Australia · Monetary policy",
-      "q": "Why did the Reserve Bank of Australia maintain its cash rate at 4.85% for the third successive meeting?",
-      "o": [
-        "The decision aligned with domestic labor market softening, as the unemployment rate printed at a five-year high.",
-        "The government passed emergency legislation freezing all central bank policy adjustments.",
-        "Commercial banks refused to lower lending rates despite prior monetary easing.",
-        "Inflation dropped below zero, forcing the central bank to halt all interest rate changes."
-      ],
-      "a": 0,
-      "e": "The hold coincided with labor market softening, as unemployment hit a five-year high. The incorrect choices invent emergency legislation or deflationary crises."
+      "e": "Wuchan Zhongda deployed a buyback authorization capped at 200 million yuan to target downward pressure on the equity valuation. The other choices describe entirely different corporate or government actions."
     },
     {
       "lvl": "i",
       "tag": "United States of America · Equities",
-      "q": "What drove market participants to weigh valuation reassessments for Sandisk shares?",
+      "q": "Why did Wall Street indexes ultimately recover and close higher after earlier losses?",
       "o": [
-        "The equity absorbed heavy selling pressure following a December 7 price drop.",
-        "The company announced an unexpected primary share offering of 8.5 million shares.",
-        "Federal Reserve officials singled out the artificial intelligence sector during their rate meeting.",
-        "Sandisk acquired a major competitor in the semiconductor industry."
+        "A localized recovery and marginal bids in the technology sector offset broad-based liquidation.",
+        "The Federal Open Market Committee announced an emergency interest rate cut.",
+        "Systematic de-risking ahead of the 2027 positioning window concluded early.",
+        "Exchange-traded funds without technology exposure triggered mandatory index buying."
       ],
       "a": 0,
-      "e": "Sandisk equity absorbed heavy selling pressure after its December 7 plunge, prompting valuation reassessments. The wrong options confuse Sandisk's price drop with Life Time's share offering or unrelated regulatory events."
+      "e": "Wall Street indexes advanced because a localized recovery and marginal bids in the technology sector offset earlier sessions of broad-based liquidation. The other options either rely on events not mentioned in the source or misstate the cause of the late-session bounce."
+    },
+    {
+      "lvl": "i",
+      "tag": "United Kingdom · Monetary Policy",
+      "q": "How did Nomura adjust its monetary policy outlook for the United Kingdom?",
+      "o": [
+        "It raised its Bank of England terminal rate expectations by projecting three distinct hikes.",
+        "It predicted that the central bank would begin immediate quantitative easing to lower borrowing costs.",
+        "It lowered its interest rate forecast following weak industrial data from Europe.",
+        "It removed all expectations of future central bank tightening amid fiscal credibility concerns."
+      ],
+      "a": 0,
+      "e": "Nomura revised its central bank trajectory path by elevating its Bank of England terminal rate expectations through three distinct hikes. The alternative choices contradict the specific rate hike forecast revision detailed in the sources."
     },
     {
       "lvl": "i",
       "tag": "United Kingdom · Equities",
-      "q": "What opposing forces created cross-currents for equities during the morning session?",
+      "q": "Why did the FTSE 100 close lower during the trading session?",
       "o": [
-        "Softer retail sales data contrasted with expected index reconstitution flows.",
-        "Surging US technology stocks overwhelmed the domestic manufacturing sector.",
-        "The Bank of England raised interest rates while the government announced tax cuts.",
-        "Foreign investors dumped sterling while buying domestic government bonds."
+        "Underperformance and selling pressure in financial firms and homebuilders dragged down the index.",
+        "The Reserve Bank of India scaled back offshore currency defense during the session.",
+        "Cross-asset flows rotated entirely away from domestic large-caps into microfinance products.",
+        "New disclosure guidelines for loan interest rates triggered a sector-wide banking crisis."
       ],
       "a": 0,
-      "e": "Equities faced cross-currents as softer retail sales data contrasted with expected index reconstitution flows such as Jet2's anticipated promotion. The other answers rely on macroeconomic shifts not contained in the text."
+      "e": "The FTSE 100 drifted lower as underperformance and selling pressure hit financial firms and homebuilders. The other options refer to developments in entirely different geographies such as India."
     },
     {
       "lvl": "i",
       "tag": "Germany · Equities",
-      "q": "Why did the DAX index open higher than consensus estimates?",
+      "q": "What primarily drove the DAX index down by 0.18% by the close of trade in Frankfurt?",
       "o": [
-        "External macro catalysts provided positive risk appetite spillovers into European trading hours.",
-        "The European Central Bank lowered interest rates just before the market opened.",
-        "Domestic retail sales surged past all prior historical records.",
-        "The German government announced a massive industrial subsidy package."
+        "Domestic industrial output contraction weighed heavily on market sentiment.",
+        "An unexpected interest rate hike by the European Central Bank altered equity duration.",
+        "Massive capital repatriation flows out of sovereign bonds caused severe liquidity bottlenecks.",
+        "A sharp escalation in bilateral loan restructuring disputes weighed on European banks."
       ],
       "a": 0,
-      "e": "Positive directional cues and external macro catalysts from international markets supported local sentiment and drove the index higher. The wrong options point to unannounced rate cuts or fiscal packages."
+      "e": "The DAX closed down 0.18% because domestic industrial output contraction weighed on sentiment alongside defensive positioning. The other choices involve mechanisms from different regions or unrelated asset classes."
     },
     {
       "lvl": "i",
-      "tag": "Japan · Equities",
-      "q": "How did the Nikkei 225 behave by the close of the trading session?",
+      "tag": "Japan · Foreign Exchange",
+      "q": "What factors compounded downward pressure on the Japanese Yen, pushing it near the 160 threshold against the dollar?",
       "o": [
-        "It gained 0.67% after reversing early session losses through buying interest.",
-        "It plummeted 7.5% due to contagion from artificial intelligence sector volatility.",
-        "It closed completely flat as investors awaited guidance from the central bank.",
-        "It dropped to a one-week low following currency intervention by monetary authorities."
+        "Declining U.S. yields and softer equity markets ahead of central bank decisions.",
+        "An immediate surge in domestic bond yields driven by successful capital repatriation.",
+        "A deeper-than-expected contraction in domestic export volumes and retail sales.",
+        "The People's Bank of China converting dollar-denominated railway debt into yuan."
       ],
       "a": 0,
-      "e": "The Nikkei 225 gained 0.67% by the close after reversing early session losses following a broader benchmark recovery. The alternative options incorrectly apply SoftBank's drop or currency levels to the broader index."
+      "e": "The Japanese currency hovered near the 160 mark because declining U.S. yields and softer equity markets compounded downward pressure ahead of central bank gatherings. The other options misattribute the specific drivers of the currency's weakness."
+    },
+    {
+      "lvl": "i",
+      "tag": "Japan · Fixed Income",
+      "q": "Why did Japanese bond yields remain near multi-decade highs despite expectations of repatriation?",
+      "o": [
+        "Capital outflows persisted as domestic institutional investors bypassed local yields for higher global returns.",
+        "The Bank of Japan intervened directly in the foreign exchange market to buy dollars.",
+        "Foreign trade drag caused an accelerated contraction in domestic output data.",
+        "Commercial banks restricted physical currency allocations to bureau de change operators."
+      ],
+      "a": 0,
+      "e": "Japanese sovereign bond yields persisted at high levels because the anticipated repatriation wave fizzled out, and capital outflows continued as investors sought higher global returns. The alternative choices do not explain the behavior of bond yields."
     },
     {
       "lvl": "i",
       "tag": "China · Commodities",
-      "q": "What caused iron ore prices to drop to a late-November low?",
+      "q": "How did the People's Bank of China adjust its official holdings during the reported period?",
       "o": [
-        "The decline reflected fading market hopes for domestic stimulus.",
-        "A sudden surge in US tariff pressure halted all maritime shipping to China.",
-        "The People's Bank of China lowered the daily yuan fix against the dollar.",
-        "Domestic steel mills cancelled all foreign supply contracts simultaneously."
+        "It added 19.9 tonnes of gold to push aggregate holdings to 2,455 tonnes.",
+        "It acquired 2,455 tonnes of bullion through bilateral arrangements with Kenya.",
+        "It restructured 3.5 billion dollars of railway debt into physical gold reserves.",
+        "It sold 19.9 tonnes of precious metals to support local equity buybacks."
       ],
       "a": 0,
-      "e": "Iron ore dropped as market hopes for domestic stimulus faded. The wrong answers attribute the fall to trade embargoes or yuan fixes."
+      "e": "The People's Bank of China augmented its reserves by 19.9 tonnes, bringing aggregate gold holdings to 2,455 tonnes. The incorrect options confuse gold quantities with loan restructuring figures or misstate the direction of the transaction."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Debt Restructuring",
+      "q": "What specific adjustment was made regarding Kenya's existing debt obligations to Beijing?",
+      "o": [
+        "Kenya switched $3.5 billion in Chinese railway loans from dollars to yuan.",
+        "Beijing canceled $251 million in highway expansion loans following a special dividend payout.",
+        "Kenya converted its sovereign bond yields into local currency equivalent distributions.",
+        "The bilateral arrangement replaced all commercial bank loans with microfinance debt."
+      ],
+      "a": 0,
+      "e": "The bilateral arrangement involved switching $3.5 billion in Chinese railway loans from dollars to yuan, following a separate loan for highway expansion. The wrong options invent policy actions not supported by the source text."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Corporate Actions",
+      "q": "Why did Wuchan Zhongda initiate an open-market share buyback program capped at 200 million yuan?",
+      "o": [
+        "To target downward pressure on the company's equity valuation and support its share price.",
+        "To finance the acquisition of 19.9 tonnes of gold for official sovereign reserves.",
+        "To restructure foreign exchange loans denominated in US dollars.",
+        "To fund a special dividend distribution for international shareholders."
+      ],
+      "a": 0,
+      "e": "Wuchan Zhongda deployed the buyback authorization specifically to target downward pressure on its equity valuation. The other choices attribute the buyback to unrelated sovereign or macroeconomic transactions."
     },
     {
       "lvl": "i",
       "tag": "India · Equities",
-      "q": "Why did Adani Power experience a 9 per cent equity decline during the trading session?",
+      "q": "What drove the Sensex down 71 points despite outperformance in midcaps and a jump in options volumes?",
       "o": [
-        "Heavy block deal volume drove the selloff as turnover reached 17,600 crore rupees.",
-        "The Reserve Bank of India raised repo rates specifically to target utility companies.",
-        "Foreign portfolio investors withdrew all inbound capital from the power sector.",
-        "The company announced an unexpected cancellation of its upcoming dividend."
+        "Banking sector drag weighed on the broader main index.",
+        "The Reserve Bank of India scaled back its offshore currency defense.",
+        "Crude oil benchmarks surged alongside declining dollar inflows.",
+        "State governments auctioned multi-tenor paper across Assam and Bihar."
       ],
       "a": 0,
-      "e": "Adani Power equities retreated 9 per cent amid heavy block deal volume, with total turnover reaching 17,600 crore rupees. The other options falsely blame central bank sector targeting or dividend cancellations."
+      "e": "The Sensex retreated 71 points specifically driven by banking sector drag. The other options describe concurrent events or market conditions that did not cause the primary drag on the Sensex."
     },
     {
       "lvl": "i",
-      "tag": "Brazil · Shipping",
-      "q": "What is the commercial purpose of the contract signed between Paratus Energy's Seagems and Petrobras?",
+      "tag": "India · Banking Regulation",
+      "q": "What did the Reserve Bank of India's draft amendment directions target across regulated entities?",
       "o": [
-        "It deploys a pipe-laying support vessel for the Petrobras Jade operations over four years.",
-        "It constructs a new offshore oil refinery in the Búzios field.",
-        "It provides commercial logistics management for state-backed non-oil enterprises.",
-        "It transports liquefied natural gas to international export terminals."
+        "Transparency in disclosing interest rates on loans through a harmonised framework.",
+        "The immediate suspension of all microfinance and general bank lending operations.",
+        "Mandatory conversion of all foreign exchange debt into domestic currency paper.",
+        "Restrictions on Nifty options trading volumes following VWAP settlement reintegration."
       ],
       "a": 0,
-      "e": "The four-year contract valued at $427m deploys a pipe-laying support vessel for the Petrobras Jade project. The wrong options describe refineries or logistics firms mentioned in other country briefings."
+      "e": "The Reserve Bank of India released draft amendment directions targeting interest rate disclosure transparency across all regulated entities via a harmonised framework. The wrong answers describe regulatory actions that did not occur."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Equities",
+      "q": "Why did the Ibovespa extend its losses past the 2% threshold during the trading session?",
+      "o": [
+        "Fiscal credibility concerns and domestic risk premiums dominated market positioning.",
+        "Regulators halted operations on the P-77 platform due to regulatory non-compliance.",
+        "Weatherford subsea intervention agreements were terminated by state-run producers.",
+        "Global crude oil benchmarks dropped below multi-decade lows."
+      ],
+      "a": 0,
+      "e": "The Ibovespa compressed further under sustained bearish momentum because domestic risk premiums expanded as fiscal credibility concerns dominated positioning. The other options reference operational updates at Petrobras or unrelated commodity trends."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Corporate Operations",
+      "q": "What operational milestone coincided with Petrobras shares sliding as investors reassessed dividend and spending plans?",
+      "o": [
+        "The P-80 arrived at the Búzios offshore field and regulators cleared the P-77 platform to resume output.",
+        "Weatherford canceled its subsea intervention agreement and DOF withdrew its four-year vessel commitments.",
+        "The company converted its forward dividend distributions into yuan-denominated bonds.",
+        "Domestic risk premiums expanded as fiscal slippage risks were aggressively discounted."
+      ],
+      "a": 0,
+      "e": "Petrobras operational capacity adjusted as the P-80 arrived at the Búzios field and the P-77 platform resumed output. The wrong choices state events that contradict the source text."
+    },
+    {
+      "lvl": "i",
+      "tag": "Saudi Arabia · Macroeconomics",
+      "q": "What primary factor drove Saudi quarterly GDP to expand 2.3% despite the OECD predicting an overall economic contraction for the year?",
+      "o": [
+        "Non-oil sectors and other manufacturing provided resilience against oil and natural gas contractions.",
+        "Saudi Aramco lowered its Asia oil price to the deepest level since 2003.",
+        "The Public Investment Fund launched a dedicated ports and logistics enterprise.",
+        "Saudi SILQ closed a $43 million funding round backed by Aramco's investment arm."
+      ],
+      "a": 0,
+      "e": "Non-oil sectors provided resilience against oil contractions, with other manufacturing driving Q3 2026 growth. The other answers name corporate investments or price cuts rather than the macroeconomic buffer."
+    },
+    {
+      "lvl": "i",
+      "tag": "Saudi Arabia · Corporate Strategy",
+      "q": "How did Bank of America characterize Saudi Aramco's gas business while maintaining a buy rating?",
+      "o": [
+        "As a primary cash flow growth engine for the firm.",
+        "As a sector vulnerable to falling regional industrial output data.",
+        "As an asset subject to immediate debt denomination restructuring.",
+        "As a logistics enterprise tied directly to Public Investment Fund port operations."
+      ],
+      "a": 0,
+      "e": "Bank of America characterized the gas business as a primary cash flow growth engine while retaining its buy rating on Aramco. The incorrect choices attribute unrelated descriptions to the gas division."
+    },
+    {
+      "lvl": "i",
+      "tag": "Nigeria · Foreign Exchange",
+      "q": "Why did the naira slip in the parallel market against the dollar?",
+      "o": [
+        "Bureau de change operators faced continued friction and liquidity bottlenecks in accessing physical dollar allocations from the central bank.",
+        "Seplat fixed its special dividend conversion rate at 1,387.64 naira per dollar.",
+        "International investors withdrew capital allocations to chase multi-decade high bond yields abroad.",
+        "Crude oil benchmarks dropped sharply, eliminating bilateral loan inflows."
+      ],
+      "a": 0,
+      "e": "The naira slipped in the parallel market because bureau de change operators faced continued friction and liquidity bottlenecks in accessing physical dollar allocations from the central bank. The other options confuse corporate dividend fixing or external yields with central bank cash distribution constraints."
     },
     {
       "lvl": "i",
       "tag": "Australia · Equities",
-      "q": "What caused the downward slide in the ASX 200 index during the evening session?",
+      "q": "What sector rotation dynamic helped ASX Ltd equities touch a fifty-two-week high?",
       "o": [
-        "Broad-based weakness stemmed from sharp individual corrections among key index heavyweights.",
-        "The Reserve Bank of Australia unexpectedly hiked the cash rate above 5.0%.",
-        "A sudden collapse in the domestic currency triggered massive capital flight.",
-        "Foreign institutional investors dumped all banking shares simultaneously."
+        "Financials outpaced and favored over technology and consumer discretionary issues.",
+        "Iron ore spot prices rallied strongly on renewed Chinese fiscal stimulus expectations.",
+        "Empire Metals successfully cleared primary issuance order books for retail investors.",
+        "Supply pressure on industrial commodities drove capital into exchange-traded funds."
       ],
       "a": 0,
-      "e": "Sharp individual corrections among key index heavyweights like WiseTech Global, Collins Foods, and Megaport drove the ASX 200 downward. The incorrect choices cite unannounced rate hikes or capital flight."
+      "e": "ASX Ltd equities reached a peak because sector rotation favored financials over technology and consumer discretionary issues. The alternative choices reference commodity price drops or primary issuances rather than the sector rotation."
     },
     {
-      "lvl": "a",
-      "tag": "United States of America · Fixed income",
-      "q": "What does the range-bound behavior of United States Treasury yields ahead of the Federal Open Market Committee meeting imply about current market pricing?",
+      "lvl": "i",
+      "tag": "Australia · Commodities",
+      "q": "Why did iron ore spot prices contract during the trading session?",
       "o": [
-        "The market has fully discounted an impending rate hike while pricing in terminal rate assumptions.",
-        "Investors are abandoning fixed income entirely in favor of artificial intelligence equities.",
-        "The Federal Reserve has already announced a permanent freeze on the federal funds rate.",
-        "Treasury yields are completely detached from upcoming macroeconomic data releases."
+        "Expectations for Chinese fiscal stimulus evaporated alongside persistent supply pressure.",
+        "ASX Ltd exchange-traded funds reallocated capital away from industrial components into financials.",
+        "Empire Metals withdrew its offer applications after failing to draw targeted funds.",
+        "Bureau de change operators encountered severe liquidity bottlenecks in key consumer markets."
       ],
       "a": 0,
-      "e": "Market pricing discounts an impending rate hike while scrutinizing the forward rate path, keeping yields range-bound as participants evaluate terminal rate assumptions. This rules out a permanent rate freeze or total abandonment of fixed income."
-    },
-    {
-      "lvl": "a",
-      "tag": "United States of America · Equities",
-      "q": "How does Sandisk's December 7 price drop interact with Nvidia's December 9 events within broader equity market dynamics?",
-      "o": [
-        "Sandisk's plunge prompts valuation reassessments while Nvidia stakeholders anticipate catalysts amid artificial intelligence trade dynamics.",
-        "Sandisk's share offering directly funds Nvidia's upcoming product launch scheduled for December 9.",
-        "The heavy selling pressure in Sandisk shares forces the immediate cancellation of Nvidia's market events.",
-        "Nvidia investors ignore broader sector trends because Sandisk operates in an entirely unrelated industry."
-      ],
-      "a": 0,
-      "e": "Sandisk equity absorbs heavy selling pressure after its December 7 plunge, prompting valuation reassessments, while Nvidia stakeholders anticipate market catalysts alongside broader artificial intelligence trade dynamics. They are monitored together as part of sector-wide trading."
-    },
-    {
-      "lvl": "a",
-      "tag": "United Kingdom · Fixed income",
-      "q": "What is the primary transmission mechanism driving sterling depreciation ahead of Federal Reserve and Bank of England guidance?",
-      "o": [
-        "The transmission channel operates through yield differentials and shifting risk sentiment as terminal rate expectations are repriced.",
-        "Direct currency market interventions by the central bank force down the value of the British pound.",
-        "Commercial banks automatically lower lending rates in response to retail sales data contractions.",
-        "Foreign investors liquidate all domestic assets to purchase US technology sector shares."
-      ],
-      "a": 0,
-      "e": "Sterling depreciation accelerates as participants reprice terminal rate expectations, with the transmission channel operating through yield differentials and shifting risk sentiment. Direct central bank currency interventions are not the mechanism described here."
-    },
-    {
-      "lvl": "a",
-      "tag": "United Kingdom · Equities",
-      "q": "Why did the FTSE 100 manage to point upward during the morning session despite weak domestic retail sales data?",
-      "o": [
-        "The index decoupled from US technology sector weakness while facing expected index reconstitution flows.",
-        "Retail sales data was revised upward mid-session to show massive consumer expansion.",
-        "The Bank of England announced an emergency rate cut to rescue the retail sector.",
-        "Domestic equities were completely insulated from all negative macroeconomic indicators."
-      ],
-      "a": 0,
-      "e": "Equities face cross-currents as softer retail sales data contrasts with expected index reconstitution flows, allowing the FTSE 100 to decouple from US technology sector weakness. Retail sales data was not revised upward in the text."
-    },
-    {
-      "lvl": "a",
-      "tag": "Germany · Equities",
-      "q": "How did the DAX index outperform initial consensus estimates during the trading session?",
-      "o": [
-        "External macro catalysts provided positive risk appetite spillovers into European trading hours.",
-        "The European Central Bank lowered its benchmark interest rate during the morning open.",
-        "Industrial segments and aviation equities executed massive secondary share offerings.",
-        "German retail sales surged past all prior historical records."
-      ],
-      "a": 0,
-      "e": "External macro catalysts provided positive risk appetite spillovers into European trading hours, allowing German benchmark futures to outperform initial expectations. The text does not mention an ECB rate cut or record German retail sales."
-    },
-    {
-      "lvl": "a",
-      "tag": "Germany · Central bank policy",
-      "q": "What role do European Central Bank communications play in shaping fixed income markets according to Philip R. Lane's remarks?",
-      "o": [
-        "They continue to anchor term premium assumptions and shape rate expectations across the currency union.",
-        "They dictate the exact daily exchange rate between the euro and the US dollar.",
-        "They establish mandatory lending quotas for all commercial banks operating in Germany.",
-        "They eliminate all volatility from German benchmark futures contracts."
-      ],
-      "a": 0,
-      "e": "European Central Bank communications continue to anchor term premium assumptions and shape rate expectations across the currency union as participants parse transcripts for rate path guidance. They do not dictate exact exchange rates or eliminate volatility."
-    },
-    {
-      "lvl": "a",
-      "tag": "Japan · Equities",
-      "q": "What drove SoftBank's 7.5% share price surge despite broader artificial intelligence sector volatility?",
-      "o": [
-        "Buying interest materialized following a broader benchmark recovery, allowing SoftBank to outperform after earlier drops.",
-        "The Bank of Japan purchased a controlling equity stake in SoftBank during the early session.",
-        "SoftBank announced an unexpected merger with a major US technology conglomerate.",
-        "Artificial intelligence proxies experienced uninterrupted gains throughout the entire trading day."
-      ],
-      "a": 0,
-      "e": "SoftBank outperformed with a 7.5% surge following a broader benchmark recovery, decoupling temporarily from overnight technology sector headwinds after earlier drops linked to AI shares. The central bank did not purchase a controlling stake."
-    },
-    {
-      "lvl": "a",
-      "tag": "Japan · Foreign exchange",
-      "q": "Why did the Japanese yen retreat to a one-week low against the US dollar?",
-      "o": [
-        "Persistent central bank policy ambiguity spurred renewed US dollar demand while domestic economic contraction constrained rate support.",
-        "The Japanese government officially devalued the currency to boost export competitiveness.",
-        "Foreign investors completely abandoned US assets in favor of Japanese equities.",
-        "Former central bank official Shirai executed a surprise unilateral currency intervention."
-      ],
-      "a": 0,
-      "e": "The Japanese yen weakened as persistent central bank policy ambiguity spurred renewed US dollar demand, and domestic economic contraction constrained rate-driven support. Former official Shirai merely noted that intervention remains plausible if the 160 threshold is breached."
-    },
-    {
-      "lvl": "a",
-      "tag": "China · Trade and currency",
-      "q": "What do China's trade surplus print and the People's Bank of China's daily fix adjustment demonstrate together?",
-      "o": [
-        "Robust external demand drove the trade surplus to $1.16 trillion despite tariff pressure while the daily fix marginally lowered the dollar price against the yuan.",
-        "Domestic stimulus completely replaced international trade as the primary driver of economic growth.",
-        "US tariff pressure successfully forced China to eliminate its entire trade surplus.",
-        "The People's Bank of China pegged the yuan directly to the value of iron ore."
-      ],
-      "a": 0,
-      "e": "Exports surged to drive the trade surplus to $1.16 trillion against US tariff pressure, reflecting robust external demand, while the central bank marginally lowered the daily fix to 6.7062 against the dollar. Tariffs did not eliminate the surplus."
-    },
-    {
-      "lvl": "a",
-      "tag": "China · Commodities",
-      "q": "Why did iron ore prices drop to a late-November low?",
-      "o": [
-        "The decline reflects fading market hopes for domestic stimulus within China.",
-        "Surging export volumes flooded domestic ports and overwhelmed storage facilities.",
-        "The People's Bank of China raised interest rates to cool down the industrial sector.",
-        "US tariff pressures completely halted all international shipments of raw materials."
-      ],
-      "a": 0,
-      "e": "The decline in iron ore reflects fading market hopes for domestic stimulus. The text does not attribute the drop to port flooding, PBOC rate hikes, or halted shipments."
-    },
-    {
-      "lvl": "a",
-      "tag": "India · Monetary policy",
-      "q": "How did the Reserve Bank of India manage liquidity during its 14-day variable rate repo auction?",
-      "o": [
-        "It received 1,32,690 crore rupees in bids against a 1,00,000 crore rupee notification, printing a 6.02 per cent weighted average rate.",
-        "It permanently lowered the cash reserve ratio for all commercial banks to stimulate lending.",
-        "It purchased 1,00,000 crore rupees of government bonds directly from foreign institutional investors.",
-        "It set the cutoff rate at exactly zero per cent to combat deflationary pressures."
-      ],
-      "a": 0,
-      "e": "The Reserve Bank of India absorbed or provided liquidity via its 14-day variable rate repo, receiving 1,32,690 crore rupees in bids against the 1,00,000 crore rupee notification with a weighted average rate of 6.02 per cent. The cutoff rate was 6.01 per cent, not zero."
-    },
-    {
-      "lvl": "a",
-      "tag": "India · Equities and foreign exchange",
-      "q": "What drove the spot rupee's appreciation to a one-week peak alongside Adani Power's equity decline?",
-      "o": [
-        "Inbound portfolio flows and corporate dollar liquidation by exporters lifted the rupee, while heavy block deal volume drove Adani Power down.",
-        "The Reserve Bank of India executed a surprise currency revaluation while banning block deals.",
-        "Adani Power's massive turnover completely drained domestic foreign exchange reserves.",
-        "Foreign investors sold all Indian equities to purchase government debt securities."
-      ],
-      "a": 0,
-      "e": "Spot rupee appreciation reached a one-week peak driven by inbound portfolio flows and corporate dollar liquidation by exporters, while Adani Power equities retreated 9 per cent amid heavy block deal volume. Block deals were not banned."
-    },
-    {
-      "lvl": "a",
-      "tag": "Brazil · Energy sector",
-      "q": "What do the Seagems contract and the P-80 platform arrival indicate for Petrobras operations?",
-      "o": [
-        "They reinforce offshore vessel utilization rates and expand production infrastructure at the Búzios field, though commercial output remains years away.",
-        "They provide immediate commercial oil output to offset domestic energy shortages.",
-        "They signal the complete privatization of all offshore oil extraction projects in Brazil.",
-        "They replace existing drilling operations with renewable energy generation facilities."
-      ],
-      "a": 0,
-      "e": "The Seagems contract reinforces offshore vessel utilization rates, and the P-80 platform reached the Búzios field, though commercial output startup remains years away. They do not provide immediate commercial output or signal privatization."
-    },
-    {
-      "lvl": "a",
-      "tag": "Saudi Arabia · Sovereign wealth and equities",
-      "q": "How do analysts interpret the Public Investment Fund's logistics firm launch and the contraction in non-institutional foreign ownership?",
-      "o": [
-        "Analysts evaluate capital expenditure cadence for infrastructural scaling, while parsing foreign equity contraction to assess international risk appetite.",
-        "They prove that the national oil champion has ceased all petroleum extraction operations.",
-        "They indicate that the local stock exchange is replacing all private equities with state debt.",
-        "They show that foreign investors now hold a controlling majority of Saudi Aramco shares."
-      ],
-      "a": 0,
-      "e": "Analysts evaluate the capital expenditure cadence to determine infrastructural scaling pace for the new logistics firm, and quantitative strategists parse the foreign equity contraction to assess international risk appetite. Non-institutional foreign ownership explicitly excludes Aramco."
-    },
-    {
-      "lvl": "a",
-      "tag": "Nigeria · Fiscal policy and currency",
-      "q": "What broader market context accompanied the naira's initial December appreciation?",
-      "o": [
-        "The appreciation contrasted with persistent parallel market pressures, while the central bank tightened operator oversight via a 30-day remittance window.",
-        "The Central Bank of Nigeria permanently pegged the naira to the US dollar at parity.",
-        "Kogi State injected its entire 940.18 billion naira budget surplus into the foreign exchange market.",
-        "Commercial banks voluntarily eliminated all parallel market currency trading desks."
-      ],
-      "a": 0,
-      "e": "The naira printed its initial December appreciation after weakening across three sessions, contrasting with persistent parallel market pressures, alongside a mandated 30-day remittance window to tighten operator oversight. The naira was not pegged at parity."
-    },
-    {
-      "lvl": "a",
-      "tag": "Australia · Monetary policy",
-      "q": "Why did the Reserve Bank of Australia maintain the cash rate at 4.85% for the third successive meeting?",
-      "o": [
-        "The decision aligns with domestic labor market softening as the unemployment rate printed at a five-year high.",
-        "Inflation dropped to zero per cent, forcing the central bank to halt all further rate adjustments.",
-        "The ASX 200 index suffered severe capital contraction during the evening session.",
-        "Commercial banks refused to implement any monetary policy directives from the central bank."
-      ],
-      "a": 0,
-      "e": "The Reserve Bank of Australia maintained the cash rate at 4.85% because this stance aligns with domestic labor market softening, as the unemployment rate printed at a five-year high. Terminal rate pricing reflects this extended plateau following prior tightening."
-    },
-    {
-      "lvl": "a",
-      "tag": "Australia · Equities",
-      "q": "What caused the ASX 200 index to close lower during the evening session?",
-      "o": [
-        "Broad-based weakness stemmed from sharp individual corrections among key index heavyweights like WiseTech Global, Collins Foods, and Megaport.",
-        "The Reserve Bank of Australia unexpectedly raised borrowing costs to an 18-year peak.",
-        "Foreign institutional investors executed a coordinated short squeeze on the central bank.",
-        "All listed companies simultaneously announced the permanent cessation of trading."
-      ],
-      "a": 0,
-      "e": "Broad-based weakness stemmed from sharp individual corrections among key index heavyweights, with WiseTech Global, Collins Foods, and Megaport experiencing severe capital contraction. The RBA held rates steady rather than hiking them further."
-    },
-    {
-      "lvl": "a",
-      "tag": "Brazil · Energy and maritime",
-      "q": "What specific operational scope does the Seagems joint venture contract with Petrobras cover?",
-      "o": [
-        "It deploys a pipe-laying support vessel for the Petrobras Jade project under a four-year agreement valued at $427m.",
-        "It constructs a massive deepwater refining terminal at the Búzios oil field.",
-        "It manages the logistical transport of crude oil exports to overseas consumer markets.",
-        "It provides security patrol vessels for offshore platform protection."
-      ],
-      "a": 0,
-      "e": "The Seagems joint venture finalized a four-year contract with Petrobras valued at $427m deploying a pipe-laying support vessel for the Petrobras Jade operations. It covers pipe-laying support, not general crude transport or security patrols."
+      "e": "Iron ore prices contracted because expectations for Chinese fiscal stimulus evaporated, compounded by ongoing supply pressure. The wrong options mix up Australian exchange dynamics or corporate capital raises with the iron ore market."
     }
   ]
 }
