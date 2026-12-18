@@ -1,522 +1,495 @@
 {
-  "generated": "2026-12-18T19:49:06.930Z",
+  "generated": "2026-12-18T23:40:25.130Z",
   "provider": "gemini",
   "model": "gemini-flash-lite-latest",
   "digest": {
     "date": "18 December 2026",
-    "headline": "The Bank of Japan raised its benchmark interest rate to 1.5% as global central banks faced shifting monetary expectations.",
+    "headline": "The Bank of Japan raised borrowing costs to a 31-year high while the S&P 500 posted its strongest three-day gain since April 2025.",
     "lede": {
-      "b": "The Bank of Japan raised its benchmark interest rate to 1.5%, which means the central bank — the institution that manages a country's money supply and sets official borrowing costs — made borrowing more expensive. This decision pushed borrowing costs to a 31-year high. Domestic inflation figures, meaning the rate at which prices for goods and services increase over time, supported the policy tightening. The Japanese currency then strengthened against other major currencies following the announcement.",
-      "i": "The Bank of Japan lifted its benchmark interest rate to 1.5%, driving borrowing costs to a 31-year high. Domestic <span class='term' data-t='inflation'>inflation</span> figures validated the policy tightening decision by policymakers. The currency strengthened against other major currencies following the announcement. Meanwhile, Goldman Sachs and Citigroup shifted their interest rate expectations for the Bank of England to February.",
-      "a": "The Bank of Japan lifted its benchmark interest rate to 1.5%, establishing a 31-year high for borrowing costs on the back of domestic <span class='term' data-t='inflation'>inflation</span> metrics. The yen strengthened immediately following the monetary shift. Simultaneously, Goldman Sachs and Citigroup re-anchored their Bank of England rate hike projections to February."
+      "b": "The Bank of Japan raised its main borrowing costs to a 31-year high. Borrowing costs are the price paid to borrow money, similar to interest charged on a loan. The Japanese yen weakened against the dollar anyway, because the dollar was very strong. Meanwhile, US stock indices like the S&P 500 and the Nasdaq recorded their strongest three-day gains since April 2025. These stock indices are baskets of company shares that track how well the stock market is doing. Both major US indices finished above their 50-week averages, with the S&P 500 reclaiming the 7,300 threshold.",
+      "i": "The Bank of Japan lifted borrowing costs to a 31-year high, though the Japanese yen continued to weaken against the dollar into the 161-yen range. Persistent dollar strength weighed on the currency alongside a hawkish Federal Reserve. Meanwhile, the S&P 500 and the Nasdaq Composite recorded their strongest three-day gains since April 2025. Both US <span class='term' data-t='inflation'>indices</span> closed above their 50-week averages as the S&P 500 reclaimed the 7,300 threshold.",
+      "a": "The Bank of Japan tightened monetary policy to a 31-year high, yet the USD/JPY pair breached the 161-yen range amid a resilient greenback and Federal Reserve hawkishness. Simultaneously, US <span class='term' data-t='inflation'>indices</span> extended gains, with the S&P 500 and the Nasdaq Composite posting their strongest three-day rallies since April 2025. Both benchmarks reclaimed their 50-week moving averages, pushing the S&P 500 back above 7,300."
     },
     "items": [
       {
+        "c": "United States of America",
+        "b": "The S&P 500 and Nasdaq posted their best three-day gains since April 2025.",
+        "i": "The S&P 500 and Nasdaq recorded their strongest three-day gains since April 2025.",
+        "a": "The S&P 500 and Nasdaq Composite registered their largest three-day advance since April 2025."
+      },
+      {
         "c": "Japan",
-        "b": "The Bank of Japan raised its benchmark interest rate to 1.5%, creating a 31-year high.",
-        "i": "The Bank of Japan raised its benchmark rate to 1.5%, reaching a 31-year high.",
-        "a": "The Bank of Japan lifted its benchmark rate to 1.5%, hitting a 31-year high."
+        "b": "The Bank of Japan raised borrowing costs to a 31-year high.",
+        "i": "The Bank of Japan lifted borrowing costs to a 31-year high as the yen weakened.",
+        "a": "The Bank of Japan pushed borrowing costs to a 31-year high while the yen drifted into the 161-yen range."
       },
       {
         "c": "Germany",
-        "b": "The DAX index rose by 1.21% to close at 25,479 points on the stock market.",
-        "i": "The DAX index climbed 1.21% to close at 25,479 points, capping a weekly gain.",
-        "a": "The DAX index advanced 1.21% to close at 25,479 points, extending its weekly recovery."
+        "b": "The DAX index closed 1.15% higher at 25,464.88.",
+        "i": "The DAX index rose 1.15% to 25,464.88 following US market strength.",
+        "a": "The DAX index advanced 1.15% to settle at 25,464.88 on support from US equities."
       },
       {
         "c": "United Kingdom",
-        "b": "Goldman Sachs and Citigroup moved their Bank of England interest rate predictions to February.",
-        "i": "Goldman Sachs and Citigroup revised their Bank of England rate hike projections to February.",
-        "a": "Goldman Sachs and Citigroup recalibrated their Bank of England terminal rate path projections to February."
-      },
-      {
-        "c": "United States of America",
-        "b": "Nike shares fell after weak sales reports caused the sportswear firm to plan a hiring freeze.",
-        "i": "Nike shares fell on weak sales reports, prompting the firm to freeze hiring and cut travel.",
-        "a": "Nike shares dropped on weak sales reports, triggering cost containment through hiring freezes."
+        "b": "The British pound fell against major currencies as interest rate cuts were delayed.",
+        "i": "The British pound declined as fixed-income investors priced out earlier rate cuts.",
+        "a": "The sterling dropped against major counterparts as rate cut expectations faded."
       }
     ],
     "thread": {
-      "b": "Equities and central bank policies moved across multiple regions. Companies adjusted spending while commodity prices shifted.",
-      "i": "Equities responded to corporate earnings and monetary policy revisions. Commodity prices shifted on weather patterns and supply adjustments.",
-      "a": "Equities tracked corporate earnings and macroeconomic revisions. Commodity valuations adjusted to physical supply disruptions and weather models."
+      "b": "Central banks adjusted their policy stances while currency and equity markets reacted. The Bank of Japan raised rates and the Federal Reserve maintained its influence.",
+      "i": "Central bank actions dominated currency and equity movements. The Bank of Japan tightened policy while US indices surged.",
+      "a": "Central bank divergence drove cross-asset moves as the Bank of Japan tightened policy and US indices rallied past technical resistance."
     }
   },
   "countries": {
     "United States of America": {
       "iso3": "USA",
       "label": "United States",
-      "sub": "Nike struggles with sales, commodity prices shift on weather",
+      "sub": "US indices surge, Fed commentary emerges",
       "ind": [],
       "stories": [
         {
-          "t": "Nike Shares Fall on Sales Pressures",
-          "src": "Nasdaq",
-          "b": "Nike shares dropped after the company reported weak sales. A share is a tiny slice of ownership in a business, bought and sold on a public market. To save money, the firm planned a hiring freeze and travel cuts. A hiring freeze means stopping new staff recruitment for a period.",
-          "i": "Nike shares fell following weak sales reports. The sportswear firm responded by planning a hiring freeze and travel reductions to manage costs. The equity valuation dropped as investors reacted to the earnings updates.",
-          "a": "Nike equities declined following soft top-line metrics and subsequent cost-containment announcements. Management outlined plans for hiring freezes and travel curtailments. The downward price action reflects multiple compression amid deteriorating fundamental momentum.",
+          "t": "US Indices Post Strong Gains",
+          "src": "RealMoney Pro · Nasdaq · Beinsure",
+          "b": "The S&P 500 index and the Nasdaq Composite index measure the performance of large US companies. Both indices just finished their strongest three-day run since April 2025. Stocks finished sharply higher on artificial intelligence enthusiasm. The S&P 500 reclaimed the 7,300 level. Both indices closed the week back above their 50-week averages.",
+          "i": "The S&P 500 and the Nasdaq Composite recorded their strongest three-day gains since April 2025. Both major indices closed the week back above their 50-week averages. Stocks finished sharply higher due to widespread <span class='term' data-t='inflation'>inflation</span> enthusiasm across the technology sector. The S&P 500 officially reclaimed the 7,300 threshold.",
+          "a": "The S&P 500 and the Nasdaq Composite printed their strongest three-day gains since April 2025 as momentum pushed both benchmarks back above their 50-week moving averages. Artificial intelligence sentiment catalyzed a sharp upward finish across major equities. The S&P 500 successfully reclaimed the 7,300 level during the session.",
+          "gloss": "inflation",
           "links": [
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamlQejdwSk13ZzdmUDBWRlVITi1WNmFQTEVWcF9QRDRFZ0YwYXJuV3BOMDl2UnBMQlFxSXZOSHpGOFhNZGhTZFh6YXB1SjNnUGtGQXQxWHV4cTItU3RJNzRMcTRSb1phUlRvOTJ6YXVTRkd6dHg3SndoSVB1OHlfcm5GTzJZdUVJR21aWDl1T1N4SlNKRlJhSktFXzU?oc=5",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qT2Z3R0ZmeHItNnlRZUJzWmUtVHJka1l4X05iOEhMMWpaUHBNS1Z2Z0VHcy1EMWlhY0traEZhX2tidEJDWFZKdWZsM0VYVWxmZWdiLVJLVkpkdC1lOXBQaWdLckg0TTMySUYyTQ?oc=5"
+            "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQnUzbnU5X2wyWFEyUUJ6bHB0VVFtNERBTzZDaklSaDEwa3hoT0E0ZVdncUgxQnJsQkx3a00xU1E3TVVBZW1lYnhMS20wUHR2SDF4dFhQODBTVUwwNmxqcE1mZkpGOUFnMl9tbzJDRlNHakRvQlk2bjdSYkc2Nk1mYnotUDR4MDFMSmNaaW9MTnFYaklWLVNzYlctRTRySS1rREJnWTk5RndwWjJaUFp1dnhZUk12OVcxaktCNDJZOUZ3bEJHUUdpd0NTTjRvMXVK?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE84d1dtUmJRcm50U3NMcjFWQ2ZsM0Ewdzk5SEp1MVg5V09EU2dmM2gtMTUzV2xMbHJqdXpObWNvYlBMeGFHNXNOcm4xTXlOS3hzX3cxallWc3paU0luQmlaTVpFNlBoaWo4WXV0OE9rYTJXdVNoeGVtVk5IeWhFRnc?oc=5",
+            "https://news.google.com/rss/articles/CbmiqgFBVV95cUxOVWVHYTdrRkhnX1k3bk5ic3hiQ3pEMzdBTVl6enhfMGZxQWVQdzhpOU9ENzBZVDQzbTBiUnNQVXE0NUN3V0U0RUFZZXc2SmpnTHBtMjY4ZXVHVVF2Y0ZYal84cDBMZTRwd1QzaVpoaHY3Tmt2M2RxdzVVb21iUml3bHI1ZE9HeVpiZW13NVh4eEJnbXJOWmk0b1BVeU1SZFA1c1dNVjVFWTF5Zw?oc=5"
           ]
         },
         {
-          "t": "Global Commodity Prices Rise on Weather and Supply Shifts",
-          "src": "Nasdaq",
-          "b": "Cocoa prices soared because dry conditions hit West Africa. Coffee prices jumped when experts expected fewer exports from Brazil. Sugar prices moved higher because India might send more sugar abroad.",
-          "i": "Cocoa prices surged due to dry weather across West Africa. Coffee futures climbed on expectations of reduced shipments from Brazil. Sugar prices found support from potential increases in exports originating from India.",
-          "a": "Cocoa futures rallied aggressively driven by precipitation deficits in West Africa. Coffee valuations strengthened on downward revisions to Brazilian export projections. Sugar quotes edged higher on anticipated shifts in Indian trade volumes.",
+          "t": "Federal Reserve Leadership Comments",
+          "src": "The Washington Post",
+          "b": "Donald Trump stated that he would like to fire Lisa Cook. Lisa Cook serves as a governor at the Federal Reserve, which is the central bank of the United States. The central bank sets monetary policy and oversees the financial system. The comments focus attention on the leadership of the central bank. The report emerged from Washington coverage.",
+          "i": "Donald Trump stated a desire to remove Lisa Cook from her post. Lisa Cook currently serves as a governor at the Federal Reserve. The central bank operates independently to manage monetary policy and interest rates. Markets digested the political commentary regarding the leadership structure of the Federal Reserve. The remarks were detailed in Washington reporting.",
+          "a": "Donald Trump articulated an intention to dismiss Federal Reserve governor Lisa Cook. The prospective challenge to central bank independence introduces headline risk regarding monetary authority governance. Market participants monitored the institutional friction surrounding Federal Reserve leadership. The statements surfaced via political reporting from Washington.",
           "links": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa213YTVrb09MNGxQUzJ2cEhJelRVb1ZIMVdDQlIxYlloendZRlR1dHA1R0FTRXpUSnd1a1NPeDk0dGItbEZXa1hmcVhfaUlkeHUzSGxIX21kMU9aeGRvaXc4RnlrbnVlU2lralhvbEFJVG1YeXdjak9LbW01N19tNkNTNHJBbWYtNzQwSw?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0NZcGtrR292dVBxUTJTYzZhTUU1bTEyRTNXbjdtQ1djSGVsZWZlTEhEeXdkcWl1a1FuNmtPTDVUMVZfZkZvdTMyQm9tUkZuNHJOR2R5elpDeGxudWt3ZW0yYXBsblJJNXhZelZnVVJ5bUtfdEd6Sk43NUtYd1IzTndxNFhQMnk0bUktQ1N4QXk?oc=5",
-            "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU12WUNDUE5uXzRkVGFOXzhURzVYN3RUTzE1MUFRWXRLUEd2a0xyRGQ2eXFYNzgxeFpCbHUwZ2tOaTJwUERJbUhBTkZlV1ZNWElhUmtocG5iNTJ6ZmstRlNlVTFkVG02YVVYVmhvVzlhRC11c1UxemM5Y3J0bmUzRVlR?oc=5"
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "There is no political news in the current market reports.",
-        "i": "The provided market summaries contain no political updates.",
-        "a": "No sovereign or legislative developments appear in the source feed."
+        "b": "Political discussions target the leadership of the Federal Reserve. Public figures debate the stability of key financial institutions. Officials comment on regulatory roles.",
+        "i": "Political friction targets Federal Reserve governance as figures challenge central bank positions. Debates centre on institutional independence and regulatory oversight. Observers track the implications for monetary authority leadership.",
+        "a": "Executive commentary targeting Federal Reserve board composition challenges traditional central bank autonomy norms. Institutional friction between political actors and monetary authorities frames regulatory expectations. Analysts evaluate the governance precedents established by potential challenges to governor tenures."
       },
       "timeline": [
         [
-          "18 Dec",
-          "Cocoa prices jump due to dry conditions in West Africa"
+          "18 Dec 2025",
+          "S&P 500 and Nasdaq Composite recorded strongest three-day gains since April 2025."
         ],
         [
-          "18 Dec",
-          "Nike plans hiring freezes and travel cuts amid weak sales"
+          "18 Dec 2026",
+          "Donald Trump stated desire to fire Federal Reserve governor Lisa Cook."
         ],
         [
-          "18 Dec",
-          "Sugar prices receive support from possible Indian import changes"
+          "18 Dec 2026",
+          "S&P 500 reclaimed the 7,300 level amid stock market surge."
         ]
       ]
     },
     "United Kingdom": {
       "iso3": "GBR",
       "label": "United Kingdom",
-      "sub": "Pound movements and rate hike expectations",
+      "sub": "Pound falls as rate cut expectations fade",
       "ind": [],
       "stories": [
         {
-          "t": "Pound fluctuates against the dollar",
-          "src": "FXStreet",
-          "b": "The pound is the official currency used in the UK. On Friday, the exchange rate for the pound against the US dollar crossed above the 1.2800 mark multiple times. It then dropped back below that level before the end of the session.",
-          "i": "The exchange rate for <span class='term' data-t='inflation'>Sterling</span> against the US dollar moved above the 1.2800 threshold on Friday. Prices subsequently retreated below this marker during the trading session.",
-          "a": "The spot pair breached the 1.2800 handle multiple times on Friday before mean-reverting below the threshold. Intraday price action reflects persistent resistance at the upper bound of the recent range.",
-          "gloss": "inflation",
+          "t": "Pound Falls on Diminishing Rate Expectations",
+          "src": "Briefs Finance",
+          "b": "The British currency, known as the pound, dropped in value today. This happened because traders expect interest rates to stay higher for longer. Central banks set interest rates, which are like the cost of borrowing money. When rate cuts look less likely, the currency often falls. The currency reacted to shifting expectations about monetary policy decisions.",
+          "i": "The British currency declined against major counterparts as market participants reduced expectations for monetary easing. The central bank faces sticky pricing pressures that delay policy shifts. Fixed-income investors priced out earlier reductions in borrowing costs. The resulting yield differentials weighed on the sterling.",
+          "a": "Sterling experienced downward pressure as rate-cut bets receded following recent macroeconomic data releases. The implied path of the policy rate repriced higher, compressing asset valuations across the currency complex. Market participants recalibrated duration exposure as central bank optionality narrowed. The resultant shift in short-term interest rate expectations drove the spot rate lower.",
           "links": [
-            "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOak5ZSjNfTmlfTFltT0VhOEs2ZkVnRUM2aGNtYUlpR280dDJSOXBHUXVSNnVwZmNqZ1RwdWVzVmIyTHdjbV9sQmpBNEhadTdlOVV0bVVoSEhodFJXRkVUcEZmaXBBdC03Si1ILVJtOXBUcGp2Smx3VnJoY1RDR09YTlMtU04xMGp0ZWJmQnpyb1c2SXY5ZkhqZDlUbzRNV3JIYkJHVThnVklsaFozX3ZGOERaYjUzNUdEdlNCdTJ1OHFPRlI3QXNWemhPcGU3c2Y4MDN4RTh5TFoycFNyalZKTEpxT1hBdw?oc=5"
-          ]
-        },
-        {
-          "t": "Forecasters revise central bank expectations",
-          "src": "BigGo Finance",
-          "b": "The Bank of England is the central institution that manages the nation's money supply and interest rates. Forecasters at Goldman Sachs and Citigroup changed their expectations. They pushed the timing of the next interest rate increase back to February.",
-          "i": "The Bank of England faces revised forecasts from major financial institutions regarding monetary policy tightening. Goldman Sachs and Citigroup moved their projections for the next rate increase to February.",
-          "a": "Institutional forecasters including Goldman Sachs and Citigroup adjusted their monetary policy schedules. The projected timing for the next Bank of England rate hike moved outward to February.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTE11aFRTOGdnSG1OS0NpNkt1SkRleDlJZ09NNzdKcmNHXzBFVE8xcURUMTZ5bUwtaG9vbnNzR3VaQUd4RG1qZmxFUjRvLU9pQWktbVhod0szV3h3RkEyOTFKREZhaFlvZUp5WjY3b2F0Wkc5dTR2X1E?oc=5"
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdzV2MU9JMXZ5QlBveVdCRVBwYlhOeWhBWm1ZMm0tY0YwUTMzRnF4Z1REdXdOLWV2al8xNloyVm1TdHFBR3JFOUI0b2ppdjlUWWZWNXpvT0JhVlRYZ2ZncWxIdm5BM0d1eURmWm9oUThid3o1WURldWcwcjRpNW9lRGp1ejg1elA1c3dXYW9PMUtxZw?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Political updates for the United Kingdom are not available in today's news feeds.",
-        "i": "No political developments for the United Kingdom were reported in the current briefing sources.",
-        "a": "Source data contains no political developments or policy announcements for the United Kingdom jurisdiction."
+        "b": "No political updates are available in the current reports.",
+        "i": "No political updates are available in the current reports.",
+        "a": "No political updates are available in the current reports."
       },
       "timeline": [
         [
-          "18 Dec",
-          "Forecasters push the next Bank of England rate hike back to February."
+          "18 Dec 2026",
+          "The pound drops as market expectations for rate cuts fade."
         ]
       ]
     },
     "Germany": {
       "iso3": "DEU",
       "label": "Germany",
-      "sub": "German stocks rise as Bundesbank forecasts 2027 inflation",
+      "sub": "German stocks gain and Bundesbank forecasts 2027 outlook",
       "ind": [],
       "stories": [
         {
-          "t": "DAX Index Climbs at Market Close",
-          "src": "Investing.com · marketscreener.com · Newsquawk",
-          "b": "The DAX is an index, which is a group of important company shares tracked together to show how the stock market is doing. The DAX index climbed by 1.21% to close at 25,479 points. Frankfurt stocks extended their previous day's recovery and posted a weekly gain. European markets finished higher overall following strong US markets.",
-          "i": "The DAX rose by 1.21% to close at 25,479 points. Frankfurt equities extended their previous day's recovery and recorded a weekly gain. European markets finished higher overall, supported by strong US markets.",
-          "a": "The DAX 40 advanced 1.21% to settle at 25,479, extending the previous session's recovery and securing a positive weekly return. Regional indices tracked positive momentum from US equities, with the Euro Stoxx 50 closing 1.12% higher at 6,119.",
+          "t": "DAX Index Climbs Higher",
+          "src": "AD HOC NEWS · marketscreener.com",
+          "b": "The DAX index is a group of major company shares traded on the stock exchange in Germany. Shares are small pieces of ownership in a business. The DAX closed 1.15% higher at 25,464.88 points. Strong markets in the United States helped push the DAX up. Frankfurt stocks extended their previous recovery and posted a weekly gain.",
+          "i": "The DAX index closed 1.15% higher at 25,464.88. Strength in US markets supported the upward move in Frankfurt. European stocks slipped alongside US futures earlier, but buyers stepped in. The DAX extended its previous day recovery and posted a weekly gain.",
+          "a": "The DAX closed up 1.15% at 25,464.88, tracking US market strength. Dip buyers absorbed earlier weakness as European equities slipped alongside US futures. Price action extended the previous session's recovery, locking in a weekly gain for Frankfurt stocks.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0NOUFlBLTNWYXlqS19mUndqZ2xnRkRBUURjQW5qX01jLU95QTlKNkpDZzVkdmxiMXZYMjQ2YlZWbGlRT0NWM0NNQlEtR2ttWW90eURrOERxcmdvN2dlckVhZkQyVGFSRlN3c3RHLU5aRkpLajd2TzB3R3FORTBHWFdmajNRWUI1eVJwN1MzSmdudzUzSnd5eU1jZTh3eU13SVN4N2FmMmpDTEU?oc=5",
-            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQWlNeVF3aWx2SllhZTI4VFJwTEFKeVBaNFNYUzZDTHF5WDRZd1ZOTk1DUktwNUNab1pWandYRDZNMnB0RjBNT2VjZDhfcVd2aXBueloxN0hSZTQ5bnZrcGxvUkt5MTlXUTNLcGZUMVhUTU9qSEI3WTVCWFRXY21mN25XTG91Mzc4RUw5UEN5SkpFb1h5WERZbDdTSG90MkU2RktETE50ZTdVdEJzcWNuRmhFS3pZVG12S1R2SU5iLTB5ZGVzX0ZUZQ?oc=5",
-            "https://news.google.com/rss/articles/CBMipAJBVV95cUxOcXd0TXptNDRiSXFJVWNzTmR3N3FHMzRmUENFeXRFWk5wM0xtRFZ3YWlydHFNRzBSeUFoNzhaQ0JjVkl5T2ZBZjR0RjVFaW1hVWRZUUQxMWxtY2xNNFZKTTh0RnIwTEhiSjY5UlIxanJGeEJqOTZtZ0Mwd2thajRSODk5aXRUWkVlblJvVW5LZkpkNjcyOEF5M3E0bVRDT0xsYlg5WXNnbWZJUVQtUGdrdk5UdlBpRnUxMEhNMTUwNmE5TEt4dFlxWEt4ZDlfemVncmJPZTZhREFBUkNMa0F2aS1BOHhfQTc2eDdUdGpGRHpRNl9KVVJMX0JZSnYwWGJjZGdlc0lzVGVIampMa09PWmdZVXU3SUZSS1RXWUNPeDlTNXMy?oc=5"
+            "https://news.google.com/rss/articles/CBMixAFBVV95cUxOal8wdElqMUxWc3BXMmZscFhzR2tYY290SVhzSWxPN3M1ckJxYkU5aktfTGRCVU0wYUhIQ2ZoaklETUkydUlpOVVsS3Vqd0xZRVFfZ3ZjSG9zSUFJWjNvaEd2OG1sbUVaMUFUZV9acWVNQi1TdDJzTEdaWGVHenp0ZW1KUmczb3QwRVZETWcySWEwaDNXNzhQY1RxTFhTS0otLVhrMnhVVDZtMk5uVmlvN2ZBYg?oc=5",
+            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQWlNeVF3aWx2SllhZTI4VFJwTEFKeVBaNFNYUzZDTHF5WDRZd1ZOTk1DUktwNUNab1pWandYRDZNMnB0RjBNT2VjZDhfcVd2aXBueloxN0hSZTQ5bnZrcGxvUkt5MTlXUTNLcGZUMVhUTU9qSEI3WTVCWFRXY21mN25XTG91Mzc4RUw5UEN5SkpFb1h5WERZbDdTSG90MkU2RktETE50ZTdVdEJzcWNuRmhFS3pZVG12S1R2SU5iLTB5ZGVzX0ZUZQ?oc=5"
           ]
         },
         {
-          "t": "Bundesbank Forecasts Economic Upswing and Rising Inflation",
-          "src": "UA.NEWS · Anadolu Ajansı",
-          "b": "The Bundesbank is the central bank of Germany, which manages the country's money and banking system. The Bundesbank forecasts that <span class='term' data-t='inflation'>inflation</span> in Germany will reach 3.2% in the year 2027. Officials state that the German economy is in an upswing, though deficits are also expected to rise.",
-          "i": "The Bundesbank forecasts that <span class='term' data-t='inflation'>inflation</span> in Germany will hit 3.2% in 2027. Officials note that the German economy is currently in an upswing. Fiscal deficits are projected to increase alongside these economic developments.",
-          "a": "The Bundesbank projects <span class='term' data-t='inflation'>inflation</span> to print at 3.2% in 2027. Policymakers characterize the domestic economy as being in an upswing while simultaneously forecasting widening budget deficits.",
+          "t": "Bundesbank Releases Outlook",
+          "src": "Pamfleti · UA.NEWS · marketscreener.com",
+          "b": "The Bundesbank is the central bank of Germany, which manages the country's money supply and financial system. It stated that Germany is emerging from a multi-year crisis. The central bank also forecasts 3.2% inflation in Germany in 2027. Inflation means that prices for goods and services go up over time. German consumer sentiment is expected to worsen.",
+          "i": "The Bundesbank announced that Germany is emerging from a multi-year crisis. The central bank forecasts <span class='term' data-t='inflation'>inflation</span> of 3.2% in Germany for 2027. Consumer sentiment in Germany is expected to worsen despite the wider economic recovery.",
+          "a": "The Bundesbank noted that Germany is emerging from a multi-year crisis. Projections from the central bank put 2027 <span class='term' data-t='inflation'>inflation</span> at 3.2%. Concurrently, German consumer sentiment is expected to worsen.",
           "gloss": "inflation",
           "links": [
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdUdfZjVFNkgyZk9oMS1DYmhtZG5HZy1rdFZCZkhJYU9PZVhZVjNOcnpxZUp6R2o1cDZnbFZ1Q1U2Ny02eklGX1BoODJfeEpFNGJPVWZGSG5GMEF2Q2hfSDBWemdUTVc3WUFGU0k2NlVkeG1qbzdWSU1aVEpGZzZxZnc3TXFtVVloYU1VN0xvT1BTMDNKUTRBbHpEcno?oc=5",
             "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2xlSk9rSXlKZWMzcHRZS2cyZE05TE1SYWVYczRVT01TT3cwWHFlMUw4RU5rX0hkNnlBTjlkTmwzUlNJMW55RjhiYWNhU2ZLSTFhLW5tUHk4YWdvalNFVnlKa2Q3dkJTRDdpbm01OFZfRnF3cHdmTzVhY2RuV19FVkFWU21MTUNRbzlZN1Jna255RlpYT2ZEVTNOTzdzSGw4d0o0RXJlOVY?oc=5",
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTEYtVHFSbnQ0SE5DeVVoSUNuZGNZa2NyMHhaaEZJdDNYTmxwd0FHZi10YUdqeTRTeE1BS055MEF5NUJzMzhTZWtFUS11MVdqSHkwRkw5NkdXOHN6d24tWktUUDdxLTNRN2tOaV9NSEtsQ2sxaWFBTGVvZzBIRmhOaS1iWGNySU1NcHJxLTNXdUpKal9TQ19EMC11Z3dYNWRsSEE4eWQ3REtvNm11UkloZF8xSktWYTBScUE?oc=5"
+            "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUQ5ekJ3VlIzQ3pLd1BwOEdaT24tYTc2V0pHdVl3S0NlYmdXYVVZd2ZZeU13dkdDY2NkemZuSVZ6MXBXbXFPelZjbjBmeHZYYWoyRklmVkFsYkdYOFpPYnFkNjRqZ20yWF9fSzVadmV3U1RmVGdWbTdwVW40VnBTaXBic0tGSGJXYXpEV1VxZDZORThDOHN4d19zMW0xSHlWcV9iU215MXh2U2EzemVGYUhPcmU?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "German economic institutions report that consumer sentiment is expected to worsen. The Bundesbank published forecasts covering economic growth, deficits, and price changes for 2027. Financial markets responded with the DAX index climbing 1.21% to close at 25,479 points.",
-        "i": "German authorities report that consumer sentiment is expected to worsen. The Bundesbank released projections anticipating higher budget deficits and 3.2% inflation in 2027. Equity markets reacted positively, pushing the DAX 40 up 1.21% to 25,479 at the close.",
-        "a": "German consumer sentiment is projected to deteriorate as the central bank updates its macroeconomic outlook. The Bundesbank projects 2027 inflation at 3.2% alongside an economic upswing and expanding fiscal deficits. Equity benchmarks advanced in tandem with broader European and US closes, with the DAX finishing at 25,479."
+        "b": "No political updates are mentioned in the sources for Germany today.",
+        "i": "No political updates are mentioned in the sources for Germany today.",
+        "a": "No political updates are mentioned in the sources for Germany today."
       },
       "timeline": [
         [
           "18 Dec 2026",
-          "The Bundesbank forecasts 3.2% inflation in Germany for 2027."
+          "The DAX index closes 1.15% higher at 25,464.88 points."
         ],
         [
           "18 Dec 2026",
-          "The DAX index closes 1.21% higher at 25,479 points."
+          "The Bundesbank forecasts 3.2% inflation in Germany in 2027."
         ]
       ]
     },
     "Japan": {
       "iso3": "JPN",
       "label": "Japan",
-      "sub": "Bank of Japan raises interest rates to 1.5%",
+      "sub": "Bank of Japan raises rates to a 31-year high",
       "ind": [],
       "stories": [
         {
-          "t": "Bank of Japan lifts benchmark rate to 1.5%",
-          "src": "TradingPedia · TradingView",
-          "b": "The Bank of Japan is the country's central bank, which is the main official institution that manages the money supply and sets borrowing costs. This bank raised its main interest rate to 1.5%. Interest is the cost of borrowing money. This move pushed borrowing costs to their highest level in 31 years. Domestic inflation supported this decision by the central bank.",
-          "i": "The Bank of Japan lifted its benchmark interest rate to 1.5%. This adjustment brings borrowing costs to a 31-year high. Domestic <span class='term' data-t='inflation'>inflation</span> figures supported the policy tightening decision by policymakers. The currency strengthened against other major currencies following the announcement.",
-          "a": "The Bank of Japan delivered a rate hike to 1.5%, establishing a 31-year peak for domestic borrowing costs. Sustained <span class='term' data-t='inflation'>inflation</span> metrics validated the policy shift, prompting an immediate appreciation in the currency. Global monetary tightening cycles continue to influence cross-asset valuations following the decision.",
-          "gloss": "inflation",
+          "t": "Bank of Japan raises rates as currency struggles",
+          "src": "FXStreet · Bloomberg.com",
+          "b": "The Bank of Japan is the central bank, which is the official group that manages a nation's money supply and interest rates. The Bank of Japan raised its interest rates to a 31-year high. Interest rates are like the cost of borrowing money. The Japanese yen fell in value despite this increase. The dollar-yen exchange rate rose into the 161-yen range.",
+          "i": "The Bank of Japan lifted borrowing costs to a 31-year high. The Japanese yen weakened against the dollar despite the policy tightening. The USD/JPY pair climbed into the 161-yen range. Persistent dollar strength weighed on the Japanese currency alongside a hawkish Federal Reserve.",
+          "a": "The Bank of Japan pushed rates to a 31-year high, yet the domestic currency depreciated past the 161 threshold against the dollar. The persistent divergence against a hawkish Federal Reserve overwhelmed the tightening impulse. Markets are now pricing a much tougher trajectory for policymakers attempting to defend the currency via rate hikes.",
           "links": [
-            "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWI4Vk02dEVxdWJuVWcwa1NFelMwblFqVGlnSGhkTHRPNE5ZdWJzYWlSd0pqLWpRMjk1LVA3ZW9CNWUxTHJzRE01RWtGMk1mR19ZSGVJTUY5Q0ZodDlRbHMzWHp1VVVwa2RGaVhsRjZ0d3JzdDg0T21tc2JWTjBsSEc4NW1QUWNOTXBMcUdPd3h6djlRaE5jbWJVNTdvZw?oc=5",
-            "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVVFLcEpIQ0dSdVp2SUNqak1GV3hYTkRxUE1lYTFHMzlvdVRnZmdGRGY4VFdxc2d3RE1XbVNfN0JBRmx2TkhhTGdvbE5kOFlBWEF0N3dsVngxcFVxUmJJQmJSZ0wtcVhOaXJJbFQ0VTZHeDNkWERyYTJXTVdhMnJ0bkwyaWtpQmk1enN1UUV4b0NOSmxqOWRWdS1iVGtwX0wwMVlWd3hMN3RPZUlybnFhYTdqcjNDQzJEZ1NPanZIU3otRF8xWkpURktkcmZFRFhEZHBXLTNYVW5pbTJiV1Q2UA?oc=5"
-          ]
-        },
-        {
-          "t": "Japanese equities advance as regional markets react to monetary shift",
-          "src": "Global Banking & Finance Review · Investing.com",
-          "b": "Asian stock markets rose despite concerns over artificial intelligence. Japanese shares finished the trading day higher. The Nikkei 225 index gained 1.14%. An index is a group of stocks tracked together to measure the performance of a market.",
-          "i": "Asian equities advanced despite ongoing concerns surrounding artificial intelligence investments. Japanese stocks finished higher at the close of trade. The Nikkei 225 index gained 1.14% over the session.",
-          "a": "Asian equities registered gains despite sector-specific headwinds in artificial intelligence. Japanese indices followed the regional trend higher. The Nikkei 225 closed up 1.14% following the central bank announcements.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeHBLczY4dWdOU3RPc2xuZ0pMQzFha3MzcURJdWpOSUJzOFU5dHVfUHFFY3BYZEZXb0V0R0xzeHJXYWJLZG5nb1lCWUhubTNEN2RyQUVUUHNoYks4RFRYYWpFV21kc2Q2ZkIyRmtFd3NjOW1sdFdhT3pfWW5ROGlwQ0dHV2VYNWNjZElQUU9abw?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHJadlZtYVJZSm15Sl85Q19qVF9faTc5VWFnYmh2ZnRqTmdRbHhBZXk2d2VCNk5QZ0NwNHpxdUMyZWdjUXBTY0R0SkFSRVdoeDJNbTNnem5lZnM5QjQwRmU1MU9MOElsNU1jekt0RkNVOEFobEdETHgtWHpIZVdCVDdZa3ZPUzJGRXM5UUVqZDVSWi1KLTVpaXpYV2FUWUtQVEx0Z1JXVXlsemlQV3htdFF3?oc=5"
+            "https://news.google.com/rss/articles/CBMimgFBVV95cUxOei1qNThuWEUwQU9xQW1xMWVhUnNJNUljNGhJUk5XSFY1LUluV3FvLUpxeHh3SEpiNEJ1aWl3MVhCRm8tTFB5emhib2tTVFc4Q3RFeGszTlhpQjRrNnp3a25STDFPanhSLXdxU0p3S3Q4S3A4WTdZMFM4Y3ZsOXZBalBmc2h1QVVsc3hKeUpHN1MweUtOejlUbmdn?oc=5",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Japan overhauled its defense strategy with new policy documents. Prime Minister officials and lawmakers reviewed security measures. The government announced changes to military plans.",
-        "i": "Japan implemented a comprehensive overhaul of its defense strategy. Policymakers published official details regarding the security shift. State officials coordinated the defense updates alongside monetary announcements.",
-        "a": "Japan executed a structural overhaul of its defense strategy across multiple policy domains. State authorities released core implementation details for the security pivot. Strategic planners aligned the defense modifications with concurrent fiscal and monetary adjustments."
+        "b": "A Pentagon official described Japan's defense strategy overhaul as a step in the right direction.",
+        "i": "A Pentagon official called Japan's defense strategy overhaul a step in the right direction.",
+        "a": "A Pentagon official categorized Japan's defense strategy overhaul as a step in the right direction."
       },
       "timeline": [
         [
           "18 Dec",
-          "Bank of Japan raises interest rates to 1.5%"
+          "Bank of Japan raises interest rates to a 31-year high"
         ]
       ]
     },
     "China": {
       "iso3": "CHN",
       "label": "China",
-      "sub": "Yuan measures, property developer bonds, and land bids",
+      "sub": "Major bank investments, gaming revenue highs, and corporate stakes",
       "ind": [],
       "stories": [
         {
-          "t": "China Pushes Yuan Measures and PBOC Fix",
-          "src": "IDNFinancials · TradingPedia · Reuters",
-          "b": "China rolled out six measures to strengthen the global role of its currency, known as the yuan. The People's Bank of China nudged the yuan fix stronger before the trading session began. This currency is also called the renminbi. The measures aim to expand the use of the yuan worldwide.",
-          "i": "China introduced six measures to promote the global use of the yuan. The People's Bank of China nudged the <span class='term' data-t='inflation'>yuan</span> fix stronger ahead of the trading session. These steps seek to build out the currency's footprint in international transactions. Authorities are pushing these rules as part of a renewed effort amid geopolitical shifts.",
-          "a": "China implemented six targeted measures designed to enhance the international utility and global footprint of the yuan. The People's Bank of China set a stronger yuan fix ahead of the open. These steps align with Beijing's broader push to capture <span class='term' data-t='carry'>carry</span> and transactional volume advantages from ongoing geopolitical friction.",
-          "gloss": "inflation",
+          "t": "Agricultural Bank and ICBC Fund Internet Investment",
+          "src": "BigGo Finance",
+          "b": "The Agricultural Bank of China and ICBC are putting a combined 15 billion yuan into the China Internet Investment Fund. These are two of the country's biggest lenders. Putting money into a fund means providing cash to back a group of projects or companies. The investment aims to support the internet sector.",
+          "i": "The Agricultural Bank of China and ICBC are injecting a combined 15 billion yuan into the China Internet Investment Fund. Major state-backed institutions are channeling liquidity directly into targeted digital technology vehicles. This mechanism supports strategic sector development through institutional capital allocation.",
+          "a": "The Agricultural Bank of China and ICBC deployed a combined 15 billion yuan into the China Internet Investment Fund. This state-directed liquidity injection alters asset distribution within domestic tech equity structures. The transmission channel relies on state-owned balance sheets to underwrite structural sector investments.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1FPRkRoZjRjZjlJN3lpUmhWa0psNjh3ejNKeXc5LUhCMnNvOE80bzRQcTdTdEl0YUJFa1pheXpCMHJmb1lhNVM3amVjajE1NnlVRWU0VkhPdDJrMXpkMzEtbDdMTWNvRHhsNVdhSnN0SFNzOVRMSV8zZHlJZHFGaTVoYkFTcmc3cXpMWElUa3VLNXcyUFFjMGlORklpblBtcHpj?oc=5",
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVlSMHBSbUJJUUdGRVdha3h6OWt0anFENVZfRGpfZng3UlNKS0QzbTVJa2o3TjNCZ0VjWFh2Um1mRjhDcm85NlFoOEg5al9rdmdQM2g1YThrMU9xckowQU0zR3pyZWQyc2hkcVUwQmxrd2FvbFBaRG1GUi1TNFdWNEZ0RWdLcFJ0SEF0cmV1MnU1N1k5TDBVWGo1cw?oc=5",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5"
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UMXd4OXVUcWQwZzVHVGlLQklfMkRRZ1RUTzZoOUZSdHJjbUNOQUt0VkFuVHhMVkVTU1FJekJrZHdtcURFWUdKQV96Q21pQW5raGV2MkZjQkdUYjAzTkNubUJ3OVpFcExvWmNBZm5TRHRFbFJHbnc?oc=5"
           ]
         },
         {
-          "t": "Property Stocks Fall as Bond Rules Relax",
-          "src": "Moomoo",
-          "b": "Mainland China property stocks extended afternoon losses on the exchange. Stock exchanges relaxed use-of-proceeds rules for developer bond issuances. Market pricing suggests further divergence among developers. Developers face different financial paths under these new rules.",
-          "i": "Mainland China property stocks extended afternoon losses following regulatory adjustments. Exchanges relaxed use-of-proceeds rules for developer <span class='term' data-t='gilt'>bond</span> issuances. Market pricing indicates a widening divergence in health among individual developers. Equity markets reacted negatively to the altered fundraising terms.",
-          "a": "Mainland China property equities extended their afternoon decline after exchanges relaxed use-of-proceeds constraints for developer bond issuances. Market pricing reflects an increasing dispersion in credit risk and operational divergence across developers. These regulatory adjustments alter corporate liquidity management channels.",
-          "gloss": "gilt",
+          "t": "China Gaming Sector Reaches Record Revenue in 2026",
+          "src": "Inven Global",
+          "b": "China's gaming market reached a record 371.42 billion yuan in 2026. Overseas revenue grew to $23.72 billion. Total earnings combine domestic sales and money made abroad. Game sales measure how much money consumers spend on software and in-game items.",
+          "i": "China's gaming market hit a record 371.42 billion yuan in 2026. Overseas revenue climbed to $23.72 billion. International expansion generated a major share of total industry growth alongside domestic consumption.",
+          "a": "Domestic gaming turnover reached 371.42 billion yuan in 2026. Foreign markets contributed $23.72 billion in export revenue. This divergence underscores the growing weight of external monetization channels for domestic studios.",
           "links": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcFFtVUxueGZkNXFOaHV6WjJNYmI0WUtPdEFBMW1PUVZ4bjJSODl0ZGFSSTBlNGctaDRPXzJONGpxUUpSNTZVMWdvT0hGcl9KMHFIeE00Y09Na200bUk4clBlUzZvOUdVY1I4NXpfdU05WHBxc3dvODJZZS1tblFtUVZCTjBHc2tGcDd6b2MzQ2NjVWhCa09hZGxlc0hGNHlxNWpITVUwUHFIOFZsT1htMnQyZGI?oc=5"
-          ]
-        },
-        {
-          "t": "Yuexiu Sets Land Record in Guangzhou",
-          "src": "Gasgoo · 36Kr",
-          "b": "Yuexiu secured a residential land parcel in Guangzhou Huangpu Yuzhu with a bid of 1.905 billion yuan. This bid broke the local floor price record. Real estate buyers in other sectors are calculating depreciation costs on commuter cars and near-new electric vehicles.",
-          "i": "Yuexiu secured the Guangzhou Huangpu Yuzhu residential land parcel with a 1.905 billion yuan bid. This transaction broke the local floor price record. Meanwhile, car buyers across the country are calculating depreciation costs on 30,000-yuan commuter cars, discontinued classics, and near-new electric vehicles.",
-          "a": "Yuexiu acquired the Guangzhou Huangpu Yuzhu residential land parcel for 1.905 billion yuan, establishing a new local floor price record. Concurrently, broader consumer asset calculations emerged as car buyers priced depreciation across 30,000-yuan commuter cars, discontinued classics, and bargain-hunting near-new electric vehicles.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMGFlQjcySDhVV1Jqc2FIQ3VYOHVIRTdSZEVhT0NSaW1yMG8yclZidVRIVnNtLU1uT3NqR3dXWWRIYkRWMmhjb05CWThRMjJ4QlN6ZElGZnZqSUF2eURKakhiUFkwRWVHREJhYzJnUUhDbFowOU9TcXQ5akpSZktCYmllSzg4cnFGalBRemJ3QUV4Rnh0SkU2Q0xLU3RZUm4yX0RRMVZ2Ti0zMEtnZUF3dml4NW9idHVOUWx1NEx1UjhTbXpTS29WUU5ZWEtidVdkN011UFNlNHB2TVBjcTBvOHF1ckhzQTFtMW9MTE8zRnlhdUV1QndqZE1xNk1UZWFiR0tDWW9hRmwtMU9TRUprWmFYV1VBQTQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sbXhyX3lLdC1XSEVadFhseWY5STN2U2g2YmZmcmtvYUdzZl8tQU5fUDBrUno1eHBZZ0RycllPY1RjMk9qNG1uTnRNVTFuTFo1Njln?oc=5"
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa2hNa09OSjhtX05CcmhMQldYY0hVWC1zcFFlRzJ0UHF4WlE4SUJMRTNxcVJnYlN6MmFVamZBR0dJVzFsdzlWSXZSQVJDX05yUkpPX2xUR19PUUwzdjR6ckNBNktiX3FGM2lDY29uaEtWNjdVLUZTRzBMY3pRQXhaYS1PbXFsTllCZnhUN2Z0U1Z3ODlVSGJKU1IydDAwWUJSQmRxRlMxOUFud2ViRkRTLWR2YmlOaVpRMWt3eWZjN2VFMUd3UUFiWENrZWJLdw?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "China rolled out six measures to expand the global use of the yuan. French-born giant pandas Yuan Dudu and Huan Lili returned safely to China. A five-star hotel launched a 329 yuan wine package.",
-        "i": "China implemented six measures to promote global yuan usage. French-born giant pandas Yuan Dudu and Huan Lili completed their return journey to China. A five-star hotel introduced a 329 yuan package granting unlimited access to Grand Cru wines.",
-        "a": "Beijing announced six policy measures aimed at strengthening the global architecture for yuan settlement. Giant pandas Yuan Dudu and Huan Lili returned to China from France. A domestic five-star hotel rolled out a 329 yuan promotion featuring Grand Cru selections."
+        "b": "Financial institutions made multi-billion yuan investments into tech funds and companies issued new announcements.",
+        "i": "State-backed lenders deployed significant capital into digital investment vehicles while firms issued corporate updates.",
+        "a": "Large-scale capital injections by state lenders and widespread corporate disclosures dominated market activity."
       },
       "timeline": [
         [
           "18 Dec 2026",
-          "PBOC nudges yuan fix stronger ahead of trading session"
+          "Over 40 Shanghai-listed companies issued a flurry of announcements on the evening of December 18."
         ]
       ]
     },
     "India": {
       "iso3": "IND",
       "label": "India",
-      "sub": "Sensex and Nifty recover early losses as PSU bank stocks rally",
+      "sub": "Central bank repo auction and share indices recovery",
       "ind": [],
       "stories": [
         {
-          "t": "State Bank of India and Public Sector Peers Gain on Foreign Investment Proposals",
-          "src": "TradingView",
-          "b": "State-controlled lenders saw their share values jump by up to 3.5% after officials proposed lifting the foreign direct investment ceiling to 49%. This means overseas entities can buy a larger stake in these domestic financial institutions. The State Bank of India joined the group of top performers on the Nifty index.",
-          "i": "Public sector bank shares surged by as much as 3.5% following a proposal to lift the foreign direct investment cap to 49%. This regulatory adjustment encourages greater overseas capital allocation into domestic lenders. State Bank of India emerged among the leading performers on the Nifty index.",
-          "a": "Public sector bank equities rallied up to 3.5% on the proposed foreign direct investment ceiling expansion to 49%. This policy adjustment widens the addressable pool for foreign portfolio inflows into state-owned lenders. State Bank of India materialized as a primary driver of the Nifty index advance.",
+          "t": "Stock indices break losing streak as shares rebound",
+          "src": "BW Businessworld · The Times of India",
+          "b": "The Sensex and the Nifty stock market indexes, which track the performance of major companies, stopped losing value. Shares in pharmacy, information technology, and banking led this recovery. The Sensex also moved nearly 1,300 points in minutes due to chaos.",
+          "i": "The Sensex and the Nifty halted their recent losing streak. Pharma, IT, and banking equities drove the broader recovery. Extreme intraday volatility saw the Sensex swing by nearly 1,300 points within minutes.",
+          "a": "Domestic benchmark indices snapped their downward trajectory led by beta-heavy sectors including IT, pharma, and banking. Intraday price action was heavily distorted by severe volatility, causing the Sensex to churn across a 1,300-point range in minutes.",
           "links": [
-            "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZDNpMTlhZ2tKaUJxaHE5ZWdkUnhJYUwtR2tjbl91a045aTdWazU0Z3QxY3lNZ2NhUmY2dVo2Z1I4cW5IVDBidFRFS0tjSEl4cFhMaWxxb1lJeXhRb3YtWW5UM3BjaDY3dy1RTnRkT2YweG9RRHdiVTd0b2dmem15M1JOUS1HSEZnY1NRcWw0NGtKbEh0Rmh5V19fcWJqUm44LVJtZHhXNEc3S2xBTWZVM0dYNDBOUm9XZXBBNlN3cVotcWM2Q2tGaXExR1h5dTF0T0ItWkZFYXZydkRvLV9BWGZ3SHVpeENlMEVB"
+            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3JiY1pLd09MX1R6dWszUUJvajBtZkxpOTNnMHIxV1FBOEw0OFpkbDJLblB0by1naHlsQUFQVHMzcWpwQVk3RXNydW9yZkpsaDItTUdVWVpkMDdXNTBqN0pJMTlBMjUxY3dERGgxSXRsNGZYNnlJTG4yVG9yM3hxZ1dZdFJFb0VFNy0xYXZ6bmxOQ3hodGdQMTVrSEFTMWJnT0lyQWdvZUhRRC1zczkyZVE1ZlFzVjYy?oc=5",
+            "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYloyaGdqbXhpUDI1OWNxSVVLREpZY3J0YTdZa2VlRWY5Ym44U0NMU2kzSFY4Si1Sb19IX3hOQVphSXZyX2Z6VGpzSVkzX3RFdThVaGxyUXR6MENLT3c3alFob3VKOTRLWEdvTVpKME02ekg4Sk9KU1BuYXpNRUlvODlUMUh0QzM3dmF4dkduX1B5dWFVS3htN3k0ZHkzeVNLZ210bExiakVGSFgtT0I5anFzYjVlOGJ5RXh4ZG5Gb1hlQWd1a2NkRDV5UGpCRTVucUsw0gHYAUFVX3lxTE5JU3FZSEtFUXFqOXowWjZxdXp0SlV0SGhPUHpqWm5HZUgxS3ZwSXA5MzVycWZBX21pdi0taG5RSC1nb0dqMUV5Q2RoVUtIYjZIbThGNVp0RlEzTm8yR1A1WklCM1lrT3lHOUNGNjFWTTA2Zy1ZTDZ0VkRXVGUzejJJX3lha2ttWnRwaGJndlJpWkNsSVJpUk9YMk1sLWNOdW15N2VCT24ybmNxUHdndEltM1JrREJYVmp0cHM4a29xQlZXN3o0Q2UxNi1EUnRkTVJKSjZtdmxYcw?oc=5"
           ]
         },
         {
-          "t": "Information Technology Shares Break Losing Streak Following Quarterly Results",
-          "src": "TradingView",
-          "b": "Information technology shares on the stock exchange broke a six-day downward run with a 1% gain. This turnaround followed financial updates from Accenture. Companies such as Tech Mahindra, Persistent Systems, and Coforge led the advance.",
-          "i": "The Nifty IT index terminated a six-day losing streak with a 1% advance. Sector sentiment reacted to the financial results released by Accenture. Tech Mahindra, Persistent Systems, and Coforge spearheaded the gains.",
-          "a": "The Nifty IT index halted a six-day retracement with a 1% recovery. The catalyst originated from the earnings release of Accenture. Tech Mahindra, Persistent Systems, and Coforge registered the primary sector momentum.",
+          "t": "Central bank schedules variable rate repo auction",
+          "src": "Reserve Bank of India",
+          "b": "The Reserve Bank of India announced a variable rate repo auction for 1,00,000 crore rupees. A repo is a transaction where banks borrow money from the central bank. This auction will last for 28 days and settle on January 18, 2027.",
+          "i": "The Reserve Bank of India scheduled a 28-day variable rate repo auction for 1,00,000 crore rupees. This liquidity management operation follows a review of current banking system conditions. The window opens on December 21, 2026, with a reversal date set for January 18, 2027.",
+          "a": "Liquidity management operations by the central bank include a notified 1,00,000 crore rupee variable rate repo auction with a 28-day tenor. The auction window opens on December 21, 2026, draining or supplying funds ahead of the January 18, 2027 reversal. This follows ongoing monitoring of frictional cash flows within the domestic banking sector.",
           "links": [
-            "https://news.google.com/rss/articles/CBMirgJBVV95cUxOVS1zamg2VzJsWTVsRlZ1X0Z0SHlkZFNYM2c3VzBfYUZvUnNpYmJXMGdkWnhPbXRxbVZHcUlCWVhYZDh1WEVjQmdGWXREbU1nWnpDcURvWERlbm1Ca2VFamtCUEY4Mk43Uzg2enJaZVJJZU9zY2EwTDEwZG0zTUp3REJwVlBQLWxNT05EMzBLd1RxZEp5dzJMWkZVWXB0bVBXRlU4MmhQT2NQSkJWSzJRaHpib1ZxZnVid015X2dxWk12emhRUE5fQnV3WWR3QWlMVnFWNlNCRDUzX05pUEl5RVJsa0RHejYzdWRhY09iVE13akFLM1NzeC1xOUoxS21xakdDZU8xYUJzYnNSTWg0RzVKRmhId1d5Y1Bydzh3TnF2ZWN0NU80SDZnWWpJQQ"
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224"
+          ]
+        },
+        {
+          "t": "State governments and federal body announce debt auctions",
+          "src": "Reserve Bank of India",
+          "b": "State governments offered to sell 36,550 crore rupees of stock through auctions. At the same time, the federal reserve bank planned to sell 23,000 crore rupees of treasury bills across 91-day, 182-day, and 364-day terms. Treasury bills are short-term loans bought by investors.",
+          "i": "State governments offered an aggregate 36,550 crore rupees of securities via auctions. Meanwhile, the central bank scheduled a 23,000 crore rupee issuance of 91-day, 182-day, and 364-day <span class='term' data-t='gilt'>treasury bills</span>. These debt sales absorb sovereign funding needs across varying tenors.",
+          "a": "Sub-sovereign borrowers tapped the market with an aggregate 36,550 crore rupee state government securities offering. Concurrently, the central bank scheduled a 23,000 crore rupee issuance across 91-day, 182-day, and 364-day sovereign paper. These issuance volumes test primary dealer appetite across the short-to-medium duration curve.",
+          "gloss": "gilt",
+          "links": [
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222"
           ]
         }
       ],
       "politics": {
-        "b": "The Central Board of Directors of the Reserve Bank of India held its six hundred twenty-sixth meeting in Shillong. Governor Shri Sanjay Malhotra led the discussions on global and domestic economic conditions.",
-        "i": "The Central Board of Directors of the Reserve Bank of India convened for its six hundred twenty-sixth meeting in Shillong. Governor Shri Sanjay Malhotra chaired the session reviewing domestic economic challenges and department activities.",
-        "a": "The Central Board of Directors of the Reserve Bank of India convened its six hundred twenty-sixth meeting in Shillong under Governor Shri Sanjay Malhotra. The board evaluated macroeconomic conditions and reviewed draft banking progress reports for 2025 to 2026."
+        "b": "The Monetary Policy Committee held its sixty-fourth meeting. Shri Sanjay Malhotra chaired this gathering of the committee.",
+        "i": "The Monetary Policy Committee convened its sixty-fourth meeting under the provisions of the Reserve Bank of India Act. Governor Shri Sanjay Malhotra chaired the proceedings.",
+        "a": "The Monetary Policy Committee completed its sixty-fourth statutory meeting under Section 45ZB of the Reserve Bank of India Act. Governor Shri Sanjay Malhotra chaired the committee alongside designated institutional members.",
+        "sources": {
+          "0": {
+            "outlet": "Reserve Bank of India",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+          }
+        }
       },
       "timeline": [
         [
-          "18 Dec 2026",
-          "The Reserve Bank of India conducted an underwriting auction for government securities."
+          "2 Dec 2026",
+          "The Monetary Policy Committee commenced its sixty-fourth meeting."
+        ],
+        [
+          "4 Dec 2026",
+          "The Monetary Policy Committee concluded its multi-day policy discussions."
+        ],
+        [
+          "11 Dec 2026",
+          "Foreign exchange reserves and central bank asset data were logged."
         ],
         [
           "18 Dec 2026",
-          "The Central Board of the Reserve Bank of India held its six hundred twenty-sixth meeting in Shillong."
+          "The central bank announced upcoming repo and treasury bill auctions."
         ]
       ]
     },
     "Brazil": {
       "iso3": "BRA",
       "label": "Brazil",
-      "sub": "Petrobras activity drives the Bovespa alongside coffee markets",
+      "sub": "Petrobras moves and Bovespa tracks options and oil",
       "ind": [],
       "stories": [
         {
-          "t": "Petrobras Gulf Data Analysis and Vessel Deals",
-          "src": "MEXICONOW · TradingView · TradeWinds News",
-          "b": "Petrobras is the big oil company in Brazil. It looked at data from the Gulf of Mexico. It also spent $32m on new ship fixtures. These ship deals lowered shipping rates between Brazil and China.",
-          "i": "Petrobras analyzed seismic data from the Gulf of Mexico while initiating a cost review. The company secured $32 million in new VLCC fixtures, which pulled Brazil-China freight rates lower. Paratus Energy joint venture Seagems also won a vessel bid from the firm.",
-          "a": "Petrobras evaluated Gulf of Mexico seismic data and launched a cost review alongside discussions regarding Pemex. The execution of $32m in new VLCC fixtures compressed Brazil-China tanker rates further. Meanwhile, Paratus Energy joint venture Seagems secured a vessel contract from the state-controlled operator.",
+          "t": "Petrobras Awards and Tenders",
+          "src": "StockTitan · BNamericas",
+          "b": "Petrobras won its third final arbitral award in its favor. The company also tendered a US$58.8mn charter for an offshore maintenance and safety vessel.",
+          "i": "Petrobras secured its third final arbitral award in its favor. The state-backed enterprise issued a US$58.8mn tender for an offshore maintenance and safety vessel charter.",
+          "a": "Petrobras secured a third final arbitral award in its favor while launching a US$58.8mn tender for an offshore maintenance and safety vessel charter.",
           "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fWElUZU9sdEp5YVp5XzhEQTFkenpPM1pKVzluUEhfZWNMRWpNY0s0RDZQeTlVSnkxSml2M2FwWktTeHVEOG9tdmxLOHE2NGpweU1Ld2JORVVjSkhka3BTRmgwc1hFNnZwcjg1MVBzOA?oc=5",
-            "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeFA5UUgwVUt2d1pXT3Z3ZGtNc1RJVDNDOUtRZ3BQYlpibDF3ZHAwbDJXemNmc2ZFSWFIS2ZyLVp6aDZpWl94bFRJaDdIR0E0OWF3TGxNamg1NG9KcHlyVFZiRWE3S3N0ZlVxdVpOWTBKWDM3MWpialF1UWdWUExoOFgyQmlHdXZQd0dQakpuYm4tWTRrQ1Y5NnpNMU80NTJkVV9jaXkyZkFPYnNvWTU2X0RmRXRrTHBuazg4cmJFVjlvX1FYZWE1cmFyWlY0aklkR2lqeHNzQzR1eUNhMS1uc0pMaw?oc=5",
-            "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWkU5dWZaeE11ZTkwcUVkeFYyWnk5czZ4c0lUdHBWT09BOE5oWS02OEVQZ2k4amZEV2lqaHBObkVUdC0teFZCbGRUZWpFSHladjJld2lhM2RPcGFWYnYwX1pXMncxcXhOLWFkbkNIX3lVSkYxRUdfdUVqZFZBZUh6bktyaU9WSE5FNU5oSUt1c09Yc3plcVBiMXNUU2xjTURqa3poTkZhRVQwcTVOSVJMdDZyN0RINDJVeTFXcXllZktqLTVzZTdz?oc=5",
-            "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnZuY2VUYWdWRVU2Q1E3NWFZWXM4ZnFXd3dENnpLeUplM2wxRV85Q2lyTi1tcExsNDNZWUNqemdHUHkzR3B0ampydUhyUDFlUXdHOEdCVENIZ3dKTHQ0TWxNTTlHRUJab3RfOTNDSC1Xcno3WUkxSXljQjdqX3Q0dHNyOWVzRFlMMmZTWlNKQWdic1FMeTE4VzBRZ3dqRVlpMFEwRVloanJEY3F5?oc=5"
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0lMMlB0ZllIQWc0YThVR1NlVHYyQnZoajA3S0xwWG43aDU3dGUybnNJTEhwaFljT25TM1VRR0VMVDhlX1dyRzgtWXJMNFFxNG1oQkI5RHNTbWVjSk1kX2JxMGw5LUtPd1pRaXh2bkhOdE1fd1NRRnF2X1hxX1U3bU9JMjNMQzd0YjNISlNLSXhGUmxTdDFjbDJBcWdITGlVUENwVm10MDNITnhmYlkzMXUyOHZQU2MtU053a0RGdTFKbkoyNFE?oc=5",
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3VkY1pXQmZyMlg3bHZYdUx1S2l1MjlPZlIwd0ZnWE84TXpBLTVqNm5xODBRT2FQSGpWdzRSTUJaQ3YxRU4wbDNadWYzdlp5d3V4XzZWbDJ6ZER3ZzR4V1FVT1ZaNHlQV3BHN0N0MXp2RXI4emw1R1hUQ3lwZ29pSzFYLVVtY05xSWN2eXFTNGlrcEtaQzFrM3NSeHlBenZvam4tR2tHeG8xZzZxVlh5ZA?oc=5"
           ]
         },
         {
-          "t": "Brazilian Real Strength and Coffee Prices",
-          "src": "Barchart.com · Nasdaq",
-          "b": "Coffee prices went up. This happened because the Brazilian currency, the real, got stronger. Stronger money in Brazil makes export expectations drop. Traders expect fewer coffee shipments out of the country.",
-          "i": "Coffee prices climbed as expectations of reduced Brazil coffee exports boosted the market. Strength in the Brazilian real acted as the primary driver behind the higher commodity valuations. Currency appreciation typically alters the calculation for local producers selling abroad.",
-          "a": "Coffee quotes advanced on forecasts of diminished export volumes from Brazil. Sustained strength in the Brazilian real underpinned the upward momentum in soft commodities by altering exporter retention economics. The currency setup maintains a tight link with global agricultural delivery expectations.",
+          "t": "Bovespa Index Closes",
+          "src": "AD HOC NEWS",
+          "b": "The Bovespa stock index closed Friday up 0.02% at 165,061 on options. It had previously closed Thursday up 0.87% at 165,026.19 on oil.",
+          "i": "The Bovespa index closed Friday up 0.02% at 165,061 on options. This followed a Thursday close of 165,026.19, which was up 0.87% on oil.",
+          "a": "The Bovespa index settled 0.02% higher at 165,061 on Friday driven by options after a 0.87% oil-backed advance to 165,026.19 on Thursday.",
           "links": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3p2bHR2WWZHZ0ZwV3BUSjRJRGRRalB6dzMzZWF4VWpMbnFPb3dmV3pCQmZBNjZ2UHZTblR4bWl6U09VeFFYdE16WkxuTXl0R3ZGRzFoelhTYWthYzQyZWhBbXZSeE5SVzhRV3RXTFlsZUhkQl9CLTl6QVdCXzR3ZjRxX1dSM1IzajVHTmR3dHdNZkY4anlaWjFIdw?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0NZcGtrR292dVBxUTJTYzZhTUU1bTEyRTNXbjdtQ1djSGVsZWZlTEhEeXdkcWl1a1FuNmtPTDVUMVZfZkZvdTMyQm9tUkZuNHJOR2R5elpDeGxudWt3ZW0yYXBsblJJNXhZelZnVVJ5bUtfdEd6Sk43NUtYd1IzTndxNFhQMnk0bUktQ1N4QXk?oc=5"
-          ]
-        },
-        {
-          "t": "Bovespa Closes Higher Driven by Oil",
-          "src": "AD HOC NEWS · Traders Union",
-          "b": "The Bovespa is the stock market index for Brazil. It closed at 165,026.19. This was an increase of 0.87% on Thursday. The rise was driven by oil stocks.",
-          "i": "The Bovespa finished Thursday's trading session at 165,026.19. This marked a 0.87% increase for the index. Strength in oil assets supported the broader equity performance.",
-          "a": "The Bovespa registered a close of 165,026.19 on Thursday, advancing 0.87%. Energy sector gains provided the primary impetus for the index level. Traders monitored these equity movements alongside ongoing currency ranges near the R$6.02 support against the euro.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMivwFBVV95cUxORDhJYnVlZHlZV1NHR1U3RVZnRXVhbFg0VkFXaDdNUXh4emx4dFlVSGt0TXpjdm9fSDU5NDJDWW4yc190bzNhS0lNRVRvZW1DV2RxNHA0Z2RrVWJORlVlY2hodGJDNHVnUzJia3I3dkNfMkZMRlc3VXJFRVJKb3ZWR1JpNFBFb3pYQnl5cGZ0Unp4Mmk0NGhGN3pyTjcxSXpyMmtZVW9BM1AtLXF1Q0h1TzIzNGZ3OHZfeXhwOWhzNA?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkdlbkEtQ1NfZjM4c1p4cWptQ1dFTWd5b2QzY0R2ZUhSTUJfUUp6UjBfX3lfbjdfVklKTEFidU5KUE5vNl9wTmh6ZkVzYVpTN1p4R1JfdkRObV9mVEFmQjFwVUdRbjNuX0F3dFpXcmFwV3dXZW04WUdZUF9wS29vYm1jTEF4TkRzM19vRjlZemR4YVRsTVZfb1B4NldXbQ?oc=5"
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTZyNlp0OWxRQ29NNTlfcGg0eW1IMk5iSjQ3cnpvSmxXSktaS2QwX2NjZlNQWmhEZDBZNElxX2ZlcEJYRmlfbjkwQW5LcmdLSU11NjFTTi1CWWFWMUMyc1NOek1vT2ZoTHFCVFVWZDNIbVNiYUdOTVNjZF9mNC05TGEydnMxb3JnT3FibWtvMW0yVmdIc1BwNWx5cnQxTFdYanBZZmt3QmlqRVdaTWxSQTZfWGZStnJLbGNn?oc=5",
+            "https://news.google.com/rss/articles/CBMivwFBVV95cUxORDhJYnVlZHlZV1NHR1U3RVZnRXVhbFg0VkFXaDdNUXh4emx4dFlVSGt0TXpjdm9fSDU5NDJDWW4yc190bzNhS0lNRVRvZW1DV2RxNHA0Z2RrVWJORlVlY2hodGJDNHVnUzJia3I3dkNfMkZMRlc3VXJFRVJKb3ZWR1JpNFBFb3pYQnl5cGZ0Unp4Mmk0NGhGN3pyTjcxSXpyMmtZVW9BM1AtLXF1Q0h1TzIzNGZ3OHZfeXhwOWhzNA?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "President Lula asked the CEO of Petrobras about Pemex. No other political details were given.",
-        "i": "President Lula questioned the Petrobras chief executive regarding Pemex during corporate reviews.",
-        "a": "President Lula engaged the Petrobras CEO on topics concerning Pemex during executive updates."
+        "b": "Lula asked the CEO of Petrobras about Pemex.",
+        "i": "Lula questioned the chief executive officer of Petrobras regarding Pemex.",
+        "a": "President Lula engaged the Petrobras chief executive officer regarding Pemex."
       },
       "timeline": [
         [
-          "17 Dec",
-          "Petrobras executes $32m in new VLCC fixtures"
+          "18 Dec",
+          "Petrobras reviews Gulf seismic and launches cost review while Lula asks CEO about Pemex."
         ],
         [
           "18 Dec",
-          "Bovespa closes Thursday at 165,026.19"
+          "Bovespa closes Thursday at 165,026.19 up 0.87% on oil."
+        ],
+        [
+          "18 Dec",
+          "Bovespa closes Friday up 0.02% at 165,061 on options."
         ]
       ]
     },
     "Saudi Arabia": {
       "iso3": "SAU",
       "label": "Saudi Arabia",
-      "sub": "Oil quotas, supply routes, and corporate investments",
+      "sub": "Oil pricing shifts and corporate investments",
       "ind": [],
       "stories": [
         {
-          "t": "OPEC+ Halts 2027 Production Quota Push",
-          "src": "TIKR.com · EnergyNow.com · LEADERSHIP Newspapers",
-          "b": "OPEC is a group of countries that sell oil together to control prices. A dissenting voice stopped the group from setting production rules for 2027. OPEC also said it sees no sign of an oil glut. An oil glut happens when too much oil is made, which makes prices fall.",
-          "i": "OPEC+ halted its push to set a 2027 <span class='term' data-t='gilt'>production</span> quota after a dissenting voice objected. The organization stated it sees absolutely no sign of a 2027 oil glut. Meanwhile, Saudi Aramco explored exporting oil via the Red Sea to avoid Hormuz.",
-          "a": "OPEC+ shelved deliberations regarding 2027 output quotas following opposition from a dissenting member. The organization maintained its stance that no surplus conditions will materialize in 2027. Concurrently, Saudi Aramco investigated Red Sea export pathways to bypass Hormuz transit risks.",
+          "t": "Saudi Aramco backs Morion in Series C",
+          "src": "Dealroom",
+          "b": "Saudi Aramco is a very large oil company owned by the country of Saudi Arabia. It just gave money to a Chinese maker of a material called graphene named Morion. This money was part of a funding round called Series C. Morion makes advanced carbon materials.",
+          "i": "Saudi Aramco participated in a funding round for Morion. The Chinese maker of graphene secured this investment during its Series C. Saudi Aramco expands its technology portfolio through the deal.",
+          "a": "Saudi Aramco participated in the Series C round for Chinese graphene producer Morion. The investment expands the state-owned energy giant's exposure to advanced materials. The transaction marks another strategic technology backing in Asia.",
           "links": [
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMTVXZkc0ZHFOQTBMU1FhYTc0aHV2SlFsa05mTl9zRG55LU9SV3ZtZmtnZ05pRkdrcE9LVzFXWjlHODJnVUhtX0RaaWRrcDFEVDdtRU5xSzZnSmZWd2otN2ttTk0yUEpZS1hxeG9mUW1jSFdGcy1TaUtMakp3eTI4WQ?oc=5",
-            "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbURUMDRIaUhGbUtnWmFzWHR1TjJKTXVUMnFtMTNodVAtVlFxSTAtLUM2Qk1WN3k2MzVlYkg4YkRDNks1YXBDVmVTNXB0bExVbTZual9lV2tDOFpocUs1dWFNZnZsa05QblRFaFRPNG5lNldhSDdqdExZU05qUGFqczBmczlGNEI5Y2k0QldMWQ?oc=5",
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazZMVDhIU2VmaEF0VF8tRi1uNE5JTG1aTWl3SkthbnIxZUViZHpJVVhCZG9PT2FXeWZycjgxMmVEbk9mZzNxRjhNOHlicllOU2N0ZUs0Q0xIWmZHbmhxY2hzU016alNGbUVidHdocmUyRFpMVWgzbEEySUtLWEVHOERtd3dvc1BrNTdTQg?oc=5"
+            "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdklQbVh3M0RpV2tCQ1U0QWZTOFo1MVd0eWVranI4RTh1YnBUWnd6ZVI3OG9zRW1hQXktY3NRS2NtemUzNkxTUVdVdXdEYVdDeEpCSjZDNk9WY2hUMDdlREJER0FxNXZ0TkNacnA0SHVfMEtGSXF2dFlEc25nR29rdTcxMHBZRGN1U1lVWnR0NVpaejVtTHc?oc=5"
           ]
         },
         {
-          "t": "Saudi Aramco Backs Chinese Graphene Maker",
-          "src": "Dealroom · EnergyNow.com",
-          "b": "Saudi Aramco invested money in a Chinese company called Morion. Morion makes graphene, which is a very thin material used in manufacturing. Saudi Aramco also stated that the world has not spent enough money on oil refining.",
-          "i": "Saudi Aramco backed Chinese graphene maker Morion in its Series C funding round. Saudi Aramco also stated that oil refining has suffered from underinvestment. The company continues to expand its international industrial footprint through these financial allocations.",
-          "a": "Saudi Aramco participated in the Series C round for Chinese graphene producer Morion. Executive commentary from Saudi Aramco simultaneously emphasized structural underinvestment in global refining capacity. These capital deployments underscore the firm's dual focus on advanced materials and traditional hydrocarbon infrastructure.",
+          "t": "Saudi Arabia reduces Arab Light OSP for Asia",
+          "src": "EnergyNow.com",
+          "b": "Saudi Arabia cut its official selling price for Arab Light crude oil destined for Asia. This is the biggest drop in over 2 decades. An official selling price, or OSP, is the set price at which a state producer sells its oil to buyers.",
+          "i": "Saudi Arabia reduced its official selling price for Arab Light crude bound for Asia. The adjustment marks the largest drop in over 20 years. State producer pricing strategies shift alongside regional demand.",
+          "a": "Saudi Arabia lowered the official selling price for Arab Light crude to Asia by the largest margin in over 20 years. The sharp reduction reflects shifting pricing dynamics in the primary export market. State pricing benchmarks adjust to regional market conditions.",
           "links": [
-            "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdklQbVh3M0RpV2tCQ1U0QWZTOFo1MVd0eWVranI4RTh1YnBUWnd6ZVI3OG9zRW1hQXktY3NRS2NtemUzNkxTUVdVdXdEYVdDeEpCSjZDNk9WY2hUMDdlREJER0FxNXZ0TkNacnA0SHVfMEtGSXF2dFlEc25nR29rdTcxMHBZRGN1U1lVWnR0NVpaejVtTHc?oc=5",
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMjNXek5NcE9IU0RFMzRjcFJnTjNjVnBibWpEMGpiTnFyUGhScVh5bTBJbjZVUmFHaUhDNTJfRFFjQTJxVTVrSnpzMWpCc2xxS25YaWVKNFE4eGFVZFlFd0c2dVhoR05WVW9KNGoxRFFhLWptWFBtbUNhMUgzZ2Rfb2FxVXlsME5GTGlzTw?oc=5"
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFBiblNlX1RTUzEtbTUyYTBwZWUwaVRMRlZvYUdZdlRCaDRLZGZkU0hORmtnVk9nb2tOdGxLaGpNT1B5N2h3N013WlFVTm5pdjRWRHFYYUtmRlRadndmYnR1aVhjRXgyUGFuVC1FalRvUVdMR2JiWVFMZE9aMlk4QkF2cXNfTVBlVG5jdUlFbV81WW5VOTFpVFNBZDhzSnJsdmFyNjREOXQ5bGRS?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "The economy of Saudi Arabia faced the impact of war after Houthi attacks hit landmark towers. At the same time, Japan raised its interest rate to 1.5%, which changes the cost of imports for Saudi buyers.",
-        "i": "The Saudi economy reckoned with the impact of war as Houthi forces attacked landmark towers. Meanwhile, Japan raised its policy rate to 1.5%, affecting Saudi import costs.",
-        "a": "Saudi Arabia confronted macroeconomic fallout from regional conflict following Houthi strikes on landmark towers. Simultaneously, Japan raised its policy rate to 1.5%, transmitting shifts directly to Saudi import pricing mechanisms.",
-        "gloss": null
-      },
-      "timeline": [
-        [
-          "18 Dec",
-          "Saudi Aramco backs China graphene maker Morion's Series C."
-        ],
-        [
-          "18 Dec",
-          "Dissenting voice halts OPEC+ push to set 2027 production quota."
-        ],
-        [
-          "18 Dec",
-          "Saudi economy reckons with impact of war as Houthis attack landmark towers."
-        ]
-      ]
-    },
-    "Nigeria": {
-      "iso3": "NGA",
-      "label": "Nigeria",
-      "sub": "MTN Nigeria infrastructure spend and stock market movements",
-      "ind": [],
-      "stories": [
-        {
-          "t": "MTN Nigeria Reports Capital Expenditure",
-          "src": "streamlinefeed.co.ke",
-          "b": "MTN Nigeria spent N1.3trn on infrastructure. This money went towards building and improving network towers and systems. Companies spend large sums on infrastructure to handle more customers and improve service quality.",
-          "i": "MTN Nigeria allocated N1.3trn toward network infrastructure. This capital expenditure supports operational scaling amid rising tariff gains across the telecommunications segment.",
-          "a": "MTN Nigeria deployed N1.3trn in capital expenditure for network expansion. The infrastructure outlay coincides with tariff adjustments that enhance revenue generation across its operating segments.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHcwZUNkbWJXbWF1TUpuVm5oYXRIUGJPNnRTWkJ6MnhfYk8zbHUxTUpvWC1XQzZPdDN3OXRjSWdtT2FjM1Y0ck1pTFZsZFFSenluUVFOZEhpanptd3VhbzBaNmJwejd4M1ltMzJ6RmUwNkdrQ0F0SGlkckMtbnJid0VVdWZYSkdtZ2ktXzlJUk1RQ1RkUnV2bnJJQkIxSmV5?oc=5"
-          ]
-        },
-        {
-          "t": "Nigerian Exchange Extends Losses",
-          "src": "Proshare",
-          "b": "The NGX ASI index dropped by 0.28%. An index is a group of stocks tracked together to show how a market is doing. Investors sold stocks to lock in profits, wiping out N605bn in market value.",
-          "i": "The NGX ASI index retreated by 0.28%. Profit-taking by market participants erased N605bn in total capitalisation during the trading session.",
-          "a": "The NGX ASI index contracted by 0.28% as broad profit-taking erased N605bn in market capitalization. Valuation pressures continue to weigh on domestic equities.",
-          "links": [
-            "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZjFOWkJyQkY4SDk2bnloMHZKdlBMNG5uQWVFQ3A5aUxSMXBhOE1PUVB2emRmOVIzOGhscUxSNkJhTE9USXAyZTc0TG1scFFZWnQxZHdEM2dvU2NxaThORDhIdmxYdjluWFNEWldHTFJhdGxLazM2Q04zcEtBTEJkNFhmWlVXUEpLYUR2aXFkWTg3SklXZW5VTDFiWXZSTEhxN0xEdkFxRVdQTGdDTUF3czd2OEpjQVh6dTNncDBtVDNZQ3lZaU9KWEJpLXgtTHJIRWFLOUw4ZWRoVkVPdHptRWtjM2Y2bTFQWGdxQ2dHZVkxRjlGaENiWlpsMWJ0aGZrVFFfSHlQLVlwTDV5dkhTR0NYdHo?oc=5"
-          ]
-        }
-      ],
-      "politics": {
-        "b": "Oluremi Tinubu allocated N5.5bn to support 27,000 elderly citizens with relief funds. This program aims to ease financial burdens for older people in Nigeria.",
-        "i": "Oluremi Tinubu distributed N5.5bn to 27,000 elderly citizens as part of targeted welfare interventions. The initiative provides direct financial relief to vulnerable demographics.",
-        "a": "Oluremi Tinubu disbursed N5.5bn across 27,000 elderly beneficiaries in a fiscal welfare intervention. The distribution targets poverty alleviation among aged constituents.",
+        "b": "Houthi attacks hit landmark towers in the country. The Saudi economy is dealing with the impact of this war.",
+        "i": "Houthi forces attacked landmark towers inside the country. The Saudi economy continues to reckon with the impacts of active conflict.",
+        "a": "Houthi attacks targeted landmark towers within the country. The domestic economy prices in the ongoing regional security impacts.",
         "sources": {
           "0": {
-            "outlet": "Legit.ng",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWDk0bV96SHVWdWVnam1JTUJJeVk4RDc0cG5VdjU4N1dpRy1KNnZqSTFPMkNMRUhQc0lwcXJvTi1BVWNKRHBFY05lX0p4Nm5JZ3ozVHRVaUVKRnJ2Vk1QYVo0YzgwYXlXeWwxc2E0c3NuOXhZcmVpZTFKNnUtVHgtc3d2d1R4dUdSblJGbV9sbXduYV84QlZDOHJzZjVYWXA0RVVyYWh3?oc=5"
+            "outlet": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
           }
         }
       },
       "timeline": [
         [
           "18 Dec",
-          "MTN Nigeria reports N1.3trn infrastructure spend"
+          "Saudi Aramco invests in Chinese graphene maker Morion's Series C round"
+        ]
+      ]
+    },
+    "Nigeria": {
+      "iso3": "NGA",
+      "label": "Nigeria",
+      "sub": "Stock exchange losses, currency updates, and MTN spending",
+      "ind": [],
+      "stories": [
+        {
+          "t": "Stock Exchange Dips on Profit-Taking",
+          "src": "Proshare",
+          "b": "The main stock index on the Nigerian Exchange fell by 0.28%. Investors selling shares to lock in gains wiped N605bn off the total value. Indices are like leaderboards that track the average price of a group of company shares. When prices drop across the board, the index goes down. This means the overall value of listed companies decreased on December 18, 2026.",
+          "i": "The main NGX ASI index dipped 0.28% as heavy profit-taking erased N605bn in market value. This downward move reflects selling pressure among local equities on December 18, 2026. Market breadth showed broad-based pullbacks across listed counters. The session ended with significant capital contraction for the local bourse.",
+          "a": "The NGX ASI extended its losses, contracting 0.28% on the back of localized profit-taking that shaved N605bn off market capitalization. Valuations compressed as participants locked in prior gains, overriding domestic buying support. This retracement highlights ongoing <span class='term' data-t='inflation'>inflation</span>-adjusted portfolio rebalancing among institutional investors.",
+          "gloss": "inflation",
+          "links": [
+            "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZjFOWkJyQkY4SDk2bnloMHZKdlBMNG5uQWVFQ3A5aUxSMXBhOE1PUVB2emRmOVIzOGhscUxSNkJhTE9USXAyZTc0TG1scFFZWnQxZHdEM2dvU2NxaThORDhIdmxYdjluWFNEWldHTFJhdGxLazM2Q04zcEtBTEJkNFhmWlVXUEpLYUR2aXFkWTg3SklXZW5VTDFiWXZSTEhxN0xEdkFxRVdQTGdDTUF3czd2OEpjQVh6dTNncDBtVDNZQ3lZaU9KWEJpLXgtTHJIRWFLOUw4ZWRoVkVPdHptRWtjM2Y2bTFQWGdxQ2dHZVkxRjlGaENiWlpsMWJ0aGZrVFFfSHlQLVlwTDV5dkhTR0NYdHo?oc=5"
+          ]
+        },
+        {
+          "t": "MTN Nigeria Reports Infrastructure Outlay",
+          "src": "streamlinefeed.co.ke",
+          "b": "MTN Nigeria spent N1.3trn on its network infrastructure. The company reported this massive investment alongside gains in its tariffs. Network infrastructure includes the physical towers and equipment that carry mobile phone calls and internet data. This spending happened by December 18, 2026.",
+          "i": "MTN Nigeria channeled N1.3trn into infrastructure development alongside supportive tariff adjustments. Capital expenditure scaled significantly to expand network capacity and service delivery. This spending update was published on December 18, 2026.",
+          "a": "MTN Nigeria deployed N1.3trn toward network infrastructure, leveraging recent tariff adjustments to fund capital expenditure. This sustained capex program underscores management's strategy to scale data capacity and maintain margins against macroeconomic headwinds. The figures were disclosed on December 18, 2026.",
+          "links": [
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHcwZUNkbWJXbWF1TUpuVm5oYXRIUGJPNnRTWkJ6MnhfYk8zbHUxTUpvWC1XQzZPdDN3OXRjSWdtT2FjM1Y0ck1pTFZsZFFSenluUVFOZEhpanptd3VhbzBaNmJwejd4M1ltMzJ6RmUwNkdrQ0F0SGlkckMtbnJid0VVdWZYSkdtZ2ktXzlJUk1RQ1RkUnV2bnJJQkIxSmV5?oc=5"
+          ]
+        }
+      ],
+      "politics": {
+        "b": "Minister of Aviation Festus Keyamo explained the reasons behind high air ticket prices in Nigeria. Meanwhile, Oluremi Tinubu allocated N5.5bn to support 27,000 elderly citizens on December 18, 2026. The Central Bank of Nigeria also confirmed that its January 2027 deadline for payments data migration remains final.",
+        "i": "Aviation Minister Festus Keyamo detailed the drivers behind elevated domestic airfares on December 18, 2026. Oluremi Tinubu disbursed N5.5bn to aid 27,000 elderly Nigerians. In regulatory news, the Central Bank of Nigeria reaffirmed that its January 2027 deadline for payments data migration is irreversible.",
+        "a": "Aviation Minister Festus Keyamo outlined structural cost pressures inflating air ticket prices across domestic routes. Oluremi Tinubu deployed N5.5bn in direct social support targeting 27,000 elderly demographic beneficiaries on December 18, 2026. Simultaneously, the Central Bank of Nigeria enforced its stance on the January 2027 payments data migration deadline."
+      },
+      "timeline": [
+        [
+          "18 Dec 2026",
+          "Central Bank of Nigeria confirms the January 2027 deadline for payments data migration is irreversible."
         ],
         [
-          "18 Dec",
-          "NGX ASI dips 0.28% and wipes N605bn"
+          "18 Dec 2026",
+          "NGX ASI dips 0.28% as profit-taking wipes N605bn from market capitalization."
         ],
         [
-          "18 Dec",
-          "Oluremi Tinubu distributes N5.5bn to elderly citizens"
+          "18 Dec 2026",
+          "Oluremi Tinubu allocates N5.5bn to distribute relief funds to 27,000 elderly citizens."
         ]
       ]
     },
     "Australia": {
       "iso3": "AUS",
       "label": "Australia",
-      "sub": "Australian equity derivatives and individual company valuations",
+      "sub": "Corporate updates and option listings across the ASX",
       "ind": [],
       "stories": [
         {
-          "t": "Clarity Pharmaceuticals Share Valuations",
-          "src": "Simply Wall St",
-          "b": "Clarity Pharmaceuticals shares trade on the Australian Securities Exchange under the ticker ASX:CU6. Some financial analysis indicates these shares look rich against book value support. Book value is the net asset value of a company calculated as total assets minus intangible assets and liabilities. This report comes from Simply Wall St on 18 Dec 2026.",
-          "i": "Clarity Pharmaceuticals shares traded under ASX:CU6 appear rich against book value support according to analysis by Simply Wall St published on 18 Dec 2026. This metric compares the market capitalization of the firm directly to its net asset value on the balance sheet. Investors monitor such book value comparisons to gauge whether equity prices are detached from tangible asset backing.",
-          "a": "Clarity Pharmaceuticals equity under ASX:CU6 trades rich relative to book value support per Simply Wall St on 18 Dec 2026. The implied valuation challenges traditional net asset value multiples, forcing market participants to price in substantial pipeline growth. Any erosion in tangible backing would compress the current price-to-book ratio significantly.",
+          "t": "Associate Global Partners Expands Platform Through New Manager Alliances",
+          "src": "Kalkine",
+          "b": "Associate Global Partners, trading as ASX:APL, has secured new manager alliances. These partnerships give the company a broader distribution platform. Companies use distribution platforms to reach more buyers. Associate Global Partners announced this strategy update on 18 December 2026. The firm trades on the Australian stock exchange under the ticker APL.",
+          "i": "Associate Global Partners (ASX:APL) expanded its market reach via new manager alliances on 18 December 2026. The agreements establish a broader distribution platform for the firm's financial products. Such alliances allow asset managers to scale product placement across wider advisory networks. Associate Global Partners operates within the Australian funds management sector.",
+          "a": "Associate Global Partners (ASX:APL) broadened its distribution footprint through newly formed manager alliances on 18 December 2026. The structural enhancement increases the firm's capacity to scale fee-earning assets under management. Distribution breadth determines the marginal cost of capital acquisition for boutique managers operating on the platform. Associate Global Partners continues to leverage these partnerships to capture broader institutional flows.",
           "links": [
-            "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTlZrcDdrbnlpcTU3LU1OZFo0bHFRNVJKSzdxbldBN0hYWmhtYkRQQm9nZTlFWGhrVGpZQWNxenNFZXFjcWNlbTgxNzRuYWhva1dGTUVPU2NESVNZS1Jqb3JQYkxyOVZHZjB0LVhFMkZSdUs4OVJsM3ZkQnRLbjdUck04ZjlIWWdkdEU5RlhSbDdQNFBvcnlKRDJCVG9WWTRONDVpc0hIYk9NemdqODBTYmEyMHR4UE5WSFVKMXQ1SkhRRFIwSVkxRm4tUGFMbWFYM2ZuV0lKVWZhR3llS3NnN3BxNURmTE1VRUZJejZCRWxhdw?oc=5"
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2VhM1phMU5HLW1GWEpESDFfT3BaM05IZFV6TW8yQWs3SmZYcHRJa2RhSFZ2WUVnMnVzYk1maGI3Z2hNaWZ1VDRxXzlOM0x6QzV3MHpGbVlMaWFxZlRkSEgxLUgtb1V3X25RQTEyYUtXTGd1MUVZQnh1eFRKbkg4REFJc3J4cTdqczJCTFh3d29LSXZzamV1R1RGdk5ocHJibVVTR3kycWhjeTNETVpfRndwaVBaaFp5US1mUEYxcDRIS1hsYTJGV3RZbFJQQQ?oc=5"
           ]
         },
         {
-          "t": "EQ Resources Share Price Assessment",
-          "src": "Simply Wall St",
-          "b": "EQ Resources shares trade on the Australian Securities Exchange with the ticker ASX:EQR. A recent market report suggests the shares look above fair value after a very large run. Fair value represents an estimation of what a company is actually worth based on its financial performance. This data was published by Simply Wall St on 18 Dec 2026.",
-          "i": "EQ Resources shares listed under ASX:EQR trade above fair value following a very large run according to Simply Wall St on 18 Dec 2026. Such assessments typically rely on discounted cash flow models to evaluate fundamental worth against current market pricing. Traders often take profit after rapid upward momentum pushes valuations past estimated fundamental baselines.",
-          "a": "EQ Resources equity under ASX:EQR exceeds estimated fair value after a sharp upward trajectory per Simply Wall St on 18 Dec 2026. The valuation stretch implies that future cash flow generation must substantially outperform historical baselines to justify current trading multiples. Momentum investors risk sudden mean reversion if the underlying growth assumptions fail to materialize.",
+          "t": "Aland Equity Group Focuses on Recurring Residential Management Fees",
+          "src": "Kalkine",
+          "b": "Aland Equity Group, known as ASX:AEG, has changed its strategy. The company now turns its residential property strategy into recurring management fees. Recurring fees are payments that repeat regularly over time. Aland Equity Group reported this model adjustment on 18 December 2026. The company is listed on the Australian stock exchange.",
+          "i": "Aland Equity Group (ASX:AEG) shifted its residential property strategy toward generating recurring management fees on 18 December 2026. This model transitions earnings away from lump-sum property sales toward predictable, recurring revenue streams. Property developers use this approach to smooth cash flow volatility across housing cycles. Aland Equity Group maintains its listing on the Australian securities market.",
+          "a": "Aland Equity Group (ASX:AEG) reoriented its core residential property operations to prioritize recurring management fees on 18 December 2026. The strategic pivot substitutes cyclical development margins with annuity-style cash flows. Valuation multiples typically expand when real estate firms successfully institutionalize recurring revenue over transactional earnings. Aland Equity Group reports under the ASX ticker AEG.",
           "links": [
-            "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWhsSUVEN0tTd2VPdk1Yem9zYUYzeGUyVG5MRlBubzdsVENQZkx1S2V6aGY0WGFGcm1DYk4yMEN5Q1lsRUdYekFJQU95LXdaVjNkejJPSzhqSVpDQkQwUFY1bF9Jb0VYdzU5aFVyNVdvRnp1Um1IM2JyWVNKOExtRVlUYWdBdkMyY1dxUlJNLTV1RDc3eVd4Y21IRktENGJ0Wm5BbXdoeHBuSC1JMHV5VXlta1FOeVI3bHBKTFRkQ1BXaFhZVFdIRTRQWW9lZm1T0gHWAUFVX3lxTE80M3FzajZ5SWZIRXEtZWJiWUkxazFjT1V5aGhRRkJtYThGOWZwNFJrMkk1cDZqY1RJc1ZMYnRHeHluekluWUpVYWxVWnNmSTFraThrQlMyN2pkYi1Xc25rMHY3bDlpWG5VeVVnVWNXNl9ZelJFRjBYQXBfWloxWDZaTUtqOHhnWlNZQkFqZWlYTWV6QUtYal9tWnJqcTJLcWhnb0VfN0lyX2hodkhUbkdJWGZzVGVkTDE4amJydHU5dWdMQVE0R0QxVVItR2JLeDFpV0dXSHc?oc=5"
+            "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbjJWZW5fVmpwbHZvbXQ0SEdfS2xmWUtMa09fcGlhOVJhTFd3Ym4yM3dhZXlfMjV3dXNwSXBuZ1lvX3dfVmY1SWx6RWFrMXhvNHZLNVR6QUhwVXNMRVNiMjZWRlFwWHIyTEJKS2FLS1BvUFdDVGNodTZSWnNhREpndHBTTjQ4UmFvQkMyLVJXZF9YcTNUSVlIN0s0cmktQVVyN2dBY2pZT2ZSalVuOGxkZlR0UF9YZl8yczZrSGtLNWxnWXZaNHNTcGZuVHJrS1V6VWVj?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Financial markets on the Australian Securities Exchange feature various options and warrants alongside standard company stocks. Options give buyers the right to buy or sell an asset at a set price by a specific date. These derivative instruments help investors hedge risk or speculate on future price movements. All data regarding these financial products comes from reports published on 18 Dec 2026.",
-        "i": "Australian market listings on 18 Dec 2026 include a range of equity derivatives such as put options, call options, and self-funding instalment warrants. These instruments allow market participants to construct leveraged exposures or manage downside risks across various underlying securities. Pricing on contracts such as ASX:XJOK19 and ASX:LYCPO8 reflects changing volatility expectations and strike price demands.",
-        "a": "Derivatives activity on the Australian Securities Exchange on 18 Dec 2026 spans bespoke strike prices and expiration dates across multiple asset classes. Instruments like ASX:STWSO2 and various put and call contracts provide precise mechanisms for delta-hedging and yield enhancement. Market makers continuously reprice these options to account for shifts in underlying equity volatility and interest rate differentials."
+        "b": "There is no political news recorded for Australia in these market updates. The available reports focus entirely on corporate strategies, options, and financial listings.",
+        "i": "No macroeconomic policy decisions or government announcements appear in the source data. Market updates on 18 December 2026 are restricted to corporate disclosures and derivative listings.",
+        "a": "The provided data contains zero fiscal or monetary policy inputs. Coverage is constrained to microeconomic corporate updates and structured product issuances."
       },
       "timeline": [
         [
           "18 Dec 2026",
-          "Market reports analyze valuations for Clarity Pharmaceuticals and EQ Resources alongside numerous option listings."
+          "Associate Global Partners announced new manager alliances on the ASX."
+        ],
+        [
+          "18 Dec 2026",
+          "Aland Equity Group detailed its residential property strategy focusing on recurring management fees."
         ]
       ]
     }
