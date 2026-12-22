@@ -1,126 +1,130 @@
 {
-  "generated": "2026-12-21T22:37:10.139Z",
+  "generated": "2026-12-22T11:31:19.659Z",
   "provider": "gemini",
   "model": "gemini-flash-lite-latest",
   "digest": {
-    "date": "21 December 2026",
-    "headline": "US bond yields crossed 5% as the S&P 500 extended gains and European shares rose.",
+    "date": "22 December 2026",
+    "headline": "The Bank of Japan raised rates as US gold and futures slipped ahead of data releases.",
     "lede": {
-      "b": "The interest rate on a 10-year US government loan, known as a bond yield, went back above 5%. When bond yields go up, it means the government pays more to borrow money. At the same time, the S&P 500 stock index went up for a fourth day in a row. A stock index tracks the value of a group of companies. The US dollar also dropped from earlier highs. The Federal Reserve gave extra financial help to big Wall Street banks.",
-      "i": "The US 10-year <span class='term' data-t='gilt'>yield</span> climbed back above 5% while the S&P 500 advanced for a fourth consecutive day. This increase in government borrowing costs occurred alongside a retreating dollar and strengthening equity prices. Meanwhile, the Federal Reserve provided additional capital relief to large Wall Street financial institutions. Market participants tracked these developments alongside upcoming economic data releases.",
-      "a": "The US 10-year <span class='term' data-t='gilt'>yield</span> pushed back above the 5.0% threshold as the S&P 500 extended its winning streak to a fourth session. Equity duration caught a bid despite the higher discount rate, while the US dollar retreated from earlier levels. Concurrently, the Federal Reserve granted capital relief to major Wall Street institutions, altering balance-sheet constraints ahead of 2027 policy expectations."
+      "b": "The Bank of Japan raised its benchmark interest rate to 1.5%. An interest rate is the cost of borrowing money, like the fee a bank charges on a loan. Central banks are government-backed institutions that manage a country's money supply. This was the third rate hike of the year by the bank. Policymakers lifted the rate to manage inflation, which means rising prices for goods and services.",
+      "i": "The Bank of Japan lifted its benchmark interest rate to 1.5%. This shift marks the third hike this year by the central bank. Policymakers tightened monetary policy to manage <span class='term' data-t='inflation'>inflation</span>. Commercial banks adjusted their lending conditions in response to the higher borrowing costs.",
+      "a": "The Bank of Japan hiked its benchmark rate by 25 basis points to 1.5%. This action represents the third tightening move by the central bank in the current cycle. Policymakers deployed the rate lever to anchor <span class='term' data-t='inflation'>inflation</span> expectations. Commercial lenders immediately recalibrated asset pricing and loan books to reflect the higher funding baseline."
     },
     "items": [
       {
         "c": "United States of America",
-        "b": "The 10-year bond rate rose above 5% and the S&P 500 stock index went up for a fourth day.",
-        "i": "The US 10-year yield rose above 5% while the S&P 500 index extended its winning streak.",
-        "a": "The US 10-year yield crossed 5.0% as the S&P 500 notched a fourth consecutive advancing session."
+        "b": "Gold dropped below $3,600 and stock futures slipped as investors awaited inflation numbers.",
+        "i": "Gold fell below $3,600 as the dollar firmed ahead of inflation data and rate-hike bets.",
+        "a": "Gold breached support below $3,600 amid a stronger dollar and aggressive rate-hike pricing ahead of inflation prints."
       },
       {
         "c": "United Kingdom",
-        "b": "Sterling got $30m in new money from Lightspeed and Ribbit Capital for its AI investment tools.",
-        "i": "Sterling secured $30m in fresh capital led by Lightspeed and Ribbit Capital for its automated portfolios.",
-        "a": "Sterling secured $30m in new funding led by Lightspeed and Ribbit Capital to expand its AI portfolio tools."
+        "b": "The FTSE 100 index rose while the pound gained slightly before foreign data releases.",
+        "i": "The FTSE 100 advanced on bank and oil gains while sterling edged up ahead of US data.",
+        "a": "The FTSE 100 outperformed on financial and energy inflows as sterling maintained a firm bias against major peers."
       },
       {
         "c": "Germany",
-        "b": "European stocks went up because Volkswagen and BMW avoided a 10% electric vehicle tax.",
-        "i": "European equities climbed as Volkswagen and BMW gained after a 10% EV duty was temporarily averted.",
-        "a": "European shares rose as Volkswagen and BMW rallied following a temporary trade grace period on EV duties."
+        "b": "European shares climbed after a temporary EU and UK trade deal saved auto stocks from tariffs.",
+        "i": "European equities climbed as an electric vehicle tariff grace period supported Volkswagen and BMW.",
+        "a": "European indices rallied after a temporary trade grace period averted a 10% tariff on electric vehicles for DAX automakers."
       },
       {
         "c": "Japan",
-        "b": "The dollar-yen rate stayed near 161 and SoftBank stock jumped 6.9% because Arm shares rallied.",
-        "i": "The dollar-yen rate traded near 161 while SoftBank shares jumped 6.9% following an Arm rally.",
-        "a": "The dollar-yen pair hovered in the upper 161 range while SoftBank shares surged 6.9% on Arm's gains."
+        "b": "The Bank of Japan lifted its key interest rate to 1.5% in its third hike this year.",
+        "i": "The Bank of Japan raised its benchmark rate to 1.5% in its third hike this year.",
+        "a": "The Bank of Japan advanced its benchmark rate to 1.5% in its third tightening maneuver of the year."
       }
     ],
     "thread": {
-      "b": "Markets reacted to shifting borrowing costs and currency rates across different regions. Central banks and trade rules also influenced stock prices around the world.",
-      "i": "Global markets balanced shifting yield levels against currency fluctuations and corporate earnings. Trade policy adjustments and central bank capital measures guided regional equity moves.",
-      "a": "Global cross-asset flows responded to shifting sovereign yield trajectories and currency interventions. Regional equities digested targeted trade reprieves alongside central bank capital adjustments."
+      "b": "Global markets reacted to central bank decisions and incoming economic data. Traders adjusted currency and commodity positions.",
+      "i": "Central bank policy shifts and trade updates drove cross-asset adjustments. Currency and equity desks repositioned ahead of key data releases.",
+      "a": "Central bank rate adjustments and tariff updates dictated cross-asset flows. Traders rebalanced currency, commodity, and equity allocations in response to policy divergence."
     }
   },
   "countries": {
     "United States of America": {
       "iso3": "USA",
       "label": "United States",
-      "sub": "US bond yields rise above 5% while stocks extend gains",
+      "sub": "Gold slips and futures slide ahead of inflation numbers",
       "ind": [],
       "stories": [
         {
-          "t": "US 10-Year Yield Crosses 5% As S&P 500 Extends Winning Streak",
-          "src": "Market Index · Nasdaq",
-          "b": "The interest rate on a 10-year US government loan, which is known as a yield, climbed back above 5%. At the same time, a major stock market index called the S&P 500 rose for the fourth consecutive day. When yields go up, borrowing costs across the economy generally increase. Share prices moved higher even as the dollar dropped back down.",
-          "i": "The US 10-year <span class='term' data-t='gilt'>yield</span> climbed back above 5% in recent trading sessions. Meanwhile, the S&P 500 advanced for a fourth consecutive day. Equity prices strengthened while the dollar retreated from earlier levels.",
-          "a": "The US 10-year <span class='term' data-t='gilt'>yield</span> pushed back above the 5% threshold alongside a four-day advance in the S&P 500. Risk assets extended gains despite tighter debt pricing as the dollar retraced. This pricing implies ongoing growth resilience against restrictive monetary conditions.",
-          "gloss": "gilt",
+          "t": "Gold Prices Slide While US Dollar Strengthens",
+          "src": "Reuters · Nasdaq",
+          "b": "Gold prices dropped below $3,600 per ounce. Gold is a precious metal that investors buy when they want a safe place to store money. The US dollar got stronger at the same time. Traders are waiting for new inflation figures. Inflation is the speed at which prices rise over time.",
+          "i": "Gold dropped below $3,600 as the dollar firmed in anticipation of upcoming <span class='term' data-t='inflation'>inflation</span> data. Rate-hike bets drove the precious metal down from higher levels. Traders adjusted positions across currency and commodity desks ahead of the release. The dollar gained ground against several global peers.",
+          "a": "Spot gold extended losses beneath $3,600 per ounce driven by persistent rate-hike expectations. The US dollar firmed across major and emerging market crosses as market participants squared positions ahead of domestic <span class='term' data-t='inflation'>inflation</span> prints. Real yields adjusted higher, punishing non-yielding bullion assets as macro desks reassessed the terminal rate trajectory.",
+          "gloss": "inflation",
           "links": [
-            "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaVNhYnhwRzJEWVdfOWR0T1ZRYWE4bXltNnRoZHE0Q3hweGY3bkk0ckF4bXkwUElCc2p0WDdvcWVSWlQzclFEYXJYYWZnWFJRZW9VZUpzLWtEMEljSGFpUGt4a0RjRVZhb0RpQTdzWGgybHJIX09kWHhxRFd5bE8tZThIeHo3N2FSWEdXRW11VHlTOUV5Yno4aGtlWFdQZkVMOXVGLUFaZWhXQTJx?oc=5",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5STU96ekNsZk4tMkNtcGdsN2Jub1h4XzlnbFkyTllkMTFvUGYzRWVMYzBjNVl2SVRuQU1IYURqNklrUWE3eUpqRDNSYktneEtWaHU2cHpzbXVHRUp5YjI3NlFud1loWU1OQnpYWlNoRQ?oc=5"
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeXNqeXBlcE1KNlNLTFZtZ05zeWxQN2ZWQjJRTmpnelNJb3hvZXRZWHZCQUtOY2lDemtiZWdPNFFBUnptVU1OMlV1dXVNQzhzcDVZNDZDcEZvdVNzV19SZS1YR19pZVJYMHJEZnI5MDJqVW8tQmc?oc=5"
           ]
         },
         {
-          "t": "Federal Reserve Capital Relief Measures Focus Wall Street Attention",
-          "src": "CNBC · Better Markets · BigGo Finance",
-          "b": "The central bank of the United States, called the Federal Reserve, gave extra capital relief to major Wall Street banks. Traders on financial programs discussed what changes might happen next for monetary policy in the year 2027. Market participants watched indicators including upcoming consumer confidence reports.",
-          "i": "The Federal Reserve provided additional capital relief to large Wall Street financial institutions. Market participants on financial programs discussed policy expectations for the Federal Reserve heading into 2027. Analysts also tracked upcoming releases including the consumer confidence index.",
-          "a": "The Federal Reserve issued additional capital relief to systemically important banking institutions. Market participants parsed forward policy expectations for 2027 during broadcast discussions. Attention turned to incoming macroeconomic prints including consumer confidence data.",
+          "t": "Futures Slip on Export Control Bill and Tariffs",
+          "src": "Reuters · Benzinga",
+          "b": "Stock market futures for the S&P 500 and Nasdaq dropped. Futures are contracts to buy or sell assets at a set price later. A new chip export-control bill caused worries about artificial intelligence companies. Donald Trump also announced a 100% tariff on anthracite. A tariff is a tax on goods brought into the country from abroad.",
+          "i": "S&P 500 and Nasdaq futures slipped as a proposed chip export-control bill revived artificial intelligence sector jitters. Equity index futures traded mixed after Donald Trump announced a 100% tariff on anthracite. Semiconductor stocks absorbed selling pressure following the legislative headline.",
+          "a": "S&P 500 and Nasdaq futures contracted as a fresh chip export-control bill rekindled downside volatility in artificial intelligence names. Equity indices bifurcated following Donald Trump's announcement of a 100% tariff on anthracite. Supply chain intermediaries and semiconductor manufacturers faced immediate valuation compression as regulatory risks resurfaced.",
           "links": [
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFNzRktSeGNpTDlkOG5IQUR2Z2c1TDRJRmVlUklIOUQ0cXhlNnU2OGVFb2hPc2Y4LTZTelpzbng5ckhpM3JEVmMtOVMzNVc5WmV2YkkyQnljNHhzOUhvTHJuMjlfYmxZVVo3ZFdVdHRidnVaeDlYcG1tcmxucm9IRzFHMmFEc3owWld0eDlPTGF3a2lMdmRRQWxKZkF1emNfemVRUzd3MjUzMlBJeWVJ?oc=5",
-            "https://news.google.com/rss/articles/CBMisAFBVV95cUxPendDaHZmazlXbXc2bVJaSV90b2NvMXBFT2xEWmRGRFZDLXZkbDJ1X2ZEaUFucGlwemNmdXBKd2FFRDJmUVJzR0phVHVPckU5NUlYVU1YdEs1NzFLS0hwcUZNUlNWMFNLTkE5anlEZHRlSElCQTJXaXl4bWpWSjVaOW1HRzFHa3M2SHJuV1MxZG1PLVZCUU0yMndmZEVhVzVmZlJEX0VzUnZLd2VTb0VDTQ?oc=5",
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VNlp0S01kMkRrcmU1V3BXUVJEQmN3Skl1Y0xzaVpiMWN5NG11bXhpd1I4MEV1ejRiQUVrTGlKeWhDYVhZQ3ZhLXBNZHpnZzNkZWZBZU5PYVZWREVSWE1fNkM3X0dfZmVJbWlTc3pieXNWLWl6VlE?oc=5"
+            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+            "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTRwdzV6dG1uaDFhRTdZVG50VHNNZmFCVTN6anZVQjlPZnlSWktKQjhXYWdIcnNScEk2RXY5VFFma01MdnZndnlac0NWeE1FWWxYRkZ4a2lpclBTZWdzQzVMM1NhOWlwUzRheG11MUE5TUhGVHlUeXFWdXVlVk9oYVVoOXd6MW5WaE1KWXRoRXlRT3hyaEpfUzdZUm41QmVYd05TNVRENVhkV2Z4cnZKcVVDMWhyb2NZM3JNME5BVTNpZC15ajlRV3QyMXhxQ2hUSTZJX0JUT1JmQnc4THhaUmNIdEl1dlk4S040b2hpQ0w2M3FsWmQ5UTFVZWRzc2RsdFRhSEw2TUFuMzBpY3Y3U3JPeUl6MGM?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Government officials and central bankers managed financial regulations and market data releases as the Christmas holiday week began.",
-        "i": "Regulatory authorities adjusted banking capital requirements while markets processed incoming economic indicators during the holiday week.",
-        "a": "Financial regulators altered capital relief frameworks for major institutions alongside holiday-thinned trading liquidity and scheduled confidence surveys."
+        "b": "Donald Trump announced a 100% tariff on anthracite. Lawmakers introduced a new chip export-control bill in Washington.",
+        "i": "Donald Trump announced a 100% tariff on anthracite. Lawmakers introduced a chip export-control bill affecting the technology sector.",
+        "a": "Donald Trump announced a 100% tariff on anthracite. Legislative proposals advanced a chip export-control bill targeting semiconductor supply chains."
       },
       "timeline": [
         [
-          "21 Dec",
-          "US 10-year Treasury yield climbs above 5%"
-        ],
-        [
-          "21 Dec",
-          "Federal Reserve grants capital relief to large banks"
-        ],
-        [
           "22 Dec",
-          "Consumer confidence index and core CPI figures are scheduled for release"
+          "Gold dips below $3,600 on rate-hike bets"
         ]
       ]
     },
     "United Kingdom": {
       "iso3": "GBR",
       "label": "United Kingdom",
-      "sub": "Sterling secures funding for artificial intelligence portfolios",
+      "sub": "FTSE 100 rises as financial and energy shares advance",
       "ind": [],
       "stories": [
         {
-          "t": "Sterling Secures Funding For Artificial Intelligence Portfolios",
-          "src": "The Next Web · TradingView",
-          "b": "An artificial intelligence company named Sterling just raised $30m in new funding. This money will help the firm build automated portfolios for investors. Lightspeed and Ribbit Capital led the investment round.",
-          "i": "Sterling secured $30m in new capital to fund its automated portfolios. Lightspeed and Ribbit Capital led the investment round. The company focuses on artificial intelligence tools for investors.",
-          "a": "Sterling secured $30m in a funding round led by Lightspeed and Ribbit Capital. The capital targets the expansion of its platform deploying artificial intelligence agents for portfolio management. Automated investor tools remain the primary operational focus.",
+          "t": "FTSE 100 Rises on Bank and Oil Gains",
+          "src": "Finimize · Reuters",
+          "b": "The FTSE 100 is a big group of the one hundred most valuable companies listed on the London stock exchange. Stocks are tiny slices of ownership in a business. Banks and energy companies pushed this group higher. They managed to beat worries about artificial intelligence. Financial and energy shares both advanced.",
+          "i": "The FTSE 100 climbed as financial and energy equities gained ground. Major lenders and energy producers outperformed despite ongoing jitters surrounding artificial intelligence. Financial and energy stocks advanced during the session. The index shrugged off broader sector pressures.",
+          "a": "The FTSE 100 outperformed via strong impulses from the banking and energy complexes. Sector constituents absorbed artificial intelligence jitters and pushed higher. Financials and energy names bid up the broader index. Index weightings in these sectors offset declines elsewhere.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZE53LVlQVURnZ09SVlhqaGZPcllvc1FUVDdXYnFKeHh1dXVCOWs4X2ZHLUh3WlI1ZE5PcnNJcVZRLVZSbWtvNWROOEVtdGN3d05yZjltQ0R1c1dpRkZicHZmODZqSEJadzBRZTdxbVRHVDZLcUk5N0d5T0lxYmxLemN3?oc=5",
-            "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObVFHTUU5dTBVWXcxSUVGMjF3MFNfcnBVZk1QbFhldHY4cXczNDRBMTFmOWx0TTgwamV6UWxralFKWXBfZEZXUngyY3hEUEN0dld2N3Z0d3RyR3I5YWl5S0RreHF2VjlmenVjZlNyZjRYc3NjbGhIcXk1czB4d0UyZE9oR0tPTkZaTjJXYTctWm43UTZfemktTXY3MW05WE5EZjB6YlFnYUtFbFRWOEVEMjY0aGE1RExJYzBQM196UHUtUy1ZYThEY1pBZDhhRGNsVmotc2JoNlpGSG8?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa3d6RjBrVVhxM1ptTGRjS19NZUdjRWFNZ1RnUVpmTFY4V0pma0FhNkt1NUdCb1RzblZCYWgzSzQwdTFUeXptZGc5bnJlZkN3ajJBaUxXVUtaeHdpQ0JZUlhYem5fLTFvQUl1YzNyYXg3eVFoS183Ry1yN2tPeWxkdQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1Z1RGNEVlF2alRMeVZ1X045RHZ1MHd0M1pUc3MzOE8wbFBwWkpPSU1Db2tZYVF6ejQyYUZPZlVLMTBhZzBCNXkyTWJCR3FjSDZxUDJ6Ml9MSVl6RzRmaHUxdngxcGRCR0hWNU5PUnVmRDdBMVZkVXR5VXY0UUFWN1JpejJNSDZ5bEZCbEo3R1lHWThLelM0Wk94R2l5MDFodElyeEBLaDQ?oc=5"
+          ]
+        },
+        {
+          "t": "Pound Edges Up Ahead of US Data",
+          "src": "Investing.com · FXStreet",
+          "b": "The pound is the official currency used in the United Kingdom. Sterling edged up slightly in value against other currencies. Traders waited for important inflation data from the United States. Inflation is the speed at which prices for everyday items rise over time. The currency ignored a downward revision to past economic growth.",
+          "i": "Sterling edged higher against major peers ahead of crucial US <span class='term' data-t='inflation'>inflation</span> figures. The UK currency shrugged off a downward revision to domestic gross domestic product figures. Foreign exchange markets kept focus on external data releases. Sterling traded with a firm bias despite the domestic growth downgrade.",
+          "a": "Sterling drifted higher against the greenback prior to the release of US <span class='term' data-t='inflation'>inflation</span> prints. The currency ignored the downward revision to third quarter gross domestic product data. Cross-asset price action showed domestic growth prints taking a back seat to dollar-block drivers. Implied volatility remained contained across the sterling curve.",
+          "gloss": "inflation",
+          "links": [
+            "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU2tfbjJOTEpIY1U4WWZCRFZPX3RrVDBjcUQ5N1l4YU9hMzNwZEVLTEFNODRONzZidndteFRIUUtyeTd4eGhSNlRteVVNajIwNlpvVlJTNFphdDlrV2NSLWFHQVZIN3Vza3FFdHp6eDgyaG9WR1VPUTU4VXRjbF9qLU5nLVpRaEJ6WW9LSEJqa0hrd090SXhoU0RoZnRFaDd6R2prNFRpVE1yMEFvbjNxamxTalpKUEptN1BpeVJXMVFZR0htdmJ3?oc=5",
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzVaZ3NxdE1QdGlwVUVPMTh6OHI3Z3ptNkJ1MTI4a2Jnel9rTmFKRTR6M3hERUFGYTNNOXVxczc0SFIzV3E1UEx1bkZiNmdRMl9LVFBFcWVRMHdnZFQ0YlZnTC1oSEl2WkYwUlZOQnJpakxhTVFIWDF0NEl6dDVLRmpTQV9UVFFkVVBWa1RHSml4V1pqNkkzQVBvNW5Lb0xhZWJMVlR2a0VKY2hLdVRxM0FxQ1RLVEE?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "No official political updates were provided in the daily news reports.",
-        "i": "No political developments or government policy announcements were published in the current feed.",
-        "a": "No sovereign or parliamentary updates featured in the reporting sources."
+        "b": "The government runs on budgets and economic plans. Officials recently changed how the budget is presented. They moved from using leather briefcases to digital tablets. This change brings the annual financial statement into modern times.",
+        "i": "The government transitioned the annual budget presentation format. Officials replaced the traditional leather briefcase with a tablet device. The shift modernised the delivery mechanism for fiscal announcements.",
+        "a": "The administrative apparatus modernized the budget delivery mechanism. Officials abandoned the legacy leather briefcase in favor of tablet hardware. The procedural shift marked a break from historical presentation traditions.",
+        "sources": {}
       },
       "timeline": [
         [
-          "21 Dec",
-          "Sterling announces a $30m funding round led by Lightspeed and Ribbit Capital."
+          "22 Dec",
+          "FTSE 100 rises as financial and energy stocks advance while the pound edges higher."
         ]
       ]
     },
@@ -171,191 +175,192 @@
     "Japan": {
       "iso3": "JPN",
       "label": "Japan",
-      "sub": "Japan market updates, currency movements and corporate news",
+      "sub": "Bank of Japan rate hike, corporate moves, and wage demands",
       "ind": [],
       "stories": [
         {
-          "t": "Dollar and Yen Exchange Rate",
-          "src": "BigGo Finance",
-          "b": "The exchange rate for the dollar and yen sits in the upper 161 range. Traders navigate nervous conditions during a quiet Christmas week. U.S. consumer confidence data and fears of currency intervention collide in the market. The dollar-yen rate holds in the upper 161 range.",
-          "i": "The dollar-yen rate trades in the upper 161 range during thin Christmas week liquidity. Market participants weigh U.S. consumer confidence against potential official intervention. Traders monitor the Bank of Japan core <span class='term' data-t='inflation'>inflation</span> metric alongside the U.S. consumer confidence index. The dollar-yen exchange rate stays in the upper 161 range.",
-          "a": "Dollar-yen hovers in the upper 161 bracket amid thin holiday liquidity and looming intervention risk. Price action reflects the intersection of U.S. consumer confidence prints and Bank of Japan core CPI releases. The implied volatility surface prices acute tail risk around potential Ministry of Finance intervention levels. Dollar-yen finishes the session in the upper 161 band.",
+          "t": "Bank of Japan Raises Borrowing Costs",
+          "src": "NewsBreak",
+          "b": "The Bank of Japan is the country's central bank, which sets the cost of borrowing money. It raised its main interest rate to 1.5%. This is the third rate hike of the year. Central banks raise rates to slow down borrowing and spending.",
+          "i": "The Bank of Japan lifted its benchmark interest rate to 1.5% in its third rate hike this year. Higher borrowing costs alter the monetary stance as policymakers attempt to manage <span class='term' data-t='inflation'>inflation</span>. Commercial banks adjust lending conditions following this central bank decision.",
+          "a": "The Bank of Japan delivered a 1.5% target rate via its third tightening move this year. This policy shift forces a reassessment of the <span class='term' data-t='carry'>carry</span> trade as domestic funding costs rise. Rate expectations must now re-price terminal yields higher.",
           "gloss": "inflation",
           "links": [
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3My11amhaSlVxbEtlNWVjeHNiYnVQX0dIeW5iQTVDbkw5UXBlYllXcVFxUGUyc0Z6aGFoMkJEZ0RWbC1mamJhLVpwTEc2OHpBUmV2T2VXcUZkT1RLSVBWRm9BU28zYzBpWE1uNzFXWjdrRHQzbGc?oc=5",
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VNlp0S01kMkRrcmU1V3BXUVJEQmN3Skl1Y0xzaVpiMWN5NG11bXhpd1I4MEV1ejRiQUVrTGlKeWhDYVhZQ3ZhLXBNZHpnZzNkZWZBZU5PYVZWREVSWE1fNkM3X0dfZmVJbWlTc3pieXNWLWl6VlE?oc=5"
+            "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDJyU01reVNxMVhrbHVqMElBc0F1Y1ltdWFvcjhhWll1UW9peG9nYzlzOTBXeUVvb3N4c3RzQ3hHS0dreHRzVjVfVWhqNmZZaW1lWHF0MmVsbzBKa2hyX3hqV19ERWFsTkJxWlRaa3RxSVUzbE9lc1FfNEE0Ullpc0hhQlJCdVphSG9iRHVJX0ZuanMyejJHRnJRT0doaTM1eVpZbFpKQlJJWDU0T2hlcWlKT29OZm9TdmppbHN6aklNLUk?oc=5"
           ]
         },
         {
-          "t": "SoftBank Stock Rises on Arm Rally",
+          "t": "Nissan Labor Union Targets Pay Rise",
           "src": "TradingView",
-          "b": "SoftBank stock jumps 6.9%. A rally by Arm lifts the value of a $180 billion stake. SoftBank stock rises 6.9% as Arm shares rally.",
-          "i": "SoftBank shares jump 6.9% following a strong rally in Arm. The move boosts SoftBank's $180 billion investment holding in the chip designer. SoftBank stock climbs 6.9% on the back of Arm's gains.",
-          "a": "SoftBank equity rallies 6.9% as mark-to-market gains on its $180 billion Arm stake flow through to the parent valuation. The underlying appreciation in Arm shares compresses the holding company discount perceived by equity investors. SoftBank shares close up 6.9%.",
+          "b": "Workers at Nissan want more money next year. The labor union will ask for a base salary increase of 15,000 yen or more per month for 2027. Labor unions negotiate wages with company bosses on behalf of workers.",
+          "i": "The Nissan labor union formulated its wage demands for 2027. Representatives will seek a base salary increase of 15,000 yen or more per month. Corporate wage negotiations will determine labor costs for the automaker.",
+          "a": "The Nissan labor union tabled a base salary increase demand of 15,000 yen or more per month for 2027. Wage settlements of this magnitude influence broader macroeconomic wage-price dynamics. Analysts track these figures to gauge domestic consumption resilience.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMldfME45VFB6Y1Y5LVlvTkFlMlJpLW51Vkt5UEhCUFJPdU5SS0xWZjFqSTh2UXotQ3VwT29yNVVvTnpXMm02ZjB6cGtObzd2bUpwUkgxcEo4S0d5X0lSek5JYzZ6TUx0M0lWRkY1T3V6M0F4ME0ycmRVYXZIT2RfN1Z2U3lWaW4tNHFFMFhwOER4YlQ1ZkdCWUsyN2hxdEg2NFBuTEFlZzJUMjdySklHaVFYTlJfR1lETlQ2Z0RvUTF4b0U?oc=5"
+            "https://news.google.com/rss/articles/CBMihAJBVV95cUxPOGtCcGFFZHMzczRuWFNrXy1DeDgxMm1GMXlhZmVxQVJ6OW8yOTgtelV1WkM1SktxS0tManFXdHF1alAxNGJHb1RtUlZCeV9BUFkzM1Q4OGFlYWw3dWFVd3lRWkJBZndlQWZwSzhBRGpfRnN4U3J3Y1dZYzI3b1RyQnd3SXc5b0VmRGQwRTVtTmJ0MkM2Nm9Td241WHcweG0tUWl2NVNuQ2F2OV80YlhNY2NzeUhkdjlQZUs3YS11TEZnbVRaVXJoUGpfdnBicGRaOG01SVVNUGNWTWtfSzZYbmxFZE1KOXMzUDlObjhFd0U3S0lsdW1ZcTQ0VjVqY2k5TDNFOQ?oc=5"
+          ]
+        },
+        {
+          "t": "Sony Drops Tamron Acquisition Plan",
+          "src": "Digg",
+          "b": "Sony decided to stop trying to buy lens maker Tamron. Sony had previously made an offer to buy the company. Nikkei reported that the deal is now canceled.",
+          "i": "Sony abandoned its takeover offer for lens manufacturer Tamron according to Nikkei reports. Corporate dealmaking activity changes as Sony withdraws its acquisition bid. Tamron remains independent following the termination of talks.",
+          "a": "Sony scrapped its proposed acquisition of lens maker Tamron. The transaction termination removes potential corporate synergies from Sony's imaging division. Market participants recalibrate valuations for both entities following the abandoned offer.",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6bkxPZ1o2am0zdXFCSkJHVEppcWxjREg2ajk2dW1ZdklWd3RjLVJ2STFtNGFuMXFMcjNDMURnUjBTZjZRQlRjdzN1V2lEVEFzV0E?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Prime Minister Takaichi faces a debate over political spending on makeup. The Bank of Japan also faces political tests for its rate hikes in 2027.",
-        "i": "Prime Minister Takaichi encounters political debate over makeup-related political spending. Meanwhile, the Bank of Japan faces a political test regarding its rate-hike trajectory for 2027.",
-        "a": "Prime Minister Takaichi navigates domestic political scrutiny over cosmetic-related political expenditure declarations. Concurrently, the Bank of Japan confronts a challenging political landscape ahead of its projected rate-hike path in 2027."
+        "b": "Japan is launching a new satellite to watch foreign space objects. The satellite will monitor Chinese and Russian killer satellites. Yamanashi prefecture will also start charging over 10,000 yen per five minutes for helicopter rescues on Mount Fuji.",
+        "i": "Japan plans to launch a satellite designed to monitor Chinese and Russian killer satellites. Yamanashi prefecture introduced a rescue fee of over 10,000 yen per 5 minutes for helicopter operations on Mount Fuji.",
+        "a": "Japan scheduled a satellite launch to track Chinese and Russian counter-space assets. Yamanashi prefecture instituted a tariff of over 10,000 yen per 5 minutes for Mount Fuji helicopter rescue operations."
       },
       "timeline": [
         [
-          "21 Dec",
-          "Japan PM Takaichi faces debate over makeup-related political spending."
+          "22 Dec 2026",
+          "Bank of Japan raises interest rates to 1.5% in its third rate hike of the year."
         ],
         [
-          "21 Dec",
-          "SoftBank stock jumps 6.9% as Arm rally lifts $180 billion stake."
-        ],
-        [
-          "22 Dec",
-          "Bank of Japan core CPI and U.S. consumer confidence index due."
+          "22 Dec 2026",
+          "Nissan labor union prepares to request a base salary increase of 15,000 yen or more per month for 2027."
         ]
       ]
     },
     "China": {
       "iso3": "CHN",
       "label": "China",
-      "sub": "Export controls, corporate share moves and trade figures",
+      "sub": "Zhifei Bio drops GSK, BY-HEALTH funds Moonshot AI",
       "ind": [],
       "stories": [
         {
-          "t": "US Chip Export Restrictions and Corporate Debt Actions",
-          "src": "Nikkei Asia · BigGo Finance",
-          "b": "The United States Congress passed strict new controls on shipping microchips to China. Microchips are the tiny computer brains inside electronics. Meanwhile, a Chinese technology firm named Dreame Technology denied a rumor that it owed 20 billion yuan. Greenland Holdings saw its shares close below 1 yuan for the second consecutive day. Zhang Yuliang and 32 other executives plan to buy shares as the firm launches a 100 million yuan buyback.",
-          "i": "The United States Congress enacted sweeping export controls targeting semiconductor shipments to China. Dreame Technology rejected reports alleging a 20 billion yuan debt burden while confirming payroll adjustments and its withdrawal from the 2027 CES. Greenland Holdings witnessed its stock close below 1 yuan for a second straight day, prompting Zhang Yuliang and 32 executives to purchase shares alongside a 100 million yuan buyback.",
-          "a": "Legislative measures from the United States Congress established comprehensive restrictions on semiconductor transfers to China. Dreame Technology formally refuted a 20 billion yuan liability claim while acknowledging operational payroll recalibrations and a 2027 CES hiatus. Greenland Holdings experienced consecutive sub-1-yuan closes, triggering an insider equity acquisition program led by Zhang Yuliang and 32 executives via a 100 million yuan share repurchase scheme.",
+          "t": "Zhifei Bio Ends GSK Partnership",
+          "src": "36Kr",
+          "b": "Zhifei Bio stopped working with GSK. This hurts its vaccine business worth 10 billion yuan. Zhifei Bio faces a decline in this unit now. The partnership has officially ended.",
+          "i": "Zhifei Bio terminated its partnership with GSK. The move impacts its 10 billion yuan vaccine business. The unit now faces a sharp revenue decline. Zhifei Bio must adjust its operations following the separation.",
+          "a": "Zhifei Bio severed ties with GSK, jeopardizing its 10-billion-yuan vaccine franchise. The structural loss threatens top-line growth for the segment. Market participants are recalibrating valuation multiples for the division's contraction.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHplN2xaVWhnVU95MEVYRkF2QTBzWGY0M2pNVUJFS0YxVS1ORUFHcDBjQTRLSU81WTMtN2k3VWlzbVd4cmlFeDhBdkIwX3hSV2FzUEFsV2RhellrN2JFRWtwWkVidWtQNTBiUTNWRmkwR1MzOXd6U3R6M0JLazZuVnVPZXF4azI2QzVzcVhSSUE5Q1A3WS1NS3o1VUNJNGtHb1g2TW9NZVZFYUlTNEVzYW1hZXdIQTl1LWc?oc=5",
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VRlRmYS0tbERiakp6Z3pGeW1fNk82TGdEZE96X2FVSF9TU2RaWFdYM3c0WW1PWmoyVG9oRUNwaW1qWFoyenBQYzhNYXNWdmJqZG5pWXJTckgxeE9CVk5WMDF6aDlDYjlJajJ1Sm1SLXozVlNOc3c?oc=5",
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ueExoMzlGWHY4MVVod0RBX2JSbHBFN1lFdWdRNFYyWEtUYXEtRmpxeWRybnRkWGl6UkNsQkpPeW5ZS3JNdGdPQjk5MXBIeHNxNUtzZi1PN2pxTnhJTmp3WWxlQTBoSFYxWGsxc1ZaWEU4ZEFqbGc?oc=5"
+            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iN1l4RENKcFZya0pzX3gwNWFXRDN4TjFleDBHNDlxd1BaQWtYc2FSN2hyM3JXUFVHNmJidG5YUVBxTEc0bHBlTUNGekRUTUpUQlNV?oc=5"
           ]
         },
         {
-          "t": "Arctic Gas Shift and Beer Deficit Surge",
-          "src": "marketscreener.com · Vinetur · Nikkei Asia",
-          "b": "Russian leader Vladimir Putin launched a massive Arctic gasfield that was originally planned to send gas exports to China. In separate trade data, China saw its beer trade deficit more than double during November. A trade deficit means a country imports more than it exports. Japanese business leaders also met with a Chinese vice premier in Beijing.",
-          "i": "Vladimir Putin inaugurated a major Arctic gasfield previously designated for exports to China. China recorded a more than twofold expansion in its beer trade deficit during November. Concurrently, Japanese business executives traveled to Beijing to hold meetings with a Chinese vice premier.",
-          "a": "The commissioning of an expansive Arctic gasfield by Vladimir Putin diverted supply lines originally slated for Chinese intake. November data revealed a greater than 100% expansion in the Chinese beer trade deficit. Bilaterally, Japanese corporate delegates convened in Beijing for consultations with a Chinese vice premier.",
+          "t": "BY-HEALTH Invests in Moonshot AI",
+          "src": "36Kr",
+          "b": "BY-HEALTH put 700 million yuan into Kimi. Kimi is part of Moonshot AI. BY-HEALTH bought shares in Moonshot AI's F-round. This is a very large investment.",
+          "i": "BY-HEALTH injected 700 million yuan into Kimi. The funding covers a subscription to Moonshot AI's F-round shares. The capital injection expands BY-HEALTH's tech portfolio.",
+          "a": "BY-HEALTH deployed 700 million yuan to subscribe to Moonshot AI's F-round equity. The strategic capital allocation deepens corporate exposure to the artificial intelligence sector. The transaction values Moonshot AI within its latest funding tier.",
           "links": [
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGl2NmNZZDExUTRWR0Nudy1PcVBCNjlESlF4VTFtcDJEUTFES3U2R0NVSDlfY3l6a1ktbDJ1M29ENFBxNUV1T2ZEbGJQVWhoNWVhcmIyUnRqOXJNNTROSGdaUGhHbldSeUlseUd4MUdXTWtfemhLbkwxT0tRd1FiaUVyVUJHOXI5a1VaSHMwU3BRcTdrQWlIN2V4X2QyVXhfM1dlSDJDTV9JZlp2Q2NuTTFBYkpnR3FQbkt1YlRR?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOG5pX2dQcVJoT2NXS1NyOFdtZUhUREZEWTVEcjZXczBvWnlULUJ4NHJGNDE1bUJ1UWlIMlpaWFdHMEpkOEo2TTZVRFc5eFlGSFhHZk02eWZJRnowWlVxUXJRaExLSG04TktkX2xJdDZUX2x3RWZ3YnZyQVQzR2tTbEVNR1JKLTAteE5TOVFZbVdxUDkxVGtHdUFBcEo2dTFUZU9xcdIBqgFBVV95cUxPX1RwTExVaWFUUERmbVAtdWVqWGd3V3RsOFhvaUFxakxGRkRMeC1IX1J6Wjk1OXlqelk5V1NoR2FJUEZvZmRKZWVuVWlmMFJCUjhSV3ZmNHM5QTE1bkRFQ0ZNMkozQm9fOXNmdnQyLTRpSndld2VTeE9xUzY1eHRsTE5KV2RLOExHTkk4MzEybGNfaDMxaWFGUnJFZy1JaEFQUzRHbzZLcjhzUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWpsR0J3Z19Wc2dudGZNbmFIUXpqWW9kWHFMZUxxTWhsSDU2NVNxLWJDZF9HbS1ORUg4NVp2cW40MDRlYWd1R1B6ZXBCbndibE5NeW53ajAzNHAydzY1TlZaWG9kNTZwcVJKSmNITUV2ME5NRHVpYzhlVUlMNzVWelpDRkF1ZlNrUVoyWWNNM0RTSVo3QXk1RVJhdDlES0hyN2NhdmVidmJPNWhWZVIwUElxbElKdk84U2Fzc0dPY1pZcGFVLV9INTAzN1NnOEhSSUxnMjRfRQ?oc=5"
+            "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwR3VOOVlpUXVISTZDVjJPVlRuSTM4dldOWWROM2cwQ3RFckxBM0VYSUdISWpKTU5Eb2V0MG10UGFMNkV3Zk9hMWJOY19WVFd4WlFn?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "US lawmakers discussed trade policy and export restrictions targeting Chinese industries. Congressional hearings involved testimony from Commerce Secretary Lutnick regarding exports to China. Officials navigated overlapping tensions between industrial manufacturing and foreign trade limits.",
-        "i": "United States legislators scrutinized trade protocols and export restrictions concerning Chinese commercial sectors. Commerce Secretary Lutnick delivered testimony addressing export oversight before parliamentary questioners. Policymakers balanced regulatory enforcement with ongoing international commercial demands.",
-        "a": "Legislative oversight committees examined cross-border trade restrictions and export governance frameworks directed at Chinese entities. Commerce Secretary Lutnick faced legislative inquiry regarding export compliance enforcement mechanisms. Diplomatic and commercial channels continued to process bilateral industrial friction points."
+        "b": "Putin approved a gasfield that was planned for China exports. The gasfield will change where the gas goes. Russia made this decision recently.",
+        "i": "Putin approved a gasfield previously slated for China exports. The redirection alters bilateral energy flows. Moscow authorized the change independently.",
+        "a": "Putin greenlit a gasfield formerly designated for Chinese export channels. The pivot diverts expected resource volumes away from the eastern partner. The administrative sign-off alters regional energy architecture.",
+        "source": "The Moscow Times"
       },
       "timeline": [
         [
-          "21 Dec",
-          "US Congress passes export controls on chips"
+          "22 Dec 2026",
+          "Putin approved a gasfield previously slated for China exports."
         ],
         [
-          "21 Dec",
-          "Dreame Technology denies debt claims"
-        ],
-        [
-          "21 Dec",
-          "Greenland Holdings announces buyback"
+          "22 Dec 2026",
+          "BY-HEALTH invested 700 million yuan in Moonshot AI."
         ]
       ]
     },
     "India": {
       "iso3": "IND",
       "label": "India",
-      "sub": "Stock indices decline and the central bank reviews risk",
+      "sub": "Indian equities slide and rupee weakens amid oil price rise",
       "ind": [],
       "stories": [
         {
-          "t": "Stock Indices Fall as Foreign Investors Return",
-          "src": "TradingView · IndiaWest",
-          "b": "Share prices are a way to own tiny pieces of companies. An index is a group of these shares tracked together to see how the market is doing. The Nifty index fell for the third straight session. The Sensex index recovered 640 points from its lowest point of the day.",
-          "i": "The Nifty index dropped for the third straight session while heavyweights in IT and banking weighed on the market. The Sensex recovered 640 points from its lowest point of the day. Foreign investors returned to the market during the session.",
-          "a": "The Nifty extended its losing streak to three sessions, holding the 25,900 level while the Sensex rebounded by 640 points from intraday lows. IT and banking heavyweights exerted downward pressure on the benchmarks. Foreign institutional inflows supported the intraday recovery.",
+          "t": "Sensex Drops Over 1,000 Points As Stock Markets Fall",
+          "src": "The Week · Multibagg AI",
+          "b": "The Sensex is a big list of important shares in India. It dropped by more than 1,000 points on Tuesday. Stock markets are places where pieces of companies are bought and sold. Investors got worried as crude oil prices went up. The Nifty index also slipped below 25,300.",
+          "i": "The Sensex shed over 1,000 points during a sharp sell-off on Dalal Street. Equity indices retreated as crude oil approached $90 per barrel. The Nifty index slipped below 25,300 amid the broader market decline. Higher energy costs pressure corporate margins and equity valuations.",
+          "a": "Indian equities experienced a severe contraction with the Sensex dropping over 1,000 points. Brent crude approaching $90 per barrel served as the primary macroeconomic shock transmitting through import-dependent domestic sectors. The Nifty breached key technical supports below 25,300, forcing leveraged long positions to unwind.",
           "links": [
-            "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDYwRm9Uanc5OHVaMWZ2dmJsbXlxUVQ5enBMWjdrZThmUFJiMC1DM2hQaV9Bb0JFeHRvMVNSdGpaQU02Njk1STk1WVJQZHB0b0tVNHA1QjM5YVpSVDVWUGlmYW5wbUplTkpYb29mZWR4WkdaSTRYY29PbGx0UVhIY1ViUnZzclBjOXVxZDRsOWdrUWNCclNSMUFNS3VYa1BmYnBsZC1WeGRwWEdXRzJ5V01NRXNtLUhqVzM1elVfZm9aMThIMkoxRktET3AzdWMza3dodndMcFo3QQ?oc=5",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkxuc0RZeGRxUFNJMmlRZWlIWUlBT3c4MkQwcktFLXFEZWRyVUtGcE5pUG12aHd3NXROcWpxX09YOXFRak10LTFEQjFjNGZQbktlTjdQQlBFUWRoSWNCeUhKLTZwMUNxTU01ajhnalJ0TkR6LVVPQmJ0Z0xfckRFTS1qRmJzaHM?oc=5",
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpmNHdPcXdxV2IwQVJXNkQ2Nm52eDFnS3FBaWpQYlNRRFk1MmV4NVRQT056RHBsS1J2UmQtckZ4bm0wYng0WUdOblZ2VlAxbWVNODZzWlVRU0hMdC1zckVSWDRPeDlkMXBhWHlzYm5HdWE5ZHRBVkZuazBoTFNSb25pX2NQN0d0b0tzWjktbVR5YlV1NWVEMVVIX3BteVRhekNZUmxFYVhlSm5rWEx5MmxKZnhnc21hQUNMc2hsNnFWYzlHTmcxY1VGZHE?oc=5"
+            "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXAwNmRlZDJuNmNiQzlHcjM5cGUwejFPdkR3eHNuSXlDdWVRMXZmOElBUzI0dlFIRlBoM3lnVHJLN1ctaHJRR1RJY1VjVGJYOUQ1UGRiOHFrMjRxVFhDSzRGaWs2YjJiTWtBRzBDU1A3WDZMUVY3YzZFOEFVdmlVOGdiVjQwMTFxcVZ0Y0ZUX1VGOXFsczM0S3hsRzNIX29xTzVOX2JpXzNBOWhsYUxUd1duNGlFMWZ0QzFTNERoONIBxAFBVV95cUxNYkxmcGJZYjBZUG9FNF9ObzU3czNaV0IwcWJjUWh6ZUhuLWJNZHFfblVXeGh4cTF1eXlqTEtfZEdLSkhRWWNtVGNvZFA1MkFfSld1S1BoTTlFdUFmRHlOTW1Kcm5qcTloc0FZMy1nX3B1NzFienlNc296OGNORm1DbEllaGlVMzlrdURyQ1NNeXJ5RUM4eWNUUFlFX3ZuSklvUGhqejNobjVYM05sQ0JvTkJDRlhWZHV5ejBxQ1JMVG9qTngx?oc=5",
+            "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQlQxQTExSlZEdWVEb1FnUXNDbHdyMW9BT08yeno2TWZaajVtUlhPWXV4VU9vbDJnaGJNbEl4LV9ndldCR2RicTFyeElFbEJSc0U5SXpIZU4zcVNuZWlOQk0tNEFiUmVOUjMzdjFtSE9SekhiZkNPaVFOVlFNblVLbHVB?oc=5"
           ]
         },
         {
-          "t": "Reserve Bank Sub-Committee Meets in Mumbai",
-          "src": "Reserve Bank of India",
-          "b": "A central bank is a government bank that manages the money supply and interest rates. The Reserve Bank of India held a sub-committee meeting in Mumbai. Governor Sanjay Malhotra chaired the gathering.",
-          "i": "The Financial Stability and Development Council Sub-Committee met at the Reserve Bank of India in Mumbai. Governor Sanjay Malhotra chaired the session. Officials reviewed major macroeconomic trends and emerging financial risks.",
-          "a": "The Financial Stability and Development Council Sub-Committee convened at the central bank headquarters in Mumbai. Governor Sanjay Malhotra chaired the proceedings. Participants evaluated domestic and global macroeconomic trends alongside systemic financial sector risks.",
+          "t": "Indian Rupee Falls Against Dollar As Crude Oil Spikes",
+          "src": "Deccan Herald",
+          "b": "The rupee is the money used in India. It lost value for the fifth day in a row. It slipped by 39 paise to reach 92.79 against the US dollar. This happened because Brent oil prices spiked and a strong dollar created pressure.",
+          "i": "The Indian rupee logged its fifth consecutive session of losses. The currency slipped 39 paise to 92.79 against the US dollar. A spiking Brent crude price and a firm dollar weighed heavily on exchange rates. Currency traders adjusted positions as import bills expanded.",
+          "a": "The rupee extended its depreciation streak to 5 sessions, settling at 92.79 per dollar. Brent crude spikes compounded current account pressures while a firm dollar index exacerbated capital outflow vectors. Importer Hedging demand for foreign exchange accelerated the currency's downward momentum.",
           "links": [
-            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
+            "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZmJZY25pVHNIajVUTmhpNmozSTlaSFdQSV9rOHczX2pKVVR1VnE5REh3MlBuOE5sdkJHQVFMTW5lT0NTX01kc2hkb2lCcGlRTl9NME5ZQlI1bjk5eVpFSlQ2d3BOeTQ4cS1mUkUydjE3aDIwNkpQV21zYXNaNDREOU9sN2Z5UWtwU3dNdk1PcXNwWFBWN0UwU3N0VnRHSG1EYWlXb2VZRFZNOEJ6N3VEd0tHZjdBVnN1YUttOTNHLWRyLXJLNmFjYXVucV9pNmFhdW50WGNMNzlxSkRaS3lERlpjdFhQZw?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "The government announced plans to sell four types of dated securities to raise 33,000 crore rupees. The central bank scheduled a 28-day auction to lend 1,25,000 crore rupees to banks. The central bank also issued new directions for secondary market transactions.",
-        "i": "The government announced a re-issue of four dated securities to raise ₹33,000 crore. The central bank scheduled a 28-day variable rate repo auction for ₹1,25,000 crore under the liquidity adjustment facility. The central bank also released final directions for secondary market transactions in government securities.",
-        "a": "The administration announced a dated security auction totaling ₹33,000 crore across four maturities. The central bank scheduled a ₹1,25,000 crore 28-day variable rate repo auction under the liquidity adjustment facility to manage systemic liquidity. The monetary authority finalized directions for secondary market transactions in government securities following earlier draft consultations."
+        "b": "The Reserve Bank of India issued new rules to control functions after getting feedback from the public and companies. The bank also raised money by selling state government securities.",
+        "i": "The Reserve Bank of India issued amended directions harmonising and consolidating control functions for all regulated entities. The central bank also conducted auctions for state government securities across multiple tenors.",
+        "a": "Regulatory frameworks underwent consolidation as the Reserve Bank of India finalized amended control function directions following stakeholder consultations. Concurrently, state governments raised debt through scheduled yield and price-based auctions of securities across varied tenors."
       },
       "timeline": [
         [
-          "25 Jun 2026",
-          "Reserve Bank issues draft directions for secondary market transactions in government securities"
+          "10 Jun 2026",
+          "Reserve Bank of India issued draft directions on control functions."
         ],
         [
-          "21 Dec 2026",
-          "Reserve Bank holds sub-committee meeting and announces a variable rate repo auction"
+          "22 Dec 2026",
+          "Sensex dropped sharply and the rupee weakened as crude oil prices rose."
         ]
       ]
     },
     "Brazil": {
       "iso3": "BRA",
       "label": "Brazil",
-      "sub": "Equities rise as agricultural conditions shift",
+      "sub": "Petrobras payouts, jet fuel funding, and corporate leadership",
       "ind": [],
       "stories": [
         {
-          "t": "Ibovespa Rises on Mining and Energy",
-          "src": "AD HOC NEWS",
-          "b": "The Bovespa index tracks the performance of major companies in Brazil. This main stock market index closed 1.41% higher at 167,388 points. Gains were driven by companies named Petrobras and Vale.",
-          "i": "The Bovespa closed 1.41% higher at 167,388 points on Monday. Trading activity in mining and energy shares lifted the index. Petrobras and Vale led the upward movement.",
-          "a": "The Bovespa settled up 1.41% at 167,388 points, with intraday direction controlled by buyers. Strong performance in Petrobras and Vale anchored the session after earlier mining gains of 0.98%.",
+          "t": "Petrobras Announces Dividends and Funds Jet Fuel Project",
+          "src": "Moomoo · ESG News · AD HOC NEWS",
+          "b": "Petrobras pays money to its shareholders, called dividends. On December 23rd, 2026, it will pay 0.12818 USD in regular dividends and 0.2923 USD in special dividends per share. Shares are pieces of ownership in a company. Petrobras also gives 5.2 million dollars to CNPEM for a crop-waste jet fuel project. That project turns farm waste into fuel for airplanes.",
+          "i": "Petrobras sets its ex-dividend date for December 23rd, 2026, offering a regular dividend of 0.12818 USD per share and a special dividend of 0.2923 USD per share. The company concurrently allocates 5.2 million USD to fund a crop-waste jet fuel project with CNPEM. These capital allocations occur alongside a two-year extension on its Mexilhão gas waiver and resumed flows at Albacora.",
+          "a": "Petrobras schedules its ex-dividend distribution for December 23rd, 2026, comprising a 0.12818 USD regular dividend and a 0.2923 USD special dividend per share. Concurrently, the state-backed firm commits 5.2 million USD to a crop-waste sustainable aviation fuel initiative with CNPEM. Operational updates supplement these capital returns, highlighted by a two-year extension on the Mexilhão gas waiver and the reactivation of Albacora production.",
           "links": [
-            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcmdXSDFMM3FibElUNVZYelhUbDVrRXBMVUQ5cHBmREtwdkw5MUJRbk9RcmJJRTlFYVdWWGJra19Eb2FfYVVkX0RMOGN5UzZtd3RjZWp5c2lRdGdoV212V1JoTG5sLTZTNjVwZkZ5dU5KTFRNTkxDb1hvMTVtLWZ4aW9qSDdVX2ZOeHV2Mk9aRW5sWmhHYW16d0twY3JaUkVWWFZkb29xLVdTREd0QWVKZnlRVzBFUjB2SUlDNnBlQnNLbWFyLUxuUA?oc=5",
-            "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbGxGY0RtUjBPZWdLR29Fa1g5dk1lYzE4NFZRM211emx2a0ZweTBXMFljbFl4dWI5MmUzVTBFeXNRcnZnWVJ3bUhJME8tckhDSlU1TEVxWWw2RjdhUDlXTm56Y1owdEJBUlAydmYyVmZMNFBETExETVFRbTJpUlZSMmNQczV1YUdMSFdUMmRoR05ZTU1kRExobzBLUjNzUDNkMDg2Z0l5eVo4NXVFYndZRmtTYmhKaXI3SnRYeEhHckJsNGZC?oc=5"
+            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGFhQ2UzNHMyMl9ieHk1Rjg5RGdiR2FGazJ3UVROMWs1QVQwaHcwaktJdUx5X1V4cmdyTGNLU18tX2k3Q3J1czNYRnlqZV9YMDlPbUc5V0x6OU5sRWx2Z2RObkxLY3MybXh1a0JCeTE5MG9SVnpkbE5lSG9qMFNjX3FkRjVIZWV3ZHFpSW50NFZGbDd1YTc5UzdmN3gzNzBEX2hQUVIxTkx4Zw?oc=5",
+            "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyUkt0anUyTnd3RnNnLUEyb2Z3WldyR0dYdkZXRGJWcDVGdkdSNVhhRDBqZG1xTHc3cGlXVHZUVWI3dUVTMW1oMXpacjFqeEVLNGhMcFNZRTk4a1FwcmtJ?oc=5",
+            "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQW50ejVKNkZzUUtMYXVhVXFZcHR0ZWFhWVVzcUxheC1nSVZEdGlFWFMyZ09uU211TTBoRW9IUnhNRUo3VFk1R0U3dDdBdm82NF9mUHBlYjdRRHc4X1BRSGFlS2t3ZEpRN2JKYm5QUDUtQmhUODI5Z216eVJKMjhVVzBERU9RdkpnSElQbHFUdDk4SzdoSXZTQUsyeUpnczk0WTV6eks2Y2VrQlZxQTIyNk1oMG9kSEE3aExIYnd4M1hNb0hSTzVPSzZVNUQzVDM3V24ySXU0Z1Z1TlFNTmhjam4yWjRnWVdINHJ0UW4wdzlLcnJ3a2c?oc=5"
           ]
         },
         {
-          "t": "Agricultural Output and Commodity Pressures",
-          "src": "Nasdaq",
-          "b": "Coffee prices found support because rainfall in Brazil was below normal levels. Meanwhile, sugar production showed strength, which pushed sugar prices down. Corn and soybean prices rallied as weather conditions remained supportive.",
-          "i": "Below-normal rainfall in Brazil supported coffee prices on Monday. Strong sugar production weighed on sugar prices. Corn rallied alongside soybeans due to supportive weather conditions.",
-          "a": "Precipitation deficits in Brazil underpinned coffee valuations, while robust domestic sugar output exerted downward pressure on prices. Corn participated in a joint rally with soybeans, driven by supportive regional weather dynamics.",
+          "t": "Cosan Sells Rumo Stake and TIM Approves Payout",
+          "src": "AD HOC NEWS",
+          "b": "Cosan agrees to sell a 10 percent stake in Rumo to COFCO. TIM S.A. gets board approval for a payout worth 435 million BRL to investors. BRL is the currency of Brazil, known as the real. Both deals involve large Brazilian companies shifting assets or cash.",
+          "i": "Cosan agrees to divest a 10 percent stake in Rumo to COFCO. TIM S.A. secures board approval for a 435 million BRL shareholder payout. These corporate actions reflect ongoing portfolio adjustments among major Brazilian firms.",
+          "a": "Cosan executes an agreement to divest a 10 percent equity interest in Rumo to COFCO. TIM S.A. obtains board sanction for a 435 million BRL capital distribution. These transactions alter ownership concentration and liquidity distribution across domestic industrial sectors.",
           "links": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0V5Q0x5cTZ0YWhqX09DbXRrTUZlSVMyaWt1SkRnN21GSDhlRVlqbHFLMlVMRUI2RERrRzVDNVNsa2VmNDhTYnpwSXZLZmJnZXJpQ2doRGxHNUZHOXJkQUZlREQ4Y2RJeTZyR1I0N2phSnBmWGI4STZ6MHIyZkc1ZVpMUUFIcFdseGRCLQ?oc=5",
-            "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcExlTkdITS1tZnM0MFZmNDVyRGhrcG85T2lxenRUTGtDLUpiMUlUeVlKTUFOMEZ4WEMtNlR5ekVzNFNNYVE4a3ptZFBjbkZneEY1aWZTenUyVDEwWm9IYjBBU21LTjRyNERRSlVEOWhiY1hJd2hGNXVlYU9raXRIX1VoNHE?oc=5",
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXVoSnZwc3gtUDVLX05iQlNCX3FTRlhQSUxBTFR2ZF9iMFBnSzZQRmxaa2pKbjVnVm8wc1NwQVBaQlVCemoteUdYaDdpVW1KMWZfVExWTHo5eFgtcW9wVFpiOU1Ec2lJU0dNRGdXUXhtVW9uczJlM1U0U25GbjhvVUhrVHpZbGlZOVB2emRiQnY?oc=5"
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHg5Mng3SVdmZ2xUZWpvMC1jbjV0QnVzVEZmY0NvQkFjQ3ROVExjeTE5YzJtVjVIU0tUUGJsY3FEd0dGSVNyZXpFVmJJSGF6T2dJN3QyMEZpT29qSVNYOURvbFJhcENRdHZJUkxmUDlrSGJWejVoZ1RoVVh6LTZRQ1hGTU9qX29BRnBJWnoydDRUSEdOcGtnWHFqVlZlQllKNWpjR0owX1pZdExOVndSMjhMMDZaams?oc=5",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjJ2NDQ5SFZNUEQ3bnhZQjJGMjVqUDVJQzN6TktBSm9SU1pjcE1HVkcwMDFDWDBzSk51STkwUmZIaEpaaWdFMk1YZHN5SkVLZjNYNlVFWkl2cHBRMmxWT0hLdjNFRk5ranJ6SWV1bDUyZ055bmtZRTl5allPNk04aS0xREwtMnRGQldGRElEOVV5ald3UUg4eldZQ2VaNGlQLTBBckkzMzY0OXh5ejNR?oc=5"
           ]
         }
       ],
       "politics": {
-        "b": "Brazil diesel output dropped to a 10-month low as imports dried up. Bradesco Asset launched an exchange-traded fund in the United States to compete with the EWZ fund. Plans emerged for a urea-ammonia plant in Tres Lagoas to start operating in 2028.",
-        "i": "Domestic diesel output dropped to a 10-month low amid declining imports. Bradesco Asset launched an exchange-traded fund in the United States to compete directly with the EWZ. Plans for the Tres Lagoas urea-ammonia plant pointed toward a 2028 operational start.",
-        "a": "Diesel production slumped to a 10-month trough alongside contracting import volumes. Bradesco Asset introduced a competing US exchange-traded fund vehicle against the EWZ through BRAM. Industrial planning advanced with reports setting the operational date for the Tres Lagoas urea-ammonia plant in 2028."
+        "b": "Rabobank says fiscal credibility helps the Brazilian Real gain against the US Dollar. Fiscal credibility means a government manages its money and debts in a reliable way. The real is the money used in Brazil. The US dollar is the money used in the United States.",
+        "i": "Rabobank identifies fiscal credibility as a primary driver for the Brazilian Real to achieve gains against the US Dollar. Maintaining strict fiscal rules dictates currency strength in foreign exchange markets. Currency valuations fluctuate based on sovereign debt management.",
+        "a": "Rabobank links prospective gains for the Brazilian Real against the US Dollar directly to sustained fiscal credibility. Market participants price sovereign risk premiums based on central budget discipline and debt-to-GDP trajectories. FX transmission channels remain sensitive to domestic fiscal announcements."
       },
       "timeline": [
         [
-          "21 Dec",
-          "Bradesco Asset launches an IBOV exchange-traded fund in the US."
+          "23 Dec 2026",
+          "Petrobras goes ex-dividend with regular and special distributions"
         ],
         [
-          "21 Dec",
-          "The Bovespa closes 1.41% higher at 167,388 points."
+          "30 Dec 2026",
+          "Renato Meyer Nigri assumes the CEO role at Tecnisa"
+        ],
+        [
+          "1 Jan 2027",
+          "Marco Toledo takes over as CEO of Lansdowne"
         ]
       ]
     },
