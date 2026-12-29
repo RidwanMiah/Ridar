@@ -1,226 +1,707 @@
 {
-  "generated": "2026-12-28T17:45:00.264Z",
+  "generated": "2026-12-29T01:50:16.657Z",
   "questions": [
     {
-      "lvl": "a",
+      "lvl": "b",
       "tag": "United States of America · Equities",
-      "q": "What mechanism drove the compression of valuation multiples across major US equity indices?",
+      "q": "What happened to CoreWeave regarding the Nasdaq 100 Index?",
       "o": [
-        "An exogenous geopolitical shock and regulatory semiconductor restrictions induced risk-off positioning.",
-        "A surprise interest rate hike by the Federal Reserve forced institutional investors to de-risk portfolios.",
-        "Disappointing large-cap earnings reports triggered broad-based sector rotations out of technology.",
-        "A sudden contraction in commercial bank liquidity forced automated selling algorithms to liquidate holdings."
+        "It departed from the index, causing forced selling by passive funds.",
+        "It joined the index, leading to heavy buying by active managers.",
+        "It bought back its shares to avoid being removed from the index.",
+        "It merged with another firm to meet the index listing requirements."
       ],
       "a": 0,
-      "e": "The texts indicate that US equities retreated following regulatory restrictions on semiconductor exports to China combined with a military strike in Cuba. This exogenous shock compressed valuation multiples as market participants re-evaluated geopolitical risk premiums. The alternative explanations rely on monetary policy or earnings announcements which are not present in the source."
+      "e": "CoreWeave departed from the Nasdaq 100 Index. Index exclusions force passive funds that track the benchmark to sell the affected shares."
+    },
+    {
+      "lvl": "b",
+      "tag": "United States of America · Commodities",
+      "q": "Why did soybean futures drop on Monday?",
+      "o": [
+        "Trump made comments regarding China that sparked speculative selling.",
+        "China announced a complete ban on all American agricultural imports.",
+        "A bumper harvest report showed record global supplies of grain.",
+        "Shipping costs fell sharply due to a surplus of carrier vessels."
+      ],
+      "a": 0,
+      "e": "Soybean futures fell after Trump made comments regarding China. The remarks created immediate downward pressure and accelerated speculative selling."
+    },
+    {
+      "lvl": "b",
+      "tag": "United States of America · Equities",
+      "q": "Why did Upland Software move to the OTCQB Market?",
+      "o": [
+        "It voluntarily delisted from the Nasdaq Global Market.",
+        "It was forced off the Nasdaq after breaching minimum price rules.",
+        "It sought to raise capital through a large secondary public offering.",
+        "It wanted to join the primary index for technology companies."
+      ],
+      "a": 0,
+      "e": "Upland Software commenced trading on the OTCQB Market following a voluntary delisting from the Nasdaq Global Market. Secondary listings on over-the-counter venues typically involve lower regulatory burdens."
+    },
+    {
+      "lvl": "b",
+      "tag": "United Kingdom · Consumer Trends",
+      "q": "What is the recent outlook for UK consumer spending?",
+      "o": [
+        "Consumers prepare to spend less money as economic sentiment deteriorates.",
+        "Consumers plan to increase spending due to a sharp rise in wages.",
+        "Households expect higher outlays following a surge in confidence indicators.",
+        "Retail sales jump as shoppers respond to lower utility costs."
+      ],
+      "a": 0,
+      "e": "UK consumers prepare to spend less money as sentiment regarding the national economy deteriorates. Confidence indicators highlight a cooling in household outlays."
+    },
+    {
+      "lvl": "b",
+      "tag": "United Kingdom · Foreign Exchange",
+      "q": "How did the pound sterling trade against the US dollar?",
+      "o": [
+        "It ticked higher while remaining contained within a defined range.",
+        "It crashed to a multi-year low following a surprise interest rate cut.",
+        "It surged past its previous record high amid massive speculative inflows.",
+        "It suffered high volatility after the central bank intervened in the market."
+      ],
+      "a": 0,
+      "e": "The pound sterling ticks higher against the US dollar while remaining contained within a defined range. Price action shows limited volatility for the GBP/USD cross."
+    },
+    {
+      "lvl": "b",
+      "tag": "Germany · Equities",
+      "q": "How did the DAX 40 perform during the final week of the year?",
+      "o": [
+        "It rose for the sixth consecutive daily session amid slowed trading activity.",
+        "It plunged sharply as institutional investors liquidated their portfolios.",
+        "It traded flat because holiday closures completely halted all market transactions.",
+        "It suffered heavy losses driven by a collapse in technology stocks."
+      ],
+      "a": 0,
+      "e": "The DAX 40 rose 0.57% to 26,454.58 points, marking a sixth consecutive daily gain for the benchmark index. Trading activity slowed during the final week of the year."
+    },
+    {
+      "lvl": "b",
+      "tag": "Germany · Equities",
+      "q": "Which sector outperformed the broader DAX 40 index during the session?",
+      "o": [
+        "Rheinmetall shares jumped, outpacing the wider market while automobile manufacturers lagged.",
+        "Automobile manufacturers rallied strongly while energy and defensive sectors declined.",
+        "Technology stocks surged past all other industrial components during the session.",
+        "Banking equities drove the index higher while manufacturing firms recorded losses."
+      ],
+      "a": 0,
+      "e": "Rheinmetall share prices jumped 3.19% and outperformed the broader DAX 40 index. Meanwhile, automobile manufacturers lagged behind during the session."
+    },
+    {
+      "lvl": "b",
+      "tag": "Japan · Equities",
+      "q": "Why did the Nikkei share average climb higher despite a weaker Wall Street session?",
+      "o": [
+        "Semiconductor stocks and futures buying pushed the index up as investors bet the conflict would be brief.",
+        "The central bank announced an emergency stimulus package to buy domestic shares.",
+        "A massive trade surplus was reported for the preceding quarter.",
+        "Foreign investors poured cash into retail stocks to offset holiday losses."
+      ],
+      "a": 0,
+      "e": "The Nikkei share average climbed higher due to semiconductor stocks and futures buying. Investors bet that the geopolitical conflict would remain brief."
+    },
+    {
+      "lvl": "b",
+      "tag": "Japan · Foreign Exchange",
+      "q": "What caused the Japanese yen to hover near weaker levels?",
+      "o": [
+        "Safe-haven flows favored the US dollar following US strikes on Cuba.",
+        "The Bank of Japan raised interest rates unexpectedly to combat inflation.",
+        "Domestic retail investors sold large blocks of foreign currency assets.",
+        "Export revenues surged, flooding the local banking system with liquidity."
+      ],
+      "a": 0,
+      "e": "The yen hovered near weaker levels as safe-haven flows favored the US dollar. US strikes on Cuba triggered geopolitical anxiety across global foreign exchange markets."
+    },
+    {
+      "lvl": "b",
+      "tag": "China · Macroeconomics",
+      "q": "What was China's final verified GDP growth rate for 2025?",
+      "o": [
+        "5.0%",
+        "4.2%",
+        "5.5%",
+        "6.0%"
+      ],
+      "a": 0,
+      "e": "China verified its 2025 gross domestic product at 140.06 trillion yuan, matching the preliminary estimate with an annual growth rate of 5.0%."
+    },
+    {
+      "lvl": "b",
+      "tag": "China · Equities",
+      "q": "What triggered a face-value delisting alert for Offcn Education?",
+      "o": [
+        "Its shares fell below 1 yuan for the first time.",
+        "The firm failed to submit its annual financial audit on time.",
+        "Regulators banned private education companies from listing on the exchange.",
+        "The company announced a sudden restructuring and debt default."
+      ],
+      "a": 0,
+      "e": "Offcn Education saw its shares fall below 1 yuan for the first time, which triggered a face-value delisting alert for the firm."
+    },
+    {
+      "lvl": "b",
+      "tag": "India · Foreign Exchange",
+      "q": "Why did the Indian rupee suffer its sharpest single-day fall since July?",
+      "o": [
+        "Persistent dollar demand and costlier oil drove the currency down.",
+        "The central bank sold massive amounts of foreign reserves to buy gold.",
+        "Foreign institutional investors pulled all capital out of domestic equities.",
+        "A major technology tax was enacted on overseas software sales."
+      ],
+      "a": 0,
+      "e": "The rupee depreciated by 56 paise to close at 93.49 against the US dollar. Persistent dollar demand and costlier oil drove the currency down in its sharpest single-day fall since July."
+    },
+    {
+      "lvl": "b",
+      "tag": "Brazil · Corporate Governance",
+      "q": "What transaction did Petrobras director Jose Joao Abdalla Filho report?",
+      "o": [
+        "The sale of 500,000 shares through Dinamica Energia.",
+        "The purchase of 1,000,000 shares to increase his voting control.",
+        "The resignation from his board seat following an internal audit.",
+        "The transfer of his entire equity stake to a state pension fund."
+      ],
+      "a": 0,
+      "e": "Petrobras director Jose Joao Abdalla Filho reported the sale of 500,000 shares through Dinamica Energia on December 23, with a transaction value exceeding $4m."
+    },
+    {
+      "lvl": "b",
+      "tag": "Saudi Arabia · Energy",
+      "q": "What did Saudi Aramco state regarding the global oil refining sector?",
+      "o": [
+        "It has experienced chronic underinvestment.",
+        "It has expanded too quickly and faces a massive oversupply.",
+        "It requires no additional capital expenditure for the next decade.",
+        "It relies entirely on renewable energy sources for its operations."
+      ],
+      "a": 0,
+      "e": "Saudi Aramco stated that the global oil refining sector has experienced underinvestment. The state-backed energy producer highlighted this capital gap in its assessments."
+    },
+    {
+      "lvl": "b",
+      "tag": "Nigeria · Commodities",
+      "q": "What happened to Nigerian crude differentials recently?",
+      "o": [
+        "They strengthened on European demand and local activity at Dangote.",
+        "They collapsed because international buyers refused to pay higher shipping fees.",
+        "They remained flat as production quotas restricted all export volumes.",
+        "They dropped sharply following an unexpected surge in domestic fuel stockpiles."
+      ],
+      "a": 0,
+      "e": "OPEC reported that Nigerian crude differentials strengthened on European demand and local activity at Dangote. Nigeria also extended its quota compliance streak to seven months."
+    },
+    {
+      "lvl": "b",
+      "tag": "Nigeria · Foreign Exchange",
+      "q": "What caused cash in circulation in Nigeria to expand to N5.97trn?",
+      "o": [
+        "Festive and election expenditures.",
+        "An emergency bailout package distributed by the central bank.",
+        "A sharp contraction in commercial bank lending rates.",
+        "Massive foreign direct investment inflows from overseas energy firms."
+      ],
+      "a": 0,
+      "e": "Festive and election spending drove cash in circulation to N5.97trn while the naira closed at N1,396.50 against the dollar."
+    },
+    {
+      "lvl": "b",
+      "tag": "Australia · Corporate Strategy",
+      "q": "What is Kyron Capital's target for its asset divestment program?",
+      "o": [
+        "1.7bn dollars through targeted asset sales.",
+        "500 million dollars through a new debt issuance.",
+        "3.2bn dollars through an initial public offering of its subsidiary.",
+        "900 million dollars through a rights issue to existing shareholders."
+      ],
+      "a": 0,
+      "e": "Kyron Capital aims to secure 1.7bn dollars through targeted asset sales. The firm moves to divest portions of its holdings to generate liquidity."
+    },
+    {
+      "lvl": "b",
+      "tag": "Australia · Equities",
+      "q": "What did Rand Mining declare following its operational performance?",
+      "o": [
+        "A 10 cent dividend.",
+        "A 50 cent special payout funded by debt.",
+        "A suspension of all distributions to preserve cash reserves.",
+        "A stock split to increase share liquidity."
+      ],
+      "a": 0,
+      "e": "Rand Mining distributes a 10 cent dividend following its operational performance. Shareholders receive this cash return ahead of the payout date."
+    },
+    {
+      "lvl": "i",
+      "tag": "United States of America · Equity markets",
+      "q": "Why does the removal of CoreWeave from the Nasdaq 100 Index force passive index-tracking funds to sell the stock?",
+      "o": [
+        "Funds that replicate the benchmark must rebalance their portfolios to match the new index composition.",
+        "Regulatory laws prohibit passive funds from holding shares traded outside top exchanges.",
+        "The company forced a mandatory share buyback upon its exclusion from the index.",
+        "Active managers shorted the stock to trigger automatic margin calls on passive holders."
+      ],
+      "a": 0,
+      "e": "Index exclusions require vehicles that mirror a benchmark to adjust their holdings so they no longer own the dropped security. This mechanic creates forced selling rather than a discretionary choice by portfolio managers."
+    },
+    {
+      "lvl": "i",
+      "tag": "United States of America · Commodities",
+      "q": "How did trade-related remarks on China by Trump impact soybean futures prices?",
+      "o": [
+        "They triggered speculative liquidation and downward pressure as market participants repositioned.",
+        "They imposed mandatory export quotas that immediately doubled prompt delivery premiums.",
+        "They prompted the Federal Reserve to raise interest rates, strengthening the US dollar against agricultural goods.",
+        "They forced Chinese importers to accelerate bulk purchases before tariffs took effect."
+      ],
+      "a": 0,
+      "e": "Comments concerning China prompted macro accounts to liquidate positions, generating downward price momentum and shifting the futures curve."
+    },
+    {
+      "lvl": "i",
+      "tag": "United States of America · Equity markets",
+      "q": "What structural change accompanies Upland Software's transition from the Nasdaq Global Market to the OTCQB Market?",
+      "o": [
+        "Regulatory overhead and reporting requirements decrease, but secondary market liquidity is impaired.",
+        "Institutional eligibility expands automatically to include large pension funds.",
+        "Execution costs for block trades decline significantly due to increased trading volume.",
+        "The company becomes legally exempt from filing annual financial reports."
+      ],
+      "a": 0,
+      "e": "Over-the-counter venues typically involve lower regulatory burdens but introduce liquidity constraints and impair institutional eligibility."
+    },
+    {
+      "lvl": "i",
+      "tag": "United Kingdom · Consumer economy",
+      "q": "How are UK households responding to deteriorating sentiment regarding the national economy?",
+      "o": [
+        "They prepare to tighten their budgets and reduce household consumption.",
+        "They accelerate borrowing to finance large retail purchases ahead of price hikes.",
+        "They shift their savings entirely from cash deposits into domestic equities.",
+        "They increase discretionary outlays to offset declining confidence indicators."
+      ],
+      "a": 0,
+      "e": "Deteriorating economic sentiment leads consumers to signal tighter budgets and lower real expenditure growth."
+    },
+    {
+      "lvl": "i",
+      "tag": "United Kingdom · Foreign exchange",
+      "q": "What characterised the trading pattern of the pound sterling against the US dollar according to FXStreet?",
+      "o": [
+        "The currency pair recorded limited volatility while remaining contained within a defined technical band.",
+        "Sterling suffered a sharp breakout driven by unexpected interest rate cuts.",
+        "Implied volatility spiked as spot prices breached previous historical parameters.",
+        "The exchange rate collapsed to multi-year lows following heavy corporate hedging."
+      ],
+      "a": 0,
+      "e": "Spot prices held within previous parameters, showing range-bound dynamics and subdued implied volatility for the GBP/USD cross."
+    },
+    {
+      "lvl": "i",
+      "tag": "Germany · Equity markets",
+      "q": "Which sectors drove the DAX 40 index to its sixth consecutive daily gain despite thin holiday trading volume?",
+      "o": [
+        "Energy and defensive equities pushed the index higher.",
+        "Automobile manufacturers led the market rally with record gains.",
+        "Small-cap technology stocks absorbed all the buying pressure.",
+        "Financial institutions drove the advance through aggressive share buybacks."
+      ],
+      "a": 0,
+      "e": "Energy and defensive sectors drove the underlying sector rotation during the session, while automobile manufacturers lagged."
+    },
+    {
+      "lvl": "i",
+      "tag": "Germany · Equity markets",
+      "q": "How did Rheinmetall shares perform relative to the broader DAX 40 index during the session?",
+      "o": [
+        "Rheinmetall outperformed the wider market with a 3.19% jump in share prices.",
+        "Rheinmetall lagged behind the index as automobile stocks rallied.",
+        "Rheinmetall shares remained flat while defensive counters drove gains.",
+        "Rheinmetall dropped sharply due to thin liquidity in the final week of the year."
+      ],
+      "a": 0,
+      "e": "Rheinmetall shares rallied 3.19%, outpacing the wider DAX index while automobile equities faced selling pressure."
+    },
+    {
+      "lvl": "i",
+      "tag": "Japan · Equity markets",
+      "q": "Why did the Nikkei share average climb despite a weaker Wall Street session and geopolitical shocks?",
+      "o": [
+        "Semiconductor gains and futures-linked demand attracted buyers who priced in a short disruption.",
+        "The Bank of Japan intervened directly in the equity market to buy index-linked exchange-traded funds.",
+        "Foreign investors liquidated US holdings to shift all capital into Japanese banking shares.",
+        "Corporate earnings reports showed record profits across all domestic manufacturing sectors."
+      ],
+      "a": 0,
+      "e": "Market participants priced in a short-duration disruption from US strikes on Cuba, allowing semiconductor gains and futures buying to drive the advance."
+    },
+    {
+      "lvl": "i",
+      "tag": "Japan · Foreign exchange",
+      "q": "What drove the Japanese yen to languish near multi-month lows against the US dollar?",
+      "o": [
+        "Safe-haven demand concentrated heavily in the greenback following geopolitical anxiety.",
+        "The central bank lowered its benchmark interest rate to discourage domestic borrowing.",
+        "Surplus trade figures flooded international markets with excess Japanese currency.",
+        "Commercial banks offloaded their dollar reserves to purchase local industrial machinery."
+      ],
+      "a": 0,
+      "e": "Safe-haven flows favored the US dollar after US strikes on Cuba, leaving the yen vulnerable near multi-month lows."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Macroeconomics",
+      "q": "What did China's final verification of its 2025 gross domestic product reveal about the preliminary estimate?",
+      "o": [
+        "It confirmed the preliminary estimate of 5.0% growth with no statistical revision.",
+        "It upgraded the annual growth rate after accounting for increased supplier financing.",
+        "It downgraded the headline expansion rate following industrial output contractions.",
+        "It proved that economic output reached 140.06 trillion yuan ahead of schedule."
+      ],
+      "a": 0,
+      "e": "The final verification printed at 140.06 trillion yuan, matching the preliminary estimate of 5.0% growth without any statistical revision."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Equity markets",
+      "q": "What action did Offcn Education's controlling shareholder propose after the company's shares fell below 1 yuan?",
+      "o": [
+        "A share buyback capped at 40 million yuan to support the equity price.",
+        "A voluntary delisting from the exchange to transition to an over-the-counter venue.",
+        "A supplier financing arrangement to boost working capital reserves.",
+        "A debt-for-equity swap to prevent a face-value delisting alert."
+      ],
+      "a": 0,
+      "e": "The breach of the 1 yuan threshold triggered a face-value delisting alert, prompting the controlling shareholder to propose a buyback capped at 40 million yuan."
+    },
+    {
+      "lvl": "i",
+      "tag": "India · Foreign exchange",
+      "q": "What primary factors caused the Indian rupee to register its steepest single-day decline since July?",
+      "o": [
+        "Persistent dollar demand and rising energy import costs drove the spot rate down.",
+        "Massive outflows from pharmaceutical equities triggered an emergency currency devaluation.",
+        "The central bank widened its target trading band to accommodate higher IT sector revenues.",
+        "Foreign institutional investors sold domestic bonds to purchase Chinese equities."
+      ],
+      "a": 0,
+      "e": "Broad dollar demand and costlier oil added to the heavier oil import bill alongside domestic currency selling, pushing the spot rate down."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Foreign exchange",
+      "q": "How does depreciation in the Brazilian real affect soft commodities like arabica coffee and sugar?",
+      "o": [
+        "It exerts downward price pressure by altering international purchasing power and domestic returns.",
+        "It forces international buyers to pay higher premiums for prompt delivery in local currency.",
+        "It increases production costs, leading producers to withhold supply from export markets.",
+        "It eliminates exchange rate volatility for multinational agricultural conglomerates."
+      ],
+      "a": 0,
+      "e": "Foreign exchange movements alter international purchasing power, directly affecting domestic producer returns and creating downward price pressure on export commodities."
+    },
+    {
+      "lvl": "i",
+      "tag": "Saudi Arabia · Energy",
+      "q": "What structural issue did Saudi Aramco highlight regarding the global oil refining sector?",
+      "o": [
+        "Chronic underinvestment across downstream assets has left global refining capacity constrained.",
+        "Excess capital expenditure has created severe oversupply in liquefied natural gas transport vessels.",
+        "Regulatory burdens have forced state-backed energy producers to halt all international offtake pacts.",
+        "Declining European demand has rendered existing processing infrastructure obsolete."
+      ],
+      "a": 0,
+      "e": "Saudi Aramco pointed to chronic underinvestment across global refining capacity, underscoring structural capital constraints in downstream assets."
+    },
+    {
+      "lvl": "i",
+      "tag": "Nigeria · Energy",
+      "q": "What factors contributed to the strengthening of Nigerian crude differentials according to OPEC data?",
+      "o": [
+        "European demand and local activity at the Dangote refinery drove the improvement.",
+        "A sharp decline in local cash in circulation reduced domestic processing demand.",
+        "The elimination of production quotas allowed state refiners to flood international markets.",
+        "Foreign exchange reserve allocations subsidized transport costs for carrier vessels."
+      ],
+      "a": 0,
+      "e": "OPEC noted that European demand and the Dangote refinery pull strengthened Nigerian crude differentials alongside a seven-month quota compliance streak."
+    },
+    {
+      "lvl": "i",
+      "tag": "Nigeria · Foreign exchange",
+      "q": "How did festive and election expenditures impact cash in circulation in Nigeria alongside the naira's exchange rate movements?",
+      "o": [
+        "They expanded cash in circulation to N5.97trn while the naira printed a three-year high close against the dollar.",
+        "They depleted foreign reserves by $20bn, forcing the currency to touch N1,520 per dollar.",
+        "They triggered mandatory production cuts that lowered crude output by 1.72%.",
+        "They stabilized exchange rate volatility by restricting commercial bank lending."
+      ],
+      "a": 0,
+      "e": "Festive and election expenditures expanded cash in circulation to N5.97trn, contrasting with separate troughs while the naira printed a three-year high close of N1,396.50 against the dollar."
+    },
+    {
+      "lvl": "i",
+      "tag": "Australia · Corporate finance",
+      "q": "What is Kyron Capital's primary objective regarding its asset divestment program?",
+      "o": [
+        "To secure 1.7bn dollars through targeted asset sales and generate liquidity.",
+        "To acquire non-core mining holdings and distribute a 10 cent dividend to shareholders.",
+        "To transition its common stock to an over-the-counter venue to reduce reporting requirements.",
+        "To fund a massive supplier financing arrangement for international energy projects."
+      ],
+      "a": 0,
+      "e": "Kyron Capital sets a 1.7bn dollar valuation target for its asset divestment program to generate liquidity and shift its capital structure."
+    },
+    {
+      "lvl": "i",
+      "tag": "Australia · Mining",
+      "q": "What does Rand Mining's 10 cent dividend distribution reflect about the company's financial position?",
+      "o": [
+        "It reflects current earnings conversion and free cash flow generation supported by preceding operational output.",
+        "It indicates that management is liquidating non-core holdings to cover short-term debt obligations.",
+        "It shows that the firm has successfully completed its asset divestment target of 1.7bn dollars.",
+        "It highlights an increase in regulatory burdens following secondary market venue transitions."
+      ],
+      "a": 0,
+      "e": "The cash distribution reflects the company's current earnings conversion and free cash flow generation, supported by its preceding operational output."
     },
     {
       "lvl": "a",
-      "tag": "United States of America · Institutional Forecasts",
-      "q": "How do sell-side models utilize institutional price targets such as Wells Fargo's 2027 forecast for the S&P 500?",
+      "tag": "United States of America · Equities",
+      "q": "What mechanism drives immediate price action when a security like CoreWeave exits the Nasdaq 100 Index?",
       "o": [
-        "They anchor forward equity valuations against macroeconomic growth paths and assumed earnings growth.",
-        "They determine the exact daily trading volume required to maintain index support levels.",
-        "They dictate the statutory capital reserve requirements for large-cap constituent firms.",
-        "They establish the short-term discount rates applied by central banks to corporate debt."
+        "Forced selling by passive index-tracking vehicles executing benchmark rebalancing adjustments.",
+        "Mandatory short-covering by hedge funds violating regulatory leverage constraints.",
+        "Automatic block purchases by central bank reserve managers executing structural asset allocation shifts.",
+        "Immediate delisting penalties enforced by automated exchange circuit breakers."
       ],
       "a": 0,
-      "e": "Wells Fargo's forecast sets an index range implying sustained earnings growth assumptions, with sell-side models anchoring forward equity valuations against macroeconomic growth paths. Institutional targets serve as valuation anchors rather than direct determinants of trading volume, capital reserves, or central bank discount rates."
+      "e": "Index exclusions force passive funds that track the benchmark to divest the affected equities, altering order book dynamics. Short-covering or regulatory leverage constraints are incorrect because the price pressure originates directly from mechanical benchmark replication."
+    },
+    {
+      "lvl": "a",
+      "tag": "United States of America · Commodities",
+      "q": "How did trade-related remarks regarding China impact soybean futures pricing models?",
+      "o": [
+        "Macro accounts repositioned for potential tariff frictions, accelerating speculative selling and shifting the curve.",
+        "Physical deliverers increased prompt delivery premiums to offset immediate regulatory bans.",
+        "Arbitrageurs locked in crush margins by executing mandatory cash-settled futures contracts.",
+        "Index-tracking funds absorbed excess supply by purchasing long-dated forward delivery contracts."
+      ],
+      "a": 0,
+      "e": "The remarks prompted liquidation by macro accounts repositioning for potential tariff frictions, altering crush margins and prompt delivery premiums. Physical deliverers or index funds do not drive this direct speculative curve shift."
+    },
+    {
+      "lvl": "a",
+      "tag": "United States of America · Equities",
+      "q": "What structural consequence typically follows Upland Software's transition from the Nasdaq Global Market to the OTCQB Market?",
+      "o": [
+        "Reduced secondary market liquidity, impaired institutional eligibility, and wider execution costs for block trades.",
+        "Higher regulatory overhead, increased reporting requirements, and mandatory secondary offerings.",
+        "Stricter compliance mandates resulting in expanded institutional sponsorship and tighter bid-ask spreads.",
+        "Automatic inclusion in passive index-tracking portfolios due to lowered capital thresholds."
+      ],
+      "a": 0,
+      "e": "Over-the-counter venue transitions lower regulatory burdens but impair secondary market liquidity, institutional eligibility, and widen execution costs for block trades. Increased reporting requirements describe the exact opposite of what over-the-counter venues entail."
+    },
+    {
+      "lvl": "a",
+      "tag": "United Kingdom · Macroeconomics",
+      "q": "How do survey metrics published on 2026-12-29 transmit through the broader UK economy?",
+      "o": [
+        "Deteriorating economic sentiment feeds into tighter household budgets, lowering real expenditure growth and cooling domestic outlays.",
+        "Rising consumer confidence triggers aggressive monetary tightening by the central bank via benchmark rate hikes.",
+        "Surging household consumption forces an immediate appreciation of the sterling spot rate past its technical band.",
+        "Expanding domestic demand induces structural liquidity injections by commercial lending desks."
+      ],
+      "a": 0,
+      "e": "Deteriorating sentiment causes households to signal tighter budgets and prepare to spend less money, translating into lower real expenditure growth. Central bank rate hikes or currency appreciation misrepresent the direct consumption transmission channel described."
     },
     {
       "lvl": "a",
       "tag": "United Kingdom · Foreign Exchange",
-      "q": "What drove the slide in the GBP/USD exchange rate following United States military strikes in Cuba?",
+      "q": "What do the range-bound dynamics of the GBP/USD cross imply about current market pricing?",
       "o": [
-        "Broad-based dollar buying accelerated as liquidity sought safe-haven assets in the American currency.",
-        "The Bank of England announced an emergency rate cut to counter domestic economic softening.",
-        "UK trade balance figures missed consensus estimates due to disrupted transatlantic shipping corridors.",
-        "British gilt yields dropped below zero, eliminating the incentive to hold sterling-denominated debt."
+        "Spot prices are holding within previous technical parameters while implied volatility remains subdued.",
+        "Speculative macro accounts are aggressively testing multi-year support levels amid high volatility.",
+        "Central bank intervention is artificially forcing a breakout from established technical bands.",
+        "Rapidly shifting bilateral trade agreements are driving wide fluctuations in currency pair velocity."
       ],
       "a": 0,
-      "e": "The British currency lost ground against the dollar because US strikes on Cuba triggered geopolitical risk aversion and broad-based dollar buying as liquidity sought safe-haven assets. Central bank rate actions and gilt yield dynamics are not cited as the transmission channel for this specific move."
+      "e": "The data notes marginal gains while preserving an established technical band, with implied volatility staying subdued as spot prices hold within previous parameters. Aggressive macro accounts testing support levels contradict the subdued implied volatility and range-bound description."
     },
     {
       "lvl": "a",
       "tag": "Germany · Equities",
-      "q": "What price action characteristed the DAX during its recent holiday trading sessions?",
+      "q": "What structural characteristic underpinned the DAX 40 advance to 26,454.58 points during the final week of the year?",
       "o": [
-        "The benchmark preserved a bullish structure and extended its winning streak despite regional softening.",
-        "Automated trading desks initiated massive short positions as holiday liquidity dried up completely.",
-        "Foreign institutional investors executed a wholesale liquidation of DAX constituents to rebalance global portfolios.",
-        "The index suffered a sharp technical correction due to unexpected manufacturing PMI contractions."
+        "Sector rotation driven by energy and defensive equities under conditions of thin liquidity.",
+        "Heavy block purchases by leveraged buyout funds seeking control of automobile manufacturers.",
+        "Aggressive retail participation offsetting massive institutional equity divestment.",
+        "Massive derivatives expiration driving synchronized short-covering across auto stocks."
       ],
       "a": 0,
-      "e": "The DAX preserved its bullish structure, adding 0.52% to extend its winning streak to six days and demonstrating resilience despite broader regional softening and lower European equities. The other options describe severe market dislocations unsupported by the source text."
+      "e": "Energy and defensive equities drove the underlying sector rotation while thin liquidity characterised the final week. Automobile equities actually faced selling pressure rather than driving the advance."
+    },
+    {
+      "lvl": "a",
+      "tag": "Germany · Equities",
+      "q": "How did Rheinmetall's 3.19% share price rally interact with broader index dynamics during the session?",
+      "o": [
+        "It outperformed the wider DAX index while automobile equities faced selling pressure.",
+        "It tracked the broader market decline while automobile manufacturers led a sector recovery.",
+        "It triggered index-wide circuit breakers that suppressed auto sector trading volumes.",
+        "It mirrored the exact return profile of the lagging automobile manufacturing segment."
+      ],
+      "a": 0,
+      "e": "Rheinmetall outperformed the wider DAX index, whereas automobile equities faced selling pressure during the same session. It did not track declines or mirror the lagging auto sector."
+    },
+    {
+      "lvl": "a",
+      "tag": "Japan · Equities",
+      "q": "Why did the Nikkei outperform regional peers following US strikes on Cuba?",
+      "o": [
+        "Market participants priced in a short-duration disruption, muting broader risk-off contagion as semiconductor gains and futures demand drove the index.",
+        "Domestic monetary authorities injected emergency liquidity to offset widespread short-selling across all industrial sectors.",
+        "Safe-haven capital flooded away from US assets directly into Japanese equity baskets.",
+        "Corporate insiders executed massive share buybacks to prevent systemic valuation drops."
+      ],
+      "a": 0,
+      "e": "Market participants priced in a short-duration disruption, muting broader risk-off contagion, while semiconductor gains and futures-linked demand drove the opening advance. Capital flows favored the US dollar rather than moving from US assets to Japanese baskets."
     },
     {
       "lvl": "a",
       "tag": "Japan · Foreign Exchange",
-      "q": "Why does the Japanese yen continue to face persistent selling pressure against the US dollar?",
+      "q": "What transmission channel is driving the yen toward potential weakness near 170 yen per dollar?",
       "o": [
-        "Wide yield-differential pressures incentivise short-yen positioning through structural funding strategies.",
-        "The Bank of Japan aggressively expanded its quantitative easing programme during thin holiday trading.",
-        "Japanese commercial banks dumped foreign reserves to stabilize domestic retail bond markets.",
-        "Foreign direct investment outflows reversed entirely as domestic equity valuations hit multi-decade highs."
+        "Concentration of safe-haven demand in the greenback following geopolitical anxiety triggered by US strikes on Cuba.",
+        "Aggressive monetary easing by the domestic central bank to combat structural <span class='term' data-t='deflation'>deflation</span> pressures.",
+        "Surging domestic energy import costs eroding the current account balance faster than export receipts.",
+        "Mandatory repatriation of overseas capital by institutional asset managers ahead of fiscal year-end."
       ],
       "a": 0,
-      "e": "Persistent rate disparities and lower domestic returns relative to foreign yields drive structural funding strategies like the carry trade, weighing on the yen. The sources do not attribute this selling pressure to an expanded BOJ easing programme or domestic bank bond interventions."
+      "e": "The yen languishes near multi-month lows because safe-haven demand concentrated in the greenback following US strikes on Cuba. Domestic monetary easing or repatriation are not the drivers identified in the text."
     },
     {
       "lvl": "a",
-      "tag": "Japan · Corporate Strategy",
-      "q": "What was the strategic rationale behind Kirin Holdings establishing a US research unit?",
+      "tag": "Japan · Equities",
+      "q": "What is the function of Morningstar revising its valuation for Hitachi Construction Machinery to 2,100 yen?",
       "o": [
-        "The cross-border venture diversifies the group's research footprint into North American biotechnology corridors.",
-        "The conglomerate sought immediate tax arbitrage opportunities within regional manufacturing zones.",
-        "Local regulatory authorities mandated foreign acquisitions to offset domestic pharmaceutical losses.",
-        "The firm intended to list its primary research division on an American stock exchange to raise capital."
+        "It recalibrated institutional return expectations for the industrial machinery component within domestic equity portfolios.",
+        "It established a mandatory price floor enforced by exchange regulators to prevent speculative shorting.",
+        "It triggered an automatic portfolio rebalancing for passive index-tracking funds holding the asset.",
+        "It altered the company's working capital financing arrangements and supplier credit ceilings."
       ],
       "a": 0,
-      "e": "Kirin established the facility to diversify its research and development footprint into North American biotechnology corridors and prioritize targeted therapeutic discoveries. Tax arbitrage, mandatory local regulations, and foreign stock listings are not mentioned in the source."
+      "e": "The analyst revision recalibrated institutional return expectations for the industrial machinery component within domestic equity portfolios. It does not establish price floors, trigger passive rebalancing, or alter working capital financing."
     },
     {
       "lvl": "a",
-      "tag": "China · Technology and Equities",
-      "q": "What market consequence followed Offcn Education breaching the 1 yuan nominal floor?",
+      "tag": "China · Macroeconomics",
+      "q": "What do the final verification figures for China's 2025 gross domestic product indicate about macroeconomic growth?",
       "o": [
-        "It activated mandatory delisting protocols for the capitalisation, exposing retail holders to sudden liquidity risks.",
-        "It triggered an emergency regulatory bailout funded by state-backed hardware integration grants.",
-        "It forced the company to acquire competing Enflame accelerator developers to prop up its share price.",
-        "It resulted in an immediate suspension of all corporate bond trading across Chinese domestic exchanges."
+        "The 140.06 trillion yuan reading confirmed the preliminary estimate, leaving the 5.0% headline expansion rate unaltered by statistical revisions.",
+        "Downward statistical revisions shaved the preliminary estimate, pointing to mounting economic deceleration.",
+        "Massive government stimulus injected during the final quarter pushed nominal GDP significantly above initial projections.",
+        "Currency depreciation distorted output calculations, forcing structural adjustments to the annual growth rate."
       ],
       "a": 0,
-      "e": "Offcn Education breaching the 1 yuan nominal floor activates mandatory delisting protocols, exposing retail equity holders to sudden liquidity risks as exchange rules force removal. State bailouts and bond trading suspensions do not appear in the text."
+      "e": "The final verification printed at 140.06 trillion yuan, confirming the preliminary estimate of 5.0% growth with no statistical revision altering the headline expansion rate. Downward revisions or stimulus adjustments contradict the lack of statistical changes."
     },
     {
       "lvl": "a",
-      "tag": "China · Corporate Actions",
-      "q": "Why do uncommunicated working capital adjustments, such as Jizhong Energy's coal prepayment liability, complicate credit risk assessments?",
+      "tag": "China · Equities",
+      "q": "What market mechanism was triggered when Offcn Education shares breached the 1 yuan threshold?",
       "o": [
-        "They introduce opacity into industrial balance sheets that impairs the accuracy of credit evaluations for bondholders.",
-        "They automatically trigger cross-default clauses across all outstanding sovereign debt instruments.",
-        "They require the immediate liquidation of physical inventory to satisfy administrative sanction payments.",
-        "They force credit rating agencies to downgrade the entire industrial sector to junk status."
+        "A face-value delisting alert prompting the controlling shareholder to propose a buyback capped at 40 million yuan.",
+        "An automatic circuit breaker halting all secondary market trading in education sector equities.",
+        "Mandatory liquidation of leveraged positions by institutional lenders holding the equity as collateral.",
+        "Immediate exclusion from local stock benchmark indices triggering forced selling by passive funds."
       ],
       "a": 0,
-      "e": "Jizhong Energy incurred penalties due to an uncommunicated coal prepayment liability, which creates opacity in working capital adjustments that complicates credit risk assessments for underlying bondholders. Default clauses and blanket sector downgrades are speculative extremes not found in the text."
+      "e": "Falling below 1 yuan triggered a face-value delisting alert, to which the controlling shareholder responded by proposing a buyback capped at 40 million yuan. Circuit breakers or passive fund exclusions are not mentioned as the direct trigger."
     },
     {
       "lvl": "a",
-      "tag": "India · Fixed Income",
-      "q": "What structural debt operation did the Reserve Bank of India and state governments schedule for early January 2027?",
+      "tag": "India · Foreign Exchange",
+      "q": "What fundamental pressures drove the rupee to record its steepest single-day decline since July?",
       "o": [
-        "A re-issue of dated securities totalling 36,000 crore rupees alongside a state government gilt conversion auction.",
-        "A complete monetization of outstanding fiscal deficits through direct central bank debt purchases.",
-        "A mandatory debt-for-equity swap for cooperative lenders penalised under the Banking Regulation Act.",
-        "A total redemption of all regional co-operative bank liabilities using foreign reserve assets."
+        "Broad dollar demand and rising energy import costs from costlier oil.",
+        "Massive foreign portfolio outflows triggered by central bank interest rate hikes.",
+        "Emergency currency interventions designed to improve domestic export competitiveness.",
+        "Regulatory restrictions on information technology sector repatriation flows."
       ],
       "a": 0,
-      "e": "The Reserve Bank of India set a notified amount for a re-issue of two dated securities alongside a state government debt switch auction across multiple source securities. Monetization, debt-for-equity swaps, and reserve redemptions are incorrect mechanisms."
+      "e": "Persistent dollar demand and costlier oil drove the spot rate down, with market participants absorbing the heavier oil import bill alongside domestic currency selling. Interest rate hikes or export devaluation strategies are not supported by the sources."
     },
     {
       "lvl": "a",
-      "tag": "India · Regulatory Compliance",
-      "q": "What prompted the Reserve Bank of India to penalize various regional cooperative lenders?",
+      "tag": "Brazil · Equities",
+      "q": "How do insider transactions such as Jose Joao Abdalla Filho's sale of Petrobras shares become public knowledge?",
       "o": [
-        "Regulatory breaches including violations of customer identification directives and the Banking Regulation Act.",
-        "Failure to meet minimum capital adequacy ratios during quarterly stress testing evaluations.",
-        "Unauthorized cross-border capital transfers exceeding statutory foreign exchange limits.",
-        "Manipulation of primary gilt auction bidding rates during central bank debt switches."
+        "Regulatory filings like Form 4 document equity reductions by corporate insiders.",
+        "Mandatory press releases issued directly by the central bank's monetary policy committee.",
+        "Automated exchange disclosures triggered whenever block trades exceed 1% of total market capitalization.",
+        "Quarterly earnings reports published by the company's independent auditor."
       ],
       "a": 0,
-      "e": "The Reserve Bank of India penalized cooperative lenders because they contravened Section 26A of the Banking Regulation Act, violated know-your-customer directions, and failed reporting compliance. Capital adequacy failures and gilt auction manipulation are not cited in the text."
+      "e": "Form 4 filings detail the equity reduction executed by the director via Dinamica Energia. Central bank releases or quarterly audit reports do not handle direct insider disposition filings."
     },
     {
       "lvl": "a",
-      "tag": "Brazil · Renewable Energy",
-      "q": "What was the economic objective of the R$ 1.2 billion vehicle formed by Petrobras and EDF Power Solutions?",
+      "tag": "Saudi Arabia · Energy",
+      "q": "What structural issue did Saudi Aramco identify regarding global oil refining capacity?",
       "o": [
-        "To target cost reduction and portfolio diversification through renewable wind asset integration.",
-        "To monopolize domestic oil refining capacity and eliminate private sector competitors.",
-        "To finance emergency foreign exchange interventions supporting the Brazilian real.",
-        "To purchase distressed soft commodity futures affected by currency depreciation."
+        "Chronic underinvestment creating structural capital constraints across downstream assets.",
+        "Excessive capital expenditure leading to severe oversupply in international carrier vessels.",
+        "Regulatory mandates forcing the premature retirement of processing infrastructure worldwide.",
+        "Rapid technological obsolescence requiring immediate substitution of liquefied natural gas facilities."
       ],
       "a": 0,
-      "e": "Petrobras and EDF Power Solutions established the vehicle for a wind asset in Bahia specifically to target cost reduction and portfolio diversification through renewable integration. Oil monopolies, FX interventions, and soft commodity purchases are unrelated to this wind project."
+      "e": "Saudi Aramco pointed to chronic underinvestment across global oil refining capacity, underscoring structural capital constraints in downstream assets. Over-supply or regulatory retirements do not reflect the capital gap described."
     },
     {
       "lvl": "a",
-      "tag": "Brazil · Commodities and FX",
-      "q": "How did currency dynamics influence dollar-denominated soft commodity prices in Brazil?",
+      "tag": "Nigeria · Macroeconomics",
+      "q": "What factors influenced the naira's movements and liquidity levels during the period?",
       "o": [
-        "Depreciation of the Brazilian real tested resistance barriers and lowered commodity valuations via FX transmission channels.",
-        "Appreciation of the real forced local agricultural producers to dump sugar inventories onto global markets.",
-        "Central bank currency pegs eliminated pricing volatility for Arabica coffee and sugar futures.",
-        "High foreign exchange reserves caused domestic inflation spikes that raised export prices."
+        "Festive and election expenditures expanded cash in circulation to N5.97trn while separate pressures pushed spot rates to N1,520 per dollar.",
+        "Emergency central bank liquidity auctions lowered cash in circulation while stabilizing exchange rates at N1,396.50.",
+        "Massive foreign exchange reserve liquidations funded structural import subsidies, strengthening the currency.",
+        "Commercial bank lending restrictions reduced money supply, driving the naira to multi-year lows."
       ],
       "a": 0,
-      "e": "Arabica coffee and sugar futures declined under pressure from Brazilian real depreciation as the USD/BRL pair tested resistance, demonstrating how FX transmission channels lower dollar-denominated commodity prices. Currency appreciation, currency pegs, and inflation spikes do not match the source facts."
+      "e": "Festive and election expenditures expanded cash in circulation to N5.97trn, contrasting with separate troughs of N1,520 per dollar, alongside a three-year high close of N1,396.50. Central bank liquidity auctions or reserve-funded subsidies are incorrect."
     },
     {
       "lvl": "a",
-      "tag": "Saudi Arabia · Energy Policy",
-      "q": "What action did OPEC+ take regarding its production policy and 2027 targets?",
+      "tag": "Australia · Corporate Finance",
+      "q": "What is the strategic purpose behind Kyron Capital's asset divestment program?",
       "o": [
-        "The coalition maintained its current oil production policy without alteration and deferred 2027 targets to June.",
-        "OPEC+ announced an immediate production cut to offset disruptions caused by attacks on domestic pipelines.",
-        "Russia unilaterally abandoned existing output quotas to increase market share in Asian export hubs.",
-        "The group disbanded its production framework following escalating geopolitical tensions in the Middle East."
+        "Portfolio rationalization to shift the firm's capital structure by disposing of non-core holdings to generate liquidity.",
+        "Compliance with regulatory mandates requiring investment firms to reduce leverage ratios below industry averages.",
+        "Funding an aggressive cross-border merger and acquisition campaign in the mining sector.",
+        "Returning excess capital to shareholders via special cash dividends funded by debt issuance."
       ],
       "a": 0,
-      "e": "OPEC+ maintained its current oil production policy without alteration while deferring the determination of 2027 targets until June, with Russia ratifying existing quotas. Unilateral quotas, immediate cuts, and framework dissolutions contradict the text."
+      "e": "The firm moves to divest portions of its holdings to generate liquidity, forming a portfolio rationalization strategy that shifts its capital structure as management disposes of non-core holdings. Regulatory mandates or cross-border acquisitions are not mentioned."
     },
     {
       "lvl": "a",
-      "tag": "Saudi Arabia · Infrastructure",
-      "q": "How did regional attacks impact Saudi Arabia's energy infrastructure according to state reports?",
+      "tag": "Australia · Equities",
+      "q": "What underlying financial metrics support Rand Mining's 10 cent dividend distribution?",
       "o": [
-        "They diminished oil output and interrupted flow along the East-West Pipeline.",
-        "They permanently disabled all refining operations at the Aramco headquarters.",
-        "They forced the complete closure of maritime shipping lanes through the Strait of Hormuz.",
-        "They triggered an immediate embargo on oil exports destined for Western refiners."
+        "Preceding operational output, current earnings conversion, and free cash flow generation.",
+        "Net asset value write-ups derived from long-term commodity price forecasts.",
+        "Debt-financed capital injections designed to maintain institutional share ownership.",
+        "Regulatory tax rebates returned directly to equity holders ahead of the payout date."
       ],
       "a": 0,
-      "e": "Assaults diminished Saudi oil output and interrupted flow along the East-West Pipeline, prompting Aramco to evaluate Hormuz shipping operations. Permanent closures of shipping lanes and embargoes are not supported by the sources."
-    },
-    {
-      "lvl": "a",
-      "tag": "Nigeria · Reserves and Output",
-      "q": "What macroeconomic trend accompanied Nigeria's decline in foreign reserves over a two-month period?",
-      "o": [
-        "The domestic currency maintained stability while crude production expanded to extend an OPEC compliance streak.",
-        "Commercial banks experienced severe physical cash shortages that drove up retail handling fees.",
-        "Point of sale agents faced widespread liquidity freezes that halted all retail petroleum transactions.",
-        "The central bank devalued the domestic currency to protect external reserve balances from depletion."
-      ],
-      "a": 0,
-      "e": "External reserves contracted by $4.3bn while the domestic currency maintained stability, and crude production expanded to sustain the OPEC quota adherence streak at seven months. Cash shortages and POS issues are separate micro-level physical cash phenomena described in the texts."
-    },
-    {
-      "lvl": "a",
-      "tag": "Nigeria · Monetary Mechanics",
-      "q": "What was the secondary effect of severe physical cash scarcity across Nigerian retail channels?",
-      "o": [
-        "Note shortages drove up handling fees charged by operators visiting local markets and fuel stations.",
-        "Retailers abandoned electronic payment systems entirely in favour of barter transactions.",
-        "Commercial banks were forced into administration due to massive deposit withdrawals.",
-        "The government suspended national elections until physical currency circulation normalized."
-      ],
-      "a": 0,
-      "e": "Severe cash scarcity led POS operators to target markets and fuel stations, where note shortages directly drove up handling fees across retail channels. Bank administrations, barter systems, and election suspensions are absent from the text."
-    },
-    {
-      "lvl": "a",
-      "tag": "Australia · Foreign Exchange",
-      "q": "What caused the technical correction in the Australian Dollar after a seven-day winning streak?",
-      "o": [
-        "Market participants squared exposures and implied volatility shifted ahead of the FOMC minutes release.",
-        "The Reserve Bank of Australia implemented an emergency interest rate hike to cool housing inflation.",
-        "Commodity export revenues collapsed due to sudden demand destruction in Chinese industrial sectors.",
-        "Foreign exchange traders executed coordinated short positions following a surprise sovereign rating downgrade."
-      ],
-      "a": 0,
-      "e": "The Australian Dollar suffered a technical correction because market participants squared exposures and implied volatility shifted ahead of the Federal Open Market Committee meeting minutes release. RBA rate hikes, commodity collapses, and sovereign downgrades are not mentioned."
+      "e": "The cash distribution reflects the company's current earnings conversion and free cash flow generation supported by its preceding operational output. Asset value write-ups or tax rebates do not generate the cash return described."
     }
   ]
 }
