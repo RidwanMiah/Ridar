@@ -1,473 +1,707 @@
 {
-  "generated": "2026-12-29T18:01:19.732Z",
+  "generated": "2026-12-30T06:12:33.142Z",
   "questions": [
     {
       "lvl": "b",
-      "tag": "United States of America · Equities",
-      "q": "Why did Treasury yields climb alongside falling stock prices during the US session?",
+      "tag": "United States of America · Federal Reserve",
+      "q": "Why did equity traders focus on the Federal Reserve minutes?",
       "o": [
-        "Equity market weakness boosted safe-haven liquidity demand for the greenback and related assets.",
-        "The Federal Reserve announced an immediate interest rate hike during the trading session.",
-        "Chipmakers reported record profits that drained liquidity from government bond markets.",
-        "Foreign governments sold their Treasury holdings to buy undervalued semiconductor shares."
+        "To search for shifts in rate expectations",
+        "To check company earnings reports",
+        "To review government health budgets",
+        "To inspect oil production targets"
       ],
       "a": 0,
-      "e": "Equity market retracements and semiconductor losses catalyzed safe-haven liquidity flows into the greenback and related sovereign debt. The sources note that equity weakness boosted demand for liquidity, pushing sovereign debt yields higher alongside an appreciating US dollar. The other options involve events not supported by the text."
+      "e": "Traders parsed the Federal Reserve notes specifically for clues on monetary policy and shifts in rate expectations. They were not looking at corporate earnings, government health spending, or oil output targets."
     },
     {
       "lvl": "b",
-      "tag": "United Kingdom · Equities",
-      "q": "What drove the FTSE 100 to extend its winning streak on December 29, 2026?",
+      "tag": "United States of America · Technology",
+      "q": "What is the purpose of the partnership between California and IBM?",
       "o": [
-        "Energy sector gains helped offset losses from defensive sectors.",
-        "A massive structural macroeconomic re-pricing across all major industries.",
-        "Record-breaking retail holiday sales figures published early that morning.",
-        "An unexpected emergency interest rate cut by the Bank of England."
+        "To advance quantum computing development",
+        "To manufacture mobile phones",
+        "To subsidize home appliances",
+        "To construct oil tankers"
       ],
       "a": 0,
-      "e": "Energy sector gains helped offset losses from defensive sectors during thin trading. The sources explicitly state this price action reflected subdued end-of-year volumes rather than a structural macroeconomic re-pricing."
-    },
-    {
-      "lvl": "b",
-      "tag": "United Kingdom · Currencies",
-      "q": "What triggered the British pound to rise against the US dollar on December 29, 2026?",
-      "o": [
-        "Weakening US consumer confidence drove the greenback downward.",
-        "A surprise jump in UK inflation rates forced an immediate currency revaluation.",
-        "The Bank of England announced a tighter quantitative tightening schedule.",
-        "Massive capital inflows from European stock markets into British gilts."
-      ],
-      "a": 0,
-      "e": "Softer US consumer confidence data triggered the downside move in the greenback, driving the British pound upward. The sources do not mention UK inflation spikes, gilt inflows, or Bank of England tightening schedules."
+      "e": "IBM and California teamed up to advance quantum computing development and accelerate research in next-generation processing. The agreement does not involve consumer electronics subsidies or shipbuilding."
     },
     {
       "lvl": "b",
       "tag": "Germany · Equities",
-      "q": "How did the DAX index behave after its six-day advance?",
+      "q": "What happened to the DAX index during the reported session?",
       "o": [
-        "It halted its rally and traded with little change overall.",
-        "It crashed sharply as international investors liquidated all European holdings.",
-        "It surged to a new record high driven by automotive sector subsidies.",
-        "It plunged due to unexpected geopolitical shocks originating in Berlin."
+        "It halted its six-day rally",
+        "It surged by twenty percent",
+        "It fell below 25,250 points",
+        "It closed down by 0.02%"
       ],
       "a": 0,
-      "e": "The DAX extended its pause following a six-day advance, trading with little change overall. Price action reflected consolidation after recent gains rather than a crash or a new surge."
+      "e": "The DAX index halted its six-day rally and traded with little change as it extended its pause. The other figures belong to different indices or countries entirely."
     },
     {
       "lvl": "b",
-      "tag": "Japan · Currencies",
-      "q": "Why did the Japanese yen hover near a five-month low of 162.91 per dollar?",
+      "tag": "Japan · Equities",
+      "q": "How are Japanese equities expected to finish 2026?",
       "o": [
-        "Shifting carry trade dynamics and global bond yield pressures heavily penalised the currency.",
-        "The Bank of Japan intervened directly by selling massive amounts of foreign exchange.",
-        "A sudden trade deficit wiped out Japan's foreign currency reserves completely.",
-        "Commercial banks in Tokyo raised their deposit rates above US Treasury yields."
+        "With an annual gain exceeding 20%",
+        "With a severe intraday reversal",
+        "With a record revenue of 1 trillion yuan",
+        "With a budget deficit of 69.38 trillion naira"
       ],
       "a": 0,
-      "e": "Carry trade unwind dynamics and global bond yield pressures continued to heavily penalise the Japanese yen. Flight-to-dollar buying cooled after a US military strike, but these underlying pressures kept the currency weak."
+      "e": "Japanese equities are on track to finish 2026 with an annual gain exceeding 20%. The other options mix up corporate revenues, budget figures, and Indian market movements."
     },
     {
       "lvl": "b",
-      "tag": "Japan · Diplomacy",
-      "q": "Why did Japan delay the formal approval of the new Chinese envoy?",
-      "o": [
-        "An administrative freeze occurred amidst a bilateral diplomatic dispute.",
-        "The envoy failed standard background checks required by the Japanese parliament.",
-        "Beijing requested a postponement due to internal government restructuring.",
-        "Nikkei Asia blocked the appointment over regulatory compliance failures."
-      ],
-      "a": 0,
-      "e": "Japan withheld approval for the incoming Chinese envoy amidst a bilateral diplomatic standoff, resulting in an administrative freeze documented by Nikkei Asia."
-    },
-    {
-      "lvl": "b",
-      "tag": "China · Regulation",
-      "q": "Why did Chinese tax authorities issue a 2.6bn yuan offshore-trust tax notice to Zhang Xin?",
-      "o": [
-        "The enforcement targets external wealth structures to push against cross-border tax deferral.",
-        "Zhang Xin failed to pay corporate income taxes on domestic water conservation projects.",
-        "New auto subsidy regulations required all high-net-worth individuals to pay a wealth levy.",
-        "Regulators penalized Zhang Xin for violating export quotas on electric vehicles."
-      ],
-      "a": 0,
-      "e": "The demand targets wealth held within external legal structures, reflecting a wider push against cross-border tax deferral and tighter compliance for offshore wealth vehicles."
-    },
-    {
-      "lvl": "b",
-      "tag": "China · Fiscal Policy",
-      "q": "Which vehicles are excluded from China's 2027 national auto subsidy framework?",
-      "o": [
-        "Traditional fuel-powered cars.",
-        "All new energy vehicles priced above 20,000 yuan.",
-        "Imported electric cars built outside of domestic facilities.",
-        "Hybrid vehicles utilizing both electricity and diesel."
-      ],
-      "a": 0,
-      "e": "Traditional fuel-powered cars are explicitly excluded from the incentive framework, which targets zero-emission manufacturers and electric vehicle buyers."
-    },
-    {
-      "lvl": "b",
-      "tag": "China · Infrastructure",
-      "q": "What primarily drives capital allocation into China's water conservation industry, which surpassed 860bn yuan in size?",
-      "o": [
-        "State-backed infrastructure projects and public outlays.",
-        "Venture capital investments from offshore trust structures.",
-        "Private retail investors reacting to national auto subsidies.",
-        "Foreign exchange inflows generated by steel exports."
-      ],
-      "a": 0,
-      "e": "State-backed infrastructure projects and state-directed capital expenditure drive capital allocation into supply management and treatment facilities."
-    },
-    {
-      "lvl": "b",
-      "tag": "India · Monetary Policy",
-      "q": "What was the purpose of the Reserve Bank of India scheduling a 14-day variable rate repo auction for December 30, 2026?",
-      "o": [
-        "To absorb or inject liquidity under the liquidity adjustment facility for a notified sum of ₹1,50,000 crore.",
-        "To penalize regional co-operative banks for statutory non-compliance under the Banking Regulation Act.",
-        "To set the baseline interest rate for retail mortgages across all commercial lenders.",
-        "To acquire foreign exchange reserves in order to defend the Indian rupee against depreciation."
-      ],
-      "a": 0,
-      "e": "The Reserve Bank of India set the 14-day variable rate repo auction under the liquidity adjustment facility to absorb or inject liquidity for a notified sum of ₹1,50,000 crore."
-    },
-    {
-      "lvl": "b",
-      "tag": "India · Banking Regulation",
-      "q": "Why did the Reserve Bank of India impose monetary penalties on regional institutions like Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith?",
-      "o": [
-        "For statutory non-compliance and administrative breaches under the Banking Regulation Act, 1949.",
-        "For failing to participate in the 14-day variable rate repo liquidity auctions.",
-        "For exceeding national export quotas set by the central bank during the fiscal year.",
-        "For issuing unauthorized consumer loans denominated in foreign currencies."
-      ],
-      "a": 0,
-      "e": "The Reserve Bank of India issued monetary penalties against regional institutions for statutory non-compliance and administrative breaches under provisions of the Banking Regulation Act, 1949."
-    },
-    {
-      "lvl": "b",
-      "tag": "Brazil · Commodities",
-      "q": "What did the Shanghai Metals Market report regarding Brazilian iron ore through 2026?",
-      "o": [
-        "A 37% price decline reflecting weaker marginal demand from primary steel mills.",
-        "A 37% price surge driven by massive infrastructure projects in Saudi Arabia.",
-        "A complete halt in seaborne shipments due to administrative freezes in port terminals.",
-        "A stabilization of seaborne supply costs following multi-year state investments."
-      ],
-      "a": 0,
-      "e": "The Shanghai Metals Market recorded a 37% decline in Brazilian iron ore valuations over 2026, implying weaker marginal demand from primary steel mills and compressing export revenues."
-    },
-    {
-      "lvl": "b",
-      "tag": "Saudi Arabia · Energy",
-      "q": "Why is Aramco replenishing crude oil supplies at strategic storage facilities in Japan?",
-      "o": [
-        "To secure off-system placement for Saudi barrels and maintain regional supply chain resilience.",
-        "To comply with emergency OPEC mandates requiring overseas inventory reduction.",
-        "To offset massive domestic supply deficits caused by World Cup stadium construction.",
-        "To manipulate spot prices on the Shanghai Metals Market ahead of fiscal year-end."
-      ],
-      "a": 0,
-      "e": "Aramco rebuilds physical crude inventories in Japan to secure off-system placement for Saudi barrels in a key Asian demand hub, ensuring supply chain resilience without altering immediate export flows."
-    },
-    {
-      "lvl": "b",
-      "tag": "Saudi Arabia · Infrastructure",
-      "q": "What milestone did FIFA President Gianni Infantino inspect in Saudi Arabia?",
-      "o": [
-        "A newly completed forty-seven thousand capacity stadium serving as the first operational venue for the 2034 World Cup.",
-        "A massive water conservation facility built to support resource security for the tournament.",
-        "A newly expanded strategic crude oil storage depot funded by Aramco.",
-        "A cross-border financial trust structure established for tournament capital expenditures."
-      ],
-      "a": 0,
-      "e": "Mr Infantino completed a formal inspection of Saudi Arabia's inaugural operational infrastructure project for the 2034 tournament, a forty-seven thousand capacity stadium."
-    },
-    {
-      "lvl": "b",
-      "tag": "Saudi Arabia · Equities",
-      "q": "What did the non-institutional foreign ownership in the TASI excluding Aramco show?",
-      "o": [
-        "It remained flat at 10.92%, implying muted cross-border portfolio rebalancing.",
-        "It surged by 37% as international investors chased energy sector gains.",
-        "It dropped to zero following strict regulatory penalties issued by authorities.",
-        "It matched the total valuation of domestic water conservation infrastructure."
-      ],
-      "a": 0,
-      "e": "Non-institutional foreign equity participation in the TASI ex-Aramco index printed stagnant at 10.92%, implying muted cross-border portfolio rebalancing among non-qualified foreign investors."
-    },
-    {
-      "lvl": "b",
-      "tag": "Nigeria · Fiscal Policy",
-      "q": "What did President Tinubu submit to the National Assembly in his 2027 budget proposal?",
-      "o": [
-        "A ₦69.38 trillion fiscal proposal pairing expanded spending with growth-oriented tax cuts.",
-        "A strict austerity package designed to eliminate all foreign exchange interventions.",
-        "A direct subsidy framework aimed exclusively at traditional fuel-powered cars.",
-        "An emergency spending bill to bail out regional co-operative banking institutions."
-      ],
-      "a": 0,
-      "e": "President Tinubu submitted a ₦69.38 trillion fiscal proposal for 2027 to the National Assembly, targeting roughly $50 billion in expenditures and pairing expanded spending with growth-oriented tax cuts."
-    },
-    {
-      "lvl": "b",
-      "tag": "Nigeria · Currencies",
-      "q": "Why did the Central Bank of Nigeria deploy $9.7 billion despite failing to anchor the exchange rate?",
-      "o": [
-        "To defend the naira against persistent depreciation driven by surging forex demand and seasonal pressures.",
-        "To fund the 2027 national auto subsidy program for electric vehicle buyers.",
-        "To purchase strategic crude oil reserves stored in overseas Japanese facilities.",
-        "To settle monetary penalties imposed under the Banking Regulation Act."
-      ],
-      "a": 0,
-      "e": "The Central Bank of Nigeria allocated $9.7 billion toward defending the naira against persistent depreciation driven by seasonal inflationary pressures and election-driven capital outflows."
-    },
-    {
-      "lvl": "b",
-      "tag": "Australia · Commodities",
-      "q": "How did the 37% drop in Brazilian iron ore prices impact seaborne supply dynamics through 2026?",
-      "o": [
-        "It compressed export revenues for major miners and shifted the seaborne supply cost curve.",
-        "It forced the Reserve Bank of India to raise variable rate repo auction rates.",
-        "It triggered an immediate increase in OPEC oil production quotas for Nigeria.",
-        "It halted all trading activity on the Australian Securities Exchange for ASX:TLX."
-      ],
-      "a": 0,
-      "e": "The 37% contraction in Brazilian iron ore valuations compressed export revenues for major miners operating within Brazil and shifted the cost curve for seaborne supply."
-    },
-    {
-      "lvl": "i",
-      "tag": "United States of America · Equities",
-      "q": "What drove the broader equity sell-off in the US session?",
-      "o": [
-        "A sharp contraction in semiconductor equity valuations",
-        "An unexpected interest rate hike by the Federal Reserve",
-        "A sudden spike in treasury bond issuance",
-        "Mass corporate debt defaults in the banking sector"
-      ],
-      "a": 0,
-      "e": "Chipmaker equities slid during the session, and the resulting weakness exerted downward pressure on broader equity benchmarks. Semiconductor equity valuations compressed sharply, triggering a broader sell-off across major index components."
-    },
-    {
-      "lvl": "i",
-      "tag": "United Kingdom · Equities",
-      "q": "Why did the FTSE 100 finish flat on December 29, 2026, despite earlier gains?",
-      "o": [
-        "Energy sector gains were offset by losses from defensive sectors as the oil rally faded",
-        "The central bank intervened to cool down an overheating stock market",
-        "Heavy year-end institutional selling flooded the market with liquidity",
-        "New regulatory restrictions halted trading in major banking stocks"
-      ],
-      "a": 0,
-      "e": "Higher energy gains helped offset losses from defensive sectors during thin trading, and the index finished flat overall as the oil rally faded after the Christmas break."
-    },
-    {
-      "lvl": "i",
-      "tag": "United Kingdom · Foreign Exchange",
-      "q": "What catalyzed the appreciation of the British pound against the US dollar?",
-      "o": [
-        "Weakening US consumer confidence ahead of Federal Reserve minutes",
-        "An unexpected surge in UK retail sales data",
-        "A sharp increase in Bank of England interest rates",
-        "Stronger than expected UK manufacturing output"
-      ],
-      "a": 0,
-      "e": "The British pound rose on December 29, 2026, as weakening US consumer confidence drove the currency upward while markets awaited upcoming US Federal Reserve minutes."
-    },
-    {
-      "lvl": "i",
-      "tag": "Germany · Equities",
-      "q": "What characterized the DAX index price action following its six-day rally?",
-      "o": [
-        "Consolidation with little overall change as participants monitored international events",
-        "A sharp technical correction driven by domestic manufacturing deficits",
-        "A massive volume surge caused by annual portfolio rebalancing",
-        "A steep decline triggered by tightening European Central Bank policy"
-      ],
-      "a": 0,
-      "e": "The DAX index halted its six-day rally and traded with little change overall as market participants kept their focus on international events and consolidation after recent gains."
-    },
-    {
-      "lvl": "i",
       "tag": "Japan · Foreign Exchange",
-      "q": "What key factors continue to penalize the Japanese yen near its five-month low?",
+      "q": "What market event triggered immediate intervention alerts involving the Japanese yen?",
       "o": [
-        "Shifting global carry trade dynamics and global bond yield pressures",
-        "Intervention by the Bank of Japan to weaken export pricing",
-        "A sudden collapse in domestic retail demand",
-        "Massive capital inflows into Chinese equity markets"
+        "An abrupt spike against the dollar during afternoon Asian trading",
+        "A drop in crude output by 1.72%",
+        "A reduction in central bank repo auction rates",
+        "A subsidy framework exclusion for home appliances"
       ],
       "a": 0,
-      "e": "The Japanese yen hovers near a five-month low, pressured by shifting global carry dynamics, carry trade unwind dynamics, and global bond yield pressures."
+      "e": "The yen registered an abrupt spike against the dollar during afternoon Asian trading, which triggered immediate intervention alerts. The other events involve oil production, central bank auctions, or appliance subsidies."
+    },
+    {
+      "lvl": "b",
+      "tag": "China · Economy",
+      "q": "What do economists project for China's GDP growth in 2027?",
+      "o": [
+        "A deceleration to 4.4%",
+        "An increase past 800,000 barrels per day",
+        "A compliance streak of seven consecutive months",
+        "A drop of 0.02% at the final bell"
+      ],
+      "a": 0,
+      "e": "Forecasts peg China's GDP growth deceleration at 4.4% for 2027. The other choices reference oil production volumes, OPEC compliance streaks, or Australian market closes."
+    },
+    {
+      "lvl": "b",
+      "tag": "China · Corporate",
+      "q": "What is driving Huawei's anticipated record 2026 revenue exceeding 1 trillion yuan?",
+      "o": [
+        "The scaling of its Ascend 950 AI chips",
+        "National subsidies for mobile phones",
+        "The deployment of offshore P-82 vessels",
+        "Fresh foreign exchange sales by the central bank"
+      ],
+      "a": 0,
+      "e": "Huawei anticipates record 2026 revenue driven by the scaling of its Ascend 950 AI architecture. Mobile phone subsidies were actually excluded for 2027, and the other choices concern oil platforms and currency interventions."
+    },
+    {
+      "lvl": "b",
+      "tag": "China · Currency",
+      "q": "What happened to the yuan after authorities set the central parity rate above the 6.7 level?",
+      "o": [
+        "It touched a three-week and four-year high",
+        "It weakened alongside neutral oscillators",
+        "It suffered downward pressure from year-end commercial demand",
+        "It dropped sharply due to lower oil output"
+      ],
+      "a": 0,
+      "e": "The yuan appreciated to reach a three-week and four-year high after the central parity rate was fixed above the 6.7 threshold. The Brazilian real was the currency pressured by neutral oscillators, and the naira faced year-end commercial demand."
+    },
+    {
+      "lvl": "b",
+      "tag": "India · Central Bank",
+      "q": "What was the cut-off rate for the Reserve Bank of India's fourteen-day variable rate repo auction?",
+      "o": [
+        "6.01%",
+        "4.4%",
+        "20%",
+        "0.02%"
+      ],
+      "a": 0,
+      "e": "The cut-off rate and weighted average rate both settled precisely at 6.01%. The other numbers represent China's projected GDP growth, a Japanese equity gain percentage, and an Australian index decline."
+    },
+    {
+      "lvl": "b",
+      "tag": "India · Equities",
+      "q": "Which Indian stock hit a 20% lower circuit despite a broader market rally earlier in the session?",
+      "o": [
+        "Cupid",
+        "BYD",
+        "Petrobras",
+        "AXP Energy"
+      ],
+      "a": 0,
+      "e": "Cupid shares hit a 20% lower circuit amid broader index fluctuations. BYD is a Chinese electric vehicle stock, Petrobras is Brazilian, and AXP Energy operates in North America."
+    },
+    {
+      "lvl": "b",
+      "tag": "Brazil · Oil and Gas",
+      "q": "Where was the P-82 floating production vessel built before arriving at the Búzios field?",
+      "o": [
+        "Singapore",
+        "Abuja",
+        "Oklahoma",
+        "Jazan"
+      ],
+      "a": 0,
+      "e": "The P-82 unit was built in Singapore in Asian shipyards prior to maritime transit to Brazil. Abuja is in Nigeria, Oklahoma is where AXP Energy pivoted capital, and Jazan is in Saudi Arabia."
+    },
+    {
+      "lvl": "b",
+      "tag": "Brazil · Commodities",
+      "q": "Why did international coffee futures decline?",
+      "o": [
+        "Because the depreciation of the Brazilian real lowered local cost bases in dollar terms",
+        "Because mobile phones and home appliances lost national subsidies",
+        "Because OPEC delayed its decisions regarding 2027 output baselines",
+        "Because strategic oil stockpiles expanded through international partnerships"
+      ],
+      "a": 0,
+      "e": "Coffee prices dropped as a softer exchange rate incentivised local agricultural producers to sell dollar-denominated commodities due to a lower local cost base. The other options involve Chinese consumer subsidies, OPEC decisions, and Saudi oil reserves."
+    },
+    {
+      "lvl": "b",
+      "tag": "Saudi Arabia · Energy Security",
+      "q": "What incident occurred at Saudi Aramco's Jazan refinery?",
+      "o": [
+        "A projectile struck a tanker while the crew remained safe",
+        "Output at the Mero field crossed 800,000 barrels per day",
+        "A fourteen-day variable rate repo auction allotted 84,625 crore rupees",
+        "A 69.38 trillion naira budget was presented to lawmakers"
+      ],
+      "a": 0,
+      "e": "A projectile struck a tanker at the Jazan refinery while the crew remained safe. The other options describe an offshore oil field milestone in Brazil, an Indian central bank auction, and Nigeria's national budget."
+    },
+    {
+      "lvl": "b",
+      "tag": "Saudi Arabia · Oil Projections",
+      "q": "What did OPEC project for India's oil demand in 2027?",
+      "o": [
+        "Growth of 4,10,000 barrels per day",
+        "Production exceeding 1 trillion yuan",
+        "A GDP deceleration to 4.4%",
+        "Foreign exchange sales of 4.79 billion dollars"
+      ],
+      "a": 0,
+      "e": "OPEC projected 4,10,000 barrels per day of demand growth for India in 2027. The other figures represent Huawei's revenue, China's GDP growth, and Nigeria's forex interventions."
+    },
+    {
+      "lvl": "b",
+      "tag": "Nigeria · Fiscal Policy",
+      "q": "What total expenditure did President Tinubu present for the 2027 budget in Abuja?",
+      "o": [
+        "69.38 trillion naira",
+        "10 trillion yuan",
+        "1,50,000 crore rupees",
+        "4.79 billion dollars"
+      ],
+      "a": 0,
+      "e": "President Tinubu presented a 69.38 trillion naira budget for 2027 to lawmakers in Abuja. The 10 trillion yuan figure represents historical health spending in China, the crore figure is an Indian auction amount, and the billions figure is Nigerian forex sales."
+    },
+    {
+      "lvl": "b",
+      "tag": "Nigeria · Currency",
+      "q": "What was the result of the Central Bank of Nigeria's 4.79 billion dollar forex sales?",
+      "o": [
+        "They failed to generate a meaningful upward inflection in spot valuations",
+        "They pushed the yuan to a three-week and four-year high",
+        "They triggered an abrupt spike in the Japanese yen",
+        "They successfully lowered coffee prices internationally"
+      ],
+      "a": 0,
+      "e": "Market analysts confirmed that the central bank's substantial dollar sales failed to lift the naira or generate a meaningful upward inflection in spot valuations. The other effects apply to the Chinese yuan, the Japanese yen, and Brazilian coffee exports."
+    },
+    {
+      "lvl": "b",
+      "tag": "Australia · Equities",
+      "q": "How did the S&P/ASX 200 index perform at the final bell on 30 December 2026?",
+      "o": [
+        "It dropped 0.02%",
+        "It rallied by 20%",
+        "It dropped 800 points from its peak",
+        "It halted a six-day rally"
+      ],
+      "a": 0,
+      "e": "The S&P/ASX 200 index dropped 0.02% at the final bell in thin end-of-year activity. The other options refer to Japanese annual equity gains, the Sensex drop in India, and the DAX pause in Germany."
+    },
+    {
+      "lvl": "b",
+      "tag": "Australia · Energy",
+      "q": "What operational shift did AXP Energy execute regarding its North American assets?",
+      "o": [
+        "It completed its exit from Colorado to pivot capital expenditure toward Oklahoma",
+        "It integrated the P-82 unit into its offshore acreage portfolio",
+        "It launched Ascend 950 AI chips in commercial markets",
+        "It struck a tanker at Saudi Aramco's Jazan refinery"
+      ],
+      "a": 0,
+      "e": "AXP Energy completed its exit from Colorado to direct capital expenditure entirely toward Oklahoma. The other choices involve a Brazilian offshore platform, Huawei's AI chips, and a refinery attack in Saudi Arabia."
     },
     {
       "lvl": "i",
-      "tag": "China · Fiscal Policy",
-      "q": "What is the primary structural intent behind China's 2027 national auto subsidy?",
+      "tag": "United States of America · Equities",
+      "q": "Why did equity traders focus on the Federal Reserve minutes?",
       "o": [
-        "To support demand specifically for zero-emission and new energy vehicles while excluding fuel cars",
-        "To bail out distressed traditional automotive manufacturing conglomerates",
-        "To offset losses from declining property sector investments",
-        "To stabilize the exchange rate against capital flight"
+        "To search the text for potential shifts in rate expectations following a tech sector drawdown",
+        "To verify the exact revenue figures of major artificial intelligence corporations",
+        "To assess the impact of new state-level technological research partnerships",
+        "To review the latest central parity exchange rate set by financial authorities"
       ],
       "a": 0,
-      "e": "The government launched the 2027 national auto subsidy, offering up to 20,000 yuan in savings for electric vehicle buyers while traditional fuel vehicles remain excluded to target structural demand support for zero-emission manufacturers."
+      "e": "Traders parsed the policy text specifically for shifts in rate expectations after a tech sector decline. Reviewing corporate revenues or exchange rates does not explain why market participants focused on central bank meeting notes."
     },
     {
       "lvl": "i",
-      "tag": "China · Wealth Management",
-      "q": "Why did tax authorities issue a 2.6bn yuan tax notice to Zhang Xin?",
+      "tag": "Germany · Equities",
+      "q": "What characterized the DAX index performance after its six-day advance?",
       "o": [
-        "To target wealth held within external legal and offshore-trust structures",
-        "To collect unpaid corporate income tax from domestic retail operations",
-        "To penalize failure to register physical real estate assets",
-        "To enforce local consumption taxes on luxury goods"
+        "The index extended its pause and held steady as market participants monitored international events",
+        "The index dropped sharply due to unexpected central bank interest rate hikes",
+        "The index rallied further following aggressive fiscal stimulus announcements",
+        "The index experienced high volatility driven by a sudden surge in sovereign bond yields"
       ],
       "a": 0,
-      "e": "Tax authorities issued a 2.6bn yuan offshore-trust tax notice targeting wealth held within external legal structures, reflecting a wider push against cross-border tax deferral."
+      "e": "The DAX extended its pause and traded with little change as equities held steady amid ongoing geopolitical monitoring. It did not experience a sharp drop or a further rally."
+    },
+    {
+      "lvl": "i",
+      "tag": "Japan · Fixed Income",
+      "q": "What drove the downward pressure on Japanese sovereign bonds?",
+      "o": [
+        "A sustained investor rotation out of duration risk into equity risk",
+        "An unexpected tightening of monetary policy by the central bank",
+        "A sudden spike in the exchange rate caused by foreign trade deficits",
+        "A regulatory mandate forcing commercial banks to sell fixed-income assets"
+      ],
+      "a": 0,
+      "e": "Sovereign bonds faced persistent downward pressure because investors rotated out of duration risk into equity risk. The text points to asset allocation shifts rather than central bank tightening or regulatory mandates."
+    },
+    {
+      "lvl": "i",
+      "tag": "Japan · Currencies",
+      "q": "What market consequence followed the sudden spike in the yen against the dollar?",
+      "o": [
+        "Participants were forced to re-evaluate short carry positions amid volatility compression",
+        "Foreign investors rushed to purchase long-term government bonds to lock in yields",
+        "Central bank authorities immediately lowered benchmark interest rates to defend exports",
+        "Commercial banks halted all foreign exchange trading to mitigate default risks"
+      ],
+      "a": 0,
+      "e": "The abrupt exchange rate volatility compression forced participants to re-evaluate short carry positions. It did not trigger interest rate cuts or a rush into government bonds."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Macroeconomics",
+      "q": "What factor underpinned Huawei's guidance for record 2026 revenues north of 1 trillion yuan?",
+      "o": [
+        "The commercial scaling of its Ascend 950 AI architecture",
+        "The allocation of 10 trillion yuan in government health spending",
+        "The exclusion of mobile phones from national subsidy frameworks",
+        "The appreciation of the central parity rate above the 6.7 threshold"
+      ],
+      "a": 0,
+      "e": "Huawei's record revenue guidance was driven by the commercial scaling of its Ascend 950 AI architecture. Government health spending and exchange rate fixes are separate macroeconomic data points."
+    },
+    {
+      "lvl": "i",
+      "tag": "China · Equities",
+      "q": "How did equities in BYD and competing electric vehicle manufacturers react to recent announcements?",
+      "o": [
+        "They rallied following fresh fiscal intervention and support measures from Beijing",
+        "They dropped sharply after mobile phones and home appliances lost national subsidies",
+        "They declined as GDP growth forecasts were adjusted downward to 4.4%",
+        "They stagnated as the central parity rate broke below the 6.70 level"
+      ],
+      "a": 0,
+      "e": "BYD and competing electric vehicle stocks rallied on fresh fiscal intervention and support measures from Beijing. The exclusion of subsidies for mobile phones and home appliances did not hinder this specific automotive rally."
     },
     {
       "lvl": "i",
       "tag": "India · Monetary Policy",
-      "q": "What is the operational function of the Reserve Bank of India's variable rate repo auction scheduled for December 30, 2026?",
+      "q": "What was the outcome of the Reserve Bank of India's fourteen-day variable rate repo auction?",
       "o": [
-        "To absorb or inject liquidity for a notified sum of ₹1,50,000 crore under the liquidity adjustment facility",
-        "To permanently alter the statutory liquidity ratio for commercial banks",
-        "To penalize regional co-operative banks for statutory non-compliance",
-        "To set the benchmark interest rate for long-term mortgage lending"
+        "Total bids received matched the allotment precisely at a cut-off and weighted average rate of 6.01%",
+        "Total bids exceeded the notified amount significantly, driving the clearing rate down to zero",
+        "Banks submitted insufficient bids, leaving the central bank with unallocated funds",
+        "The central bank rejected all bids due to excessive volatility in the Nifty index"
       ],
       "a": 0,
-      "e": "The Reserve Bank of India set a 14-day variable rate repo auction under the liquidity adjustment facility targeting a notified amount of ₹1,50,000 crore to absorb or inject liquidity."
+      "e": "Total bids received matched the allotment precisely, clearing at a cut-off and weighted average rate of 6.01%. The auction was fully subscribed rather than under- or over-subscribed beyond the allotted match."
+    },
+    {
+      "lvl": "i",
+      "tag": "India · Equities",
+      "q": "What characterized intraday trading across Indian stock indices during the session?",
+      "o": [
+        "A severe reversal saw the Sensex drop 800 points from its peak and the Nifty fall below 25,250",
+        "A steady upward climb drove the Sensex to record highs despite weak individual equities",
+        "A complete trading halt was enforced after Cupid shares hit an upper circuit",
+        "A low-volume consolidation phase kept both indices flat throughout the afternoon"
+      ],
+      "a": 0,
+      "e": "Intraday trading exhibited a severe reversal as the Sensex dropped 800 points from its peak and the Nifty fell below 25,250. The session was marked by sharp intraday declines rather than steady climbs or trading halts."
     },
     {
       "lvl": "i",
       "tag": "Brazil · Commodities",
-      "q": "What does the 37% decline in Brazilian iron ore valuations through 2026 imply for the broader market?",
+      "q": "How did the depreciation of the Brazilian real affect international coffee futures?",
       "o": [
-        "Weaker marginal demand from primary steel mills and compressed export revenues for major miners",
-        "A permanent structural shift away from all seaborne trade routes",
-        "Massive overproduction driven by new state-backed Australian mines",
-        "A sudden collapse in global infrastructure capital expenditure"
+        "It lowered local cost bases in dollar terms and accelerated export selling, causing coffee prices to drop",
+        "It increased domestic production costs, forcing local farmers to stockpile coffee beans",
+        "It triggered retaliatory tariffs from foreign buyers, pushing global coffee futures higher",
+        "It prompted neutral oscillators to freeze international trading in agricultural commodities"
       ],
       "a": 0,
-      "e": "Shanghai Metals Market data showed a 37% contraction in Brazilian iron ore valuations over 2026, implying weaker marginal demand from primary steel mills and compressing export revenues for major miners."
+      "e": "A weaker foreign exchange value lowers local cost bases in dollar terms, which incentivises local producers to sell and causes international coffee futures to decline. It does not increase production costs or trigger tariffs."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Energy",
+      "q": "What operational milestone was achieved at the Petrobras-operated Mero field?",
+      "o": [
+        "Daily aggregate output crossed the 800,000 barrel threshold, validating prior reservoir modeling",
+        "A newly arrived floating production vessel was deployed to initiate drilling in deep waters",
+        "Consortium partners transferred their equity stakes entirely to the state-controlled operator",
+        "Extraction was temporarily halted to allow for Singaporean shipyard maintenance"
+      ],
+      "a": 0,
+      "e": "Output at the Mero field crossed the 800,000 barrel per day threshold, which validated prior reservoir modeling for the pre-salt field. Floating production vessels and shipyard fabrication relate instead to the Búzios field."
     },
     {
       "lvl": "i",
       "tag": "Saudi Arabia · Energy",
-      "q": "Why is Aramco replenishing crude oil supplies at strategic storage facilities in Japan?",
+      "q": "What operational response occurred following the reported attacks on Saudi energy sites?",
       "o": [
-        "To secure off-system placement for barrels in a key Asian demand hub and ensure regional supply chain resilience",
-        "To dump excess domestic production due to falling internal consumption",
-        "To comply with emergency orders issued by the Japanese central bank",
-        "To artificially inflate global benchmark spot prices"
+        "Coalition forces retaliated with strikes against missile and drone manufacturing workshops",
+        "Saudi Aramco immediately suspended all crude oil exports from the Jazan refinery",
+        "OPEC+ emergency meetings were convened to adjust global production quotas",
+        "International shipping companies permanently rerouted all tankers away from the region"
       ],
       "a": 0,
-      "e": "Aramco is actively rebuilding physical crude inventories within Japan's strategic storage network to secure off-system placement for Saudi barrels in a key Asian demand hub and ensure regional supply chain resilience."
+      "e": "Coalition forces retaliated by targeting missile and drone manufacturing workshops following the strikes. The sources do not report export suspensions, emergency OPEC meetings, or permanent shipping rerouting."
+    },
+    {
+      "lvl": "i",
+      "tag": "Saudi Arabia · Strategy",
+      "q": "What action did Saudi Aramco pursue alongside OPEC's projected demand growth for India?",
+      "o": [
+        "It pursued international partnerships to expand its strategic oil stockpile",
+        "It delayed its 2027 quota decisions to align with regional competitors",
+        "It acquired upstream assets in Oklahoma to diversify its geographic output",
+        "It decommissioned aging offshore extraction platforms in pre-salt fields"
+      ],
+      "a": 0,
+      "e": "Saudi Aramco pursued international partnerships to expand its strategic oil stockpile. Quota decisions were delayed by the broader OPEC+ group, not Aramco alone."
     },
     {
       "lvl": "i",
       "tag": "Nigeria · Fiscal Policy",
-      "q": "What is a core component of President Tinubu's ₦69.38 trillion budget proposal for 2027?",
+      "q": "What components make up President Tinubu's 2027 expenditure framework presented in Abuja?",
       "o": [
-        "Growth-oriented tax cuts paired with expanded public expenditures",
-        "A complete elimination of central bank foreign exchange interventions",
-        "A mandatory reduction in domestic crude oil production quotas",
-        "An immediate pegging of the naira to the US dollar"
+        "Progressive tax adjustments for lower-income brackets paired with an expansionary spending posture",
+        "A strict austerity package designed to eliminate structural dollar demand entirely",
+        "Targeted agricultural subsidies funded exclusively by international foreign exchange sales",
+        "Emergency fiscal allocations dedicated entirely to resolving petroleum quota disputes"
       ],
       "a": 0,
-      "e": "President Tinubu submitted a ₦69.38 trillion fiscal proposal for 2027, targeting roughly $50 billion in expenditures by pairing expanded spending with growth-oriented tax cuts."
+      "e": "The fiscal plan incorporates progressive tax adjustments for lower-income brackets paired with an expansionary spending posture within a 69.38 trillion naira budget. It is an expansionary package rather than an austerity program."
     },
     {
       "lvl": "i",
-      "tag": "Nigeria · Foreign Exchange",
-      "q": "Why did the Central Bank of Nigeria's deployment of $9.7 billion fail to anchor the naira?",
+      "tag": "Nigeria · Currencies",
+      "q": "Why did the Central Bank of Nigeria's substantial dollar sales fail to lift the naira?",
       "o": [
-        "Persistent seasonal inflationary pressures compounded with election-driven capital outflows to drive forex demand",
-        "Commercial banks refused to participate in the liquidity adjustment facility",
-        "Foreign reserves were completely exhausted before interventions could begin",
-        "OPEC slashed the nation's crude oil production quota"
+        "Structural dollar demand driven by seasonal year-end corporate requirements and election cycle liquidity flows overwhelmed the intervention",
+        "Commercial banks refused to accept foreign exchange allocations due to falling crude oil output",
+        "The international monetary fund mandated a fixed exchange rate that prevented spot appreciation",
+        "OPEC+ delayed its output decisions, causing immediate panic among domestic currency traders"
       ],
       "a": 0,
-      "e": "The Central Bank of Nigeria allocated $9.7 billion toward defending the naira against persistent depreciation as seasonal inflation pressures compounded with election-driven capital outflows to elevate forex demand."
-    },
-    {
-      "lvl": "i",
-      "tag": "Australia · Commodities",
-      "q": "How does the 37% fall in Brazilian iron ore prices affect upstream mining operations?",
-      "o": [
-        "It compresses margins upstream while altering broader terms of trade",
-        "It forces mining companies to immediately increase capital expenditure",
-        "It triggers mandatory production cuts enforced by seaborne regulators",
-        "It eliminates all competition from domestic Chinese steel producers"
-      ],
-      "a": 0,
-      "e": "Brazilian iron ore spot benchmarks fell 37% through 2026, where lower input costs for basic materials compress margins upstream while affecting terms of trade."
-    },
-    {
-      "lvl": "i",
-      "tag": "Saudi Arabia · Equity Markets",
-      "q": "What does the stagnant 10.92% reading in the TASI ex-Aramco index imply about cross-border flows?",
-      "o": [
-        "Muted cross-border portfolio rebalancing among non-qualified foreign investors",
-        "A massive withdrawal of strategic state-linked capital blocks",
-        "An aggressive surge in retail investor participation from overseas",
-        "Regulatory freezes on all international equity transactions"
-      ],
-      "a": 0,
-      "e": "Non-institutional foreign equity participation in the TASI ex-Aramco index printed stagnant at 10.92%, implying muted cross-border portfolio rebalancing among non-qualified foreign investors."
-    },
-    {
-      "lvl": "i",
-      "tag": "India · Banking Regulation",
-      "q": "What triggered the monetary penalties issued by the Reserve Bank of India against four regional co-operative banks on December 24, 2026?",
-      "o": [
-        "Statutory non-compliance and administrative breaches such as violations of the Banking Regulation Act",
-        "Failure to participate in the variable rate repo auction window",
-        "Exceeding the national limits on foreign exchange reserves",
-        "Issuing unauthorised tax notices for offshore trust structures"
-      ],
-      "a": 0,
-      "e": "The Reserve Bank of India issued monetary penalties against four regional institutions for statutory non-compliance, targeting administrative breaches under provisions of the Banking Regulation Act, 1949."
-    },
-    {
-      "lvl": "i",
-      "tag": "Japan · Diplomacy",
-      "q": "What did Japan's delay in approving a new Chinese envoy highlight?",
-      "o": [
-        "Persistent geopolitical friction underpinning regional diplomatic channels",
-        "A complete severance of trade ties between Tokyo and Beijing",
-        "Administrative gridlock caused by internal parliamentary elections",
-        "Disagreements over the scheduling of World Cup infrastructure projects"
-      ],
-      "a": 0,
-      "e": "Japan withheld approval for the incoming Chinese envoy, escalating a bilateral diplomatic dispute that highlights persistent geopolitical friction underpinning regional diplomatic channels."
-    },
-    {
-      "lvl": "i",
-      "tag": "China · Infrastructure",
-      "q": "What underlies the domestic water conservation industry's valuation surpassing 860bn yuan?",
-      "o": [
-        "State-directed capital expenditure and multi-year state investment in resource security",
-        "Private venture capital funding directed at agricultural irrigation",
-        "Foreign direct investment from international environmental engineering firms",
-        "A sudden spike in domestic consumer water tariffs"
-      ],
-      "a": 0,
-      "e": "The domestic water conservation industry surpassed 860bn yuan in valuation, underpinned by state-directed capital expenditure reflecting multi-year state investment in resource security."
+      "e": "Seasonal year-end corporate requirements and election cycle liquidity flows exacerbated downward pressure, meaning structural dollar demand overwhelmed the interventions. The failure stemmed from underlying market demand rather than IMF mandates or bank refusals."
     },
     {
       "lvl": "i",
       "tag": "Australia · Equities",
-      "q": "What prompted increased market engagement and model re-evaluation for Telix Pharmaceuticals (ASX:TLX)?",
+      "q": "How did the S&P/ASX 200 perform on 30 December 2026?",
       "o": [
-        "A fresh corporate disclosure and operational details released by management",
-        "An unexpected merger with a major Brazilian mining conglomerate",
-        "A direct intervention by the Reserve Bank of Australia",
-        "The announcement of national subsidies for pharmaceutical exports"
+        "It closed down 0.02% as muted positioning and systematic flows dominated the final session",
+        "It rallied significantly as energy producers announced major acquisitions in Oklahoma",
+        "It experienced a severe intraday reversal driven by a sudden collapse in crude oil output",
+        "It traded flat with zero volume as market participants closed their books early"
       ],
       "a": 0,
-      "e": "Telix Pharmaceuticals stimulated heightened market engagement following its latest corporate disclosure, prompting equity analysts to re-evaluate valuation models in response to fresh operational data released on December 29, 2026."
+      "e": "The S&P/ASX 200 closed down 0.02% as price action reflected muted positioning and systematic flows dominated the final sessions. It did not rally significantly or experience a severe crude-driven reversal."
+    },
+    {
+      "lvl": "i",
+      "tag": "Australia · Energy",
+      "q": "What operational shift did AXP Energy execute in its North American portfolio?",
+      "o": [
+        "It completed its exit from Colorado to pivot capital expenditure entirely toward Oklahoma",
+        "It expanded its offshore processing capacity by deploying a Singapore-constructed vessel",
+        "It divested its Oklahoma wells to focus exclusively on Brazilian pre-salt concessions",
+        "It merged with Brookside Energy to secure an expanded OPEC production quota"
+      ],
+      "a": 0,
+      "e": "AXP Energy completed its exit from Colorado to pivot capital expenditure entirely toward Oklahoma. Singapore-constructed vessels and pre-salt concessions pertain to Petrobras operations in Brazil."
+    },
+    {
+      "lvl": "i",
+      "tag": "Brazil · Currencies",
+      "q": "What technical factor kept the Brazilian real under downward pressure against major peers like the pound sterling?",
+      "o": [
+        "Neutral oscillators left the currency under persistent pressure",
+        "An unexpected interest rate hike by the central bank",
+        "A massive influx of foreign capital into domestic equity markets",
+        "The complete cessation of coffee export activities"
+      ],
+      "a": 0,
+      "e": "Neutral oscillators left the currency under persistent pressure against major peers like the pound sterling. The text cites technical indicators rather than interest rate hikes or capital inflows."
+    },
+    {
+      "lvl": "i",
+      "tag": "Nigeria · Energy",
+      "q": "What complication arose from the broader OPEC+ cartel deferring its decisions regarding 2027 output baselines?",
+      "o": [
+        "It complicated Nigeria's sovereign strategy to secure an expanded quota allocation despite its compliance streak",
+        "It forced the Central Bank of Nigeria to devalue the naira against the US dollar",
+        "It immediately terminated Nigeria's seven-month production compliance streak",
+        "It caused crude output in the country to contract by exactly 1.72%"
+      ],
+      "a": 0,
+      "e": "The deferral complicated Nigeria's sovereign strategy to secure an expanded quota allocation. Nigeria's output actually grew by 1.72% and its compliance streak continued; the delay introduced diplomatic uncertainty rather than operational cessation."
+    },
+    {
+      "lvl": "a",
+      "tag": "United States of America · Equities",
+      "q": "What implied market dynamic led equity traders to focus on Federal Reserve minutes following the tech drawdown?",
+      "o": [
+        "Participants sought clues on monetary policy shifts to re-price rate expectations after tech sector volatility.",
+        "Traders anticipated an immediate emergency rate cut announcement directly inside the meeting minutes text.",
+        "Stock futures fell sharply because market makers expected quantitative tightening to accelerate aggressively.",
+        "Analysts parsed the text to confirm a complete cessation of all Federal Open Market Committee meetings."
+      ],
+      "a": 0,
+      "e": "Traders scrutinized the Federal Reserve text specifically for shifts in rate expectations following the tech sector drawdown. The other options involve incorrect emergency actions or mistimed quantitative shifts not supported by the sources."
+    },
+    {
+      "lvl": "a",
+      "tag": "United States of America · Technology",
+      "q": "What structural aim underpinned the partnership between California and International Business Machines?",
+      "o": [
+        "Accelerating next-generation processing research to scale state-level technological capabilities.",
+        "Funding the immediate construction of commercial quantum hardware factories across municipal zones.",
+        "Replacing traditional state computational infrastructure entirely with foreign cloud computing architecture.",
+        "Deploying artificial intelligence chips exclusively to replace retail mobile phone manufacturing lines."
+      ],
+      "a": 0,
+      "e": "The partnership aimed to advance quantum computing development and scale state-level technological capabilities through advanced computational research. Commercial factories or foreign cloud replacements are entirely absent from the text."
+    },
+    {
+      "lvl": "a",
+      "tag": "Germany · Equities",
+      "q": "How did the DAX price action manifest after its six-day advance?",
+      "o": [
+        "The index extended a pause and traded with little change as participants monitored international events.",
+        "Equities plunged violently as systematic profit-taking overwhelmed international geopolitical observations.",
+        "The index triggered a circuit breaker following an unexpected collapse in export volume metrics.",
+        "German shares rallied aggressively to new all-time highs driven by domestic retail demand."
+      ],
+      "a": 0,
+      "e": "The DAX halted its six-day rally, held steady with little change, and exhibited consolidation while participants monitored international events. Plunging violently or triggering circuit breakers contradicts the consolidation description."
+    },
+    {
+      "lvl": "a",
+      "tag": "Japan · Fixed Income",
+      "q": "What macro driver underpinned the divergence between Japanese equities and sovereign bonds?",
+      "o": [
+        "A sustained rotation out of duration risk into equity risk as the year concludes.",
+        "An aggressive central bank purchase program targeting corporate equities over government debt.",
+        "A sudden default on sovereign bond coupon payments prompting emergency liquidation.",
+        "Foreign exchange interventions forcing commercial banks to dump equities to buy bills."
+      ],
+      "a": 0,
+      "e": "The sources explicitly state that sovereign bonds experienced persistent downward pressure as equities headed toward annual gains exceeding 20%, underscoring a sustained rotation out of duration risk into equity risk. Central bank defaults or equity liquidations are not mentioned."
+    },
+    {
+      "lvl": "a",
+      "tag": "Japan · Foreign Exchange",
+      "q": "What secondary market effect followed the yen's abrupt spike against the dollar?",
+      "o": [
+        "Participants were forced to re-evaluate short carry positions amid sudden volatility compression.",
+        "Commercial lenders completely abolished foreign exchange swap facilities across Asian desks.",
+        "The Federal Reserve intervened directly in the spot market to stabilize the cross rate.",
+        "Global equity indices collapsed simultaneously as multi-currency arbitrage channels broke down."
+      ],
+      "a": 0,
+      "e": "The sudden volatility compression in the exchange rate forced participants to re-evaluate short carry positions. The Federal Reserve intervening or global indices collapsing are fabrications not found in the text."
+    },
+    {
+      "lvl": "a",
+      "tag": "China · Macroeconomics",
+      "q": "What fundamental factors drove Huawei's projected record 2026 revenue north of 1 trillion yuan?",
+      "o": [
+        "The commercial scaling of its Ascend 950 AI architecture.",
+        "Massive government subsidies specifically allocated for mobile phone retail purchases.",
+        "A legislated ban on competing electric vehicle manufacturing components.",
+        "Unprecedented fiscal spending targeting national health sector infrastructure."
+      ],
+      "a": 0,
+      "e": "Huawei's record revenue was underpinned by the commercial scaling of its Ascend 950 AI chips and architecture. Health spending and phone subsidies are separate fiscal items unconnected to Huawei's AI revenue guidance."
+    },
+    {
+      "lvl": "a",
+      "tag": "China · Foreign Exchange",
+      "q": "How did the central parity rate setting impact the yuan's exchange value?",
+      "o": [
+        "Authorities fixed the rate above the 6.7 threshold, allowing the currency to break below 6.70 to reach a four-year high.",
+        "The central bank devalued the currency past 7.0 to offset the exclusion of mobile phone subsidies.",
+        "Beijing abandoned the central parity mechanism entirely, causing the exchange rate to float freely without bounds.",
+        "A tightening of capital controls pushed the offshore yuan into a prolonged depreciation cycle."
+      ],
+      "a": 0,
+      "e": "The yuan appreciated to a three-week and four-year high after the central parity rate was fixed above the 6.7 threshold, breaking below 6.70. Devaluations or capital control implementations contradict this appreciation."
+    },
+    {
+      "lvl": "a",
+      "tag": "India · Monetary Policy",
+      "q": "What structural outcome characterized the Reserve Bank of India's fourteen-day variable rate repo auction?",
+      "o": [
+        "Total bids matched the 84,625 crore rupee allotment precisely, clearing at a cut-off and weighted average rate of 6.01%.",
+        "Banks overbid massively past the 1,50,000 crore rupee notified amount, forcing the central bank to raise rates.",
+        "The auction failed to clear because commercial lenders refused to submit bids below the policy rate.",
+        "The Reserve Bank rejected all incoming bids to prevent excess liquidity injection into the banking sector."
+      ],
+      "a": 0,
+      "e": "Banks submitted total bids matching the allotment of 84,625 crore rupees precisely against a notified amount of 1,50,000 crore rupees, clearing at 6.01%. Overbidding past the notified amount did not occur since bids matched the actual allotment."
+    },
+    {
+      "lvl": "a",
+      "tag": "India · Equities",
+      "q": "What price action characterized domestic Indian equity indices during the intraday session?",
+      "o": [
+        "Severe reversals occurred as the Sensex dropped 800 points from its peak and the Nifty fell below 25,250.",
+        "Indices maintained a steady upward trajectory throughout the day, ignoring individual stock drops.",
+        "Systematic circuit breakers halted all trading on the Nifty after a 10% morning gap down.",
+        "Foreign institutional inflows drove both the Sensex and Nifty to record closing highs."
+      ],
+      "a": 0,
+      "e": "Intraday trading exhibited a severe reversal as the Sensex dropped 800 points from its peak and the Nifty fell below 25,250. Steady upward trajectories or circuit-breaker halts across the entire Nifty are not supported by the sources."
+    },
+    {
+      "lvl": "a",
+      "tag": "Brazil · Energy",
+      "q": "What operational significance did the deployment of the P-82 unit bring to Petrobras?",
+      "o": [
+        "It expanded processing capacity at the prolific Búzios field following maritime transit from Asian shipyards.",
+        "It replaced aging extraction infrastructure at the Mero field to maintain daily output above 800,000 barrels.",
+        "It served as an experimental testing platform for untried pre-salt reservoir modeling techniques.",
+        "It shifted all fabrication responsibilities from Singapore back to domestic Brazilian shipyards."
+      ],
+      "a": 0,
+      "e": "The P-82 unit, designated Búzios 10, expanded processing capacity at the prolific Búzios field after fabrication in Asian shipyards. It was integrated into Búzios, not the Mero field."
+    },
+    {
+      "lvl": "a",
+      "tag": "Brazil · Commodities",
+      "q": "What transmission mechanism linked the depreciation of the Brazilian real to international coffee futures?",
+      "o": [
+        "A weaker foreign exchange value lowered local cost bases in dollar terms, accelerating export selling.",
+        "Higher local inflation forced producers to hoard physical coffee beans rather than sell internationally.",
+        "Neutral oscillators triggered automated agricultural short positions across pound sterling exchanges.",
+        "State-controlled export quotas were automatically reduced to stabilize the domestic currency parity."
+      ],
+      "a": 0,
+      "e": "The weaker foreign exchange value lowers local cost bases in dollar terms, which incentivises local producers to sell and accelerates export selling, driving down international coffee futures. Hoarding beans or automated oscillator short positions are incorrect mechanics."
+    },
+    {
+      "lvl": "a",
+      "tag": "Saudi Arabia · Energy Infrastructure",
+      "q": "What retaliatory action followed the projectile strike at Saudi Aramco's Jazan refinery?",
+      "o": [
+        "Coalition forces struck missile and drone manufacturing workshops in response to Houthi claims.",
+        "Saudi Arabia immediately suspended all crude shipments through Abha airport logistics hubs.",
+        "OPEC+ emergency meetings convened to adjust production quotas in response to facility damage.",
+        "Strategic oil stockpiles were fully released to offset projected supply deficits in Jazan."
+      ],
+      "a": 0,
+      "e": "Following Houthi claims of strikes on energy sites, coalition forces retaliated with strikes against missile and drone manufacturing workshops. Suspending shipments or releasing strategic stockpiles are not mentioned as direct retaliatory steps."
+    },
+    {
+      "lvl": "a",
+      "tag": "Nigeria · Fiscal Policy",
+      "q": "What fiscal stance defined President Tinubu's proposed 2027 budget submitted in Abuja?",
+      "o": [
+        "An expansionary spending posture paired with progressive tax adjustments for lower-income brackets.",
+        "A strict austerity framework designed to eliminate all foreign exchange interventions immediately.",
+        "A balanced budget mandate focused exclusively on reducing sovereign debt through asset sales.",
+        "A contractionary monetary package intended to force commercial banks to raise lending rates."
+      ],
+      "a": 0,
+      "e": "The fiscal plan incorporates progressive tax adjustments for lower-income brackets paired with an expansionary spending posture across a 69.38 trillion naira expenditure framework. Austerity and balanced budget mandates contradict the expansionary posture."
+    },
+    {
+      "lvl": "a",
+      "tag": "Nigeria · Foreign Exchange",
+      "q": "Why did the Central Bank of Nigeria's 4.79 billion dollar forex sales fail to lift the naira?",
+      "o": [
+        "Structural dollar demand driven by seasonal year-end corporate requirements and election cycle liquidity flows overwhelmed the intervention.",
+        "Commercial banks refused to accept the central bank's dollar liquidity allocations during the auctions.",
+        "The International Monetary Fund blocked the central bank from executing further exchange rate defenses.",
+        "Crude oil production dropped precipitously, eliminating all foreign currency reserve buffers."
+      ],
+      "a": 0,
+      "e": "Seasonal year-end corporate requirements and election cycle liquidity flows exacerbated downward pressure against structural dollar demand, causing the substantial dollar sales to fail to generate an upward inflection. Refusals by banks or IMF blocks are fictitious."
+    },
+    {
+      "lvl": "a",
+      "tag": "Australia · Equities",
+      "q": "What characterized price action for the S&P/ASX 200 on the final trading session of 2026?",
+      "o": [
+        "Equities retreated slightly by 0.02% as systematic flows dominated thin end-of-year activity.",
+        "A massive wave of retail selling caused a sharp 5% correction across resources sector benchmarks.",
+        "Trading volumes surged to annual highs as corporate updates triggered aggressive sector rotation.",
+        "The index closed completely unchanged because all market participants suspended positioning early."
+      ],
+      "a": 0,
+      "e": "The index closed down 0.02% in thin end-of-year activity where price action reflected muted positioning and systematic flows dominated final sessions. Massive retail selling or volume surges contradict the thin, muted session described."
+    },
+    {
+      "lvl": "a",
+      "tag": "Australia · Energy",
+      "q": "What operational shift did AXP Energy execute regarding its North American asset base?",
+      "o": [
+        "It completed its exit from Colorado to pivot capital expenditure entirely toward Oklahoma.",
+        "It doubled down on its Colorado acreage while divesting its newly producing wells in Oklahoma.",
+        "It merged its operational units with Brookside Energy to form a consolidated Oklahoma basin monopoly.",
+        "It suspended all upstream capital expenditures to build a strategic oil stockpile in international basins."
+      ],
+      "a": 0,
+      "e": "AXP Energy completed its exit from Colorado to pivot capital expenditure entirely toward Oklahoma, reflecting ongoing portfolio rebalancing. Merging with Brookside or suspending capex entirely are incorrect interpretations of the asset rotation."
+    },
+    {
+      "lvl": "a",
+      "tag": "Saudi Arabia · Strategy",
+      "q": "What policy action did OPEC+ undertake regarding 2027 targets alongside India's demand projections?",
+      "o": [
+        "The cartel delayed decisions regarding 2027 output baselines and quota allocations.",
+        "OPEC+ immediately increased production quotas to satisfy projected Indian demand growth.",
+        "Saudi Arabia unilaterally dissolved the OPEC+ agreement to manage its strategic stockpile independently.",
+        "The cartel cut output baselines by 410,000 barrels per day to match Nigerian compliance streaks."
+      ],
+      "a": 0,
+      "e": "OPEC+ deferred decisions regarding 2027 output baselines and quotas amid ongoing output adjustments, complicating sovereign strategies. Increasing quotas immediately or dissolving the agreement are contradicted by the delay."
+    },
+    {
+      "lvl": "a",
+      "tag": "China · Subsidies",
+      "q": "How did Beijing adjust its national subsidy framework for the 2027 calendar year?",
+      "o": [
+        "It excluded mobile phones and home appliances while introducing fresh fiscal support measures for electric vehicle manufacturers like BYD.",
+        "It expanded cash subsidies to cover mobile phone purchases while terminating support for all electric vehicles.",
+        "It redirected all subsidy allocations away from industrial manufacturers directly toward health sector budgets.",
+        "It eliminated consumer subsidies entirely across every sector without implementing any targeted stock interventions."
+      ],
+      "a": 0,
+      "e": "National subsidy frameworks for 2027 excluded mobile phones and home appliances, while BYD and electric vehicle stocks rallied on fresh fiscal intervention and support measures from Beijing. Terminating electric vehicle support contradicts the rally and fresh measures."
     }
   ]
 }
